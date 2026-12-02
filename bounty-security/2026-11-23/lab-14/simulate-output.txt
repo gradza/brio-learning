@@ -1,0 +1,27 @@
+== RONDE 1: Vault lesson ==
+  withdraw oleh attacker: REVERT (bukan owner) — benar
+  emergencyWithdraw oleh attacker: OK — vault terkuras 40, sisa 60, attacker 40
+  matriks Vault.withdraw oleh 0xOwner: OK
+  matriks Vault.withdraw oleh 0xAttacker: REVERT (bukan owner)
+  matriks Vault.emergencyWithdraw oleh 0xOwner: OK
+  matriks Vault.emergencyWithdraw oleh 0xAttacker: OK
+  FIXED emergencyWithdraw oleh attacker: REVERT — perbaikan bekerja
+== RONDE 2: Token + proxy initialize ==
+  mint oleh attacker: OK — totalSupply 11000 (inflasi tanpa batas)
+  burn oleh attacker (instance segar): REVERT (bukan owner) — satu-satunya fungsi yang dilindungi
+  setOwner oleh attacker: OK — owner kini 0xAttacker (pengambilalihan)
+  burn oleh attacker SETELAH merebut owner: OK — benar, karena ia kini owner (dampak lanjutan setOwner)
+  initialize implementation oleh attacker: OK — owner implementation = 0xAttacker
+== RONDE 3: AccessControl matriks + invarian ==
+  [OK ] mint oleh 0xAlice: OK (harap OK)
+  [OK ] mint oleh 0xBob: REVERT (harap REVERT)
+  [OK ] mint oleh 0xAttacker: REVERT (harap REVERT)
+  [OK ] pause oleh 0xBob: OK (harap OK)
+  [OK ] pause oleh 0xAlice: REVERT (harap REVERT)
+  [OK ] setFee oleh 0xOwner: OK (harap OK)
+  [OK ] setFee oleh 0xAlice: REVERT (harap REVERT)
+  [OK ] grantRole oleh 0xOwner: OK (harap OK)
+  [OK ] grantRole oleh 0xAlice: REVERT (harap REVERT)
+  invarian totalSupply: OK (tetap 0 setelah mint attacker gagal; 50 setelah mint MINTER)
+  matriks AccessControl: 9/9 sesuai ekspektasi
+== semua simulasi L14 selesai, exit 0 ==

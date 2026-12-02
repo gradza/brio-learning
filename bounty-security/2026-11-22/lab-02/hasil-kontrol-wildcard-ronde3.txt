@@ -1,0 +1,4 @@
+dig +short xjksdhf92ks-lab.local -> 198.18.93.83
+dig +short staging-old.lab.local -> 198.18.93.66
+dig +short legacy-x7q9.lab.local -> 198.18.93.85
+zona: xjksdhf92ks / staging-old / legacy-x7q9 = tanpa record (NXDOMAIN)

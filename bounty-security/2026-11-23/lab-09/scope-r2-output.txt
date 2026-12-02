@@ -1,0 +1,17 @@
+Matriks: baris = aset, kolom = rumusan scope (IN = in-scope)
+aset                        A: *.contoh-lab.com saja          B: contoh-lab.com saja (apex)     C: *.contoh-lab.com + contoh-lab.com
+contoh-lab.com              out                               IN-SCOPE                          IN-SCOPE                          
+api.contoh-lab.com          IN-SCOPE                          out                               IN-SCOPE                          
+app.contoh-lab.com          IN-SCOPE                          out                               IN-SCOPE                          
+deep.app.contoh-lab.com     out                               out                               out                               
+a.b.c.contoh-lab.com        out                               out                               out                               
+contoh-lab.com.evil.com     out                               out                               out                               
+contohlab.com               out                               out                               out                               
+api-contoh-lab.com          out                               out                               out                               
+API.CONTOH-LAB.COM          IN-SCOPE                          out                               IN-SCOPE                          
+
+[OK ] hipotesis: apex hanya B,C
+[OK ] hipotesis: multi-level selalu out
+[OK ] hipotesis: lookalike selalu out
+[OK ] hipotesis: case-insensitive
+4/4 hipotesis cocok

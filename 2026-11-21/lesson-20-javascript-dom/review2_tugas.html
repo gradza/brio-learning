@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daftar Tugas Interaktif — L20 Putaran 2</title>
+  <link rel="stylesheet" href="review2_tugas.css">
+</head>
+<body>
+  <main>
+    <h1>Daftar Tugas Interaktif</h1>
+
+    <div class="form-tambah">
+      <input type="text" id="input-tugas" placeholder="Tulis tugas baru..." aria-label="Tugas baru">
+      <button type="button" id="tombol-tambah">Tambah</button>
+    </div>
+    <p id="peringatan" class="peringatan" role="alert"></p>
+
+    <div class="filter" role="group" aria-label="Filter tugas">
+      <button type="button" class="filter aktif" data-filter="semua">Semua</button>
+      <button type="button" class="filter" data-filter="aktif">Aktif</button>
+      <button type="button" class="filter" data-filter="selesai">Selesai</button>
+    </div>
+
+    <p id="penghitung">0 tugas belum selesai</p>
+    <ul id="daftar-tugas"></ul>
+  </main>
+
+  <script src="review2_script.js"></script>
+</body>
+</html>

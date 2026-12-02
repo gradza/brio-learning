@@ -1,0 +1,14 @@
+GET /api/status:
+{"status":"ok","jumlahBuku":5} HTTP:200
+GET /api/buku?kategori=FIKSI (case-insensitive, harus 3 buku):
+3 buku: ['Laskar Pelangi', 'Bumi Manusia', 'Negeri 5 Menara']
+GET /api/buku?penulis=andrea (case-insensitive, harus 1 buku):
+1 buku: ['Laskar Pelangi']
+GET /api/buku?penulis=tere (tidak ada penulis Tere di data -> 0 buku, benar):
+0 buku
+GET /api/buku/3:
+{"id":3,"judul":"Filosofi Teras","penulis":"Henry Manampiring","tahun":2018,"kategori":"nonfiksi"} HTTP:200
+GET /api/buku/99:
+{"error":"Buku tidak ditemukan"} HTTP:404
+GET /api/salah:
+{"error":"Rute tidak ditemukan"} HTTP:404

@@ -1,0 +1,42 @@
+Harga acuan: $61,607.70 (close D1 2026-11-20, candle berjalan)
+Data: D1 60 candle (2026-09-22 s.d. 2026-11-20), H4 100 candle (2026-11-04 s.d. 2026-11-20)
+
+=== 3 ZONA SUPPORT TERDEKAT HARGA (rentang, bukan garis) ===
+1. $61,290.58 – $62,062.97 (lebar $772.39)
+   Swing pembentuk: 3 (2026-11-20, 2026-11-15, 2026-11-18)
+   Sentuhan: D1-60 3x + H4 6x + D1-200 10x = total 19x
+   Sentuhan terakhir: 2026-11-19; pantulan setelahnya naik 0.24% -> LEMAH
+2. $58,687.43 – $59,574.39 (lebar $886.96)
+   Swing pembentuk: 1 (2026-06-05)
+   Sentuhan: D1-60 0x + H4 0x + D1-200 5x = total 5x
+   Sentuhan terakhir: 2026-06-29; pantulan setelahnya naik 4.52% -> KUAT
+3. $57,800.19 – $58,115.01 (lebar $314.82)
+   Swing pembentuk: 2 (2026-07-01, 2026-06-25)
+   Sentuhan: D1-60 0x + H4 0x + D1-200 2x = total 2x
+   Sentuhan terakhir: 2026-07-01; pantulan setelahnya naik 9.25% -> KUAT
+
+=== 3 ZONA RESISTANCE TERDEKAT HARGA (rentang, bukan garis) ===
+1. $62,341.94 – $62,639.52 (lebar $297.58)
+   Swing pembentuk: 2 (2026-11-20, 2026-11-20)
+   Sentuhan: D1-60 1x + H4 3x = total 4x
+   Sentuhan terakhir: 2026-11-20; pantulan setelahnya n/a (sentuhan terakhir di candle berjalan) -> LEMAH
+2. $63,600.19 – $64,561.41 (lebar $961.21)
+   Swing pembentuk: 1 (2026-11-19)
+   Sentuhan: D1-60 1x + H4 5x = total 6x
+   Sentuhan terakhir: 2026-11-19; pantulan setelahnya turun 3.86% -> KUAT
+3. $65,268.00 – $66,132.01 (lebar $864.01)
+   Swing pembentuk: 6 (2026-11-17, 2026-11-17, 2026-11-15, 2026-11-16, 2026-11-16, 2026-11-15)
+   Sentuhan: D1-60 3x + H4 10x = total 13x
+   Sentuhan terakhir: 2026-11-17; pantulan setelahnya turun 5.87% -> KUAT
+
+ZONA TERPENTING UNTUK DIAMATI BESOK: SUPPORT $61,290.58 – $62,062.97 — sentuhan terbanyak (19x); harga sekarang $61,607.70 berada DI DALAM zona support terdekat $61.290–$62.063, menguji tepi bawahnya (pantulan terakhirnya lemah, hanya +0,24%), jadi bila candle besok tutup di bawah $61.290 zona ini resmi jebol dan berubah jadi resistance; bila bertahan, pantau resistance $65.268–$66.132 sebagai target pantulan berikutnya.
+
+KUIS PUTARAN 1: S/R digambar sebagai zona karena harga hampir tidak
+pernah memantul tepat di satu harga; zona menampung wick & likuiditas.
+Jawaban benar indeks 0.
+
+Catatan: support 2 & 3 ($58.687–$59.574 dan $57.800–$58.115) berasal dari
+D1 200 candle (2026-05-05 s.d. 2026-11-20) karena harga sedang di titik
+terendah 60 hari — di bawah $61.290 tidak ada support teruji dalam
+jendela 60 hari/H4. Candle D1 2026-11-20 masih berjalan saat data diambil
+(19:42 WIB), jadi close-nya bergerak antar pengambilan data.

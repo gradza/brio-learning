@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar HTML Semantik dari Nol — Blog Brio</title>
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 0; }
+    a:focus { outline: 3px solid #2563eb; outline-offset: 2px; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; }
+    header, main, footer { max-width: 720px; margin: 0 auto; padding: 1rem; }
+    nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#konten-utama">Lewati ke konten utama</a>
+  <header>
+    <p>Blog Brio</p>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#artikel">Artikel</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="konten-utama">
+    <article>
+      <h1>Belajar HTML Semantik dari Nol</h1>
+      <p><address>Ditulis oleh Brio</address> — <time datetime="2026-11-20">20 November 2026</time></p>
+      <figure>
+        <img src="struktur-html.jpg" alt="Diagram struktur halaman HTML dengan header, nav, main, dan footer">
+        <figcaption>Struktur halaman yang memakai tag semantik sesuai maknanya.</figcaption>
+      </figure>
+      <section>
+        <h2>Mengapa Tag Bermakna Itu Penting</h2>
+        <p>Tag semantik memberi tahu browser, mesin pencari, dan pembaca layar tentang arti tiap bagian halaman.</p>
+        <ul>
+          <li><code>&lt;header&gt;</code> untuk kepala halaman</li>
+          <li><code>&lt;nav&gt;</code> untuk navigasi</li>
+          <li><code>&lt;main&gt;</code> untuk konten utama</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Langkah Memulai</h2>
+        <p>Ikuti langkah berikut secara berurutan:</p>
+        <ol>
+          <li>Tentukan satu <code>&lt;h1&gt;</code> sebagai judul utama</li>
+          <li>Susun konten dalam <code>&lt;section&gt;</code> dengan <code>&lt;h2&gt;</code></li>
+          <li>Beri setiap gambar atribut <code>alt</code> yang deskriptif</li>
+        </ol>
+      </section>
+      <aside>
+        <h3>Tips Aksesibilitas</h3>
+        <p>Gambar murni dekoratif diberi <code>alt=""</code> agar pembaca layar melewatinya — kuis putaran ini: jawaban benar adalah alt kosong (indeks 2).</p>
+      </aside>
+    </article>
+  </main>
+  <footer>
+    <p>&copy; 2026 Blog Brio</p>
+  </footer>
+</body>
+</html>

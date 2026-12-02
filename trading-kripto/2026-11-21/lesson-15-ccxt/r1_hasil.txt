@@ -1,0 +1,61 @@
+[binance] OK  last=57264.9  ticker=3.708s  ohlcv=0.72s
+[kraken] OK  last=57284.5  ticker=2.074s  ohlcv=1.315s
+
+--- binance : 10 candle H1 BTC/USDT (terakhir) ---
+  1795197600000  O=59164.35 H=59312.74 L=58055.0 C=58418.01 V=2871.38411
+  1795201200000  O=58418.01 H=58905.39 L=57778.35 C=58558.66 V=3550.68666
+  1795204800000  O=58558.66 H=58790.01 L=58210.36 C=58467.51 V=2027.10262
+  1795208400000  O=58467.51 H=59410.63 L=58200.0 C=59012.81 V=1845.96825
+  1795212000000  O=59012.81 H=59318.66 L=58908.0 C=59170.56 V=1387.6981
+  1795215600000  O=59170.55 H=59294.0 L=58858.0 C=58951.51 V=773.74031
+  1795219200000  O=58951.51 H=59164.35 L=58880.0 C=59036.76 V=1392.76806
+  1795222800000  O=59036.77 H=59248.06 L=58910.1 C=59030.85 V=1140.16042
+  1795226400000  O=59030.84 H=59081.17 L=58578.45 C=58589.22 V=1488.77912
+  1795230000000  O=58589.23 H=58589.23 L=57006.0 C=57232.61 V=2525.18555
+  last=57264.9 bid=57263.43 ask=57263.44
+--- kraken : 10 candle H1 BTC/USDT (terakhir) ---
+  1795197600000  O=59167.7 H=59296.6 L=58031.2 C=58412.2 V=53.39739053
+  1795201200000  O=58412.1 H=58900.4 L=57659.4 C=58550.0 V=45.67824584
+  1795204800000  O=58539.1 H=58784.6 L=58210.1 C=58410.1 V=16.52739489
+  1795208400000  O=58445.3 H=59422.8 L=58209.9 C=59071.8 V=31.20431058
+  1795212000000  O=59070.9 H=59311.8 L=58930.1 C=59187.5 V=18.30020994
+  1795215600000  O=59181.5 H=59287.8 L=58876.2 C=58944.3 V=7.20637616
+  1795219200000  O=58951.5 H=59163.6 L=58896.1 C=59060.5 V=3.80091063
+  1795222800000  O=59053.6 H=59245.7 L=58916.4 C=59036.6 V=4.6266403
+  1795226400000  O=59058.4 H=59086.3 L=58590.7 C=58630.5 V=7.32487633
+  1795230000000  O=58590.8 H=58590.8 L=57000.0 C=57266.8 V=40.43654155
+  last=57284.5 bid=57209.3 ask=57285.8
+
+PERBANDINGAN HARGA TERAKHIR BTC/USDT:
+  Binance (via data-api.binance.vision): 57264.9
+  Kraken: 57284.5
+  Selisih: -19.60 USDT (-0.0342%)
+  Waktu respons ticker: Binance 3.708s vs Kraken 2.074s
+  Waktu respons OHLCV : Binance 0.72s vs Kraken 1.315s
+  Rate limit error: TIDAK ADA pada kedua exchange (enableRateLimit=True)
+
+KUIS PUTARAN 1 — L15 "Apa fungsi utama CCXT?"
+  Pertanyaan: Apa fungsi utama CCXT?
+  Opsi 0: "Menyediakan antarmuka terpadu untuk mengambil data dan bertransaksi di 100+ exchange dengan kode yang sama" <-- BENAR
+  Opsi 1: "Menjamin profit dari trading kripto" (salah — materi menegaskan CCXT tidak menjamin profit)
+  Opsi 2: "Menggantikan exchange dan menghapus biaya trading" (salah)
+  Opsi 3: "Menyimpan seed phrase pengguna secara otomatis" (salah — justru dilarang)
+  Jawaban: indeks 0. Sesuai quizAnswer di lessons-2026-11-21.json (0) dan isi materi.
+  Penalaran: materi menyatakan CCXT menyediakan antarmuka terpadu untuk 100+ exchange;
+  kode fetch_ticker/fetch_ohlcv yang sama dipakai untuk Binance dan Kraken di skrip ini —
+  terbukti langsung: satu kode, dua exchange, hasil berbeda hanya pada data.
+
+CATATAN JUJUR LINGKUNGAN:
+  - CCXT TIDAK terpasang di Python sistem VM (PEP 668 memblokir pip sistem).
+    Solusi: venv /tmp/venv-ccxt + pip install ccxt -> BERHASIL, CCXT v4.5.93.
+  - Endpoint default api.binance.com mengembalikan HTTP 451 dari VM ini
+    (geo-blocked). Dipakai data-api.binance.vision (endpoint publik resmi
+    Binance, data identik) dengan urls override .../api/v3.
+  - Egress proxy VM memakai TLS interception; bundle certifi venv tidak
+    mengenal CA-nya -> CA runtime ditambahkan ke cacert.pem venv.
+  - CCXT 4.5.93: opsi proxyUrl bentrok karena bug check_conflicting_proxies
+    (bool False dihitung "set"); dipakai httpsProxy sebagai gantinya.
+  - load_markets Binance default juga memanggil futures (fapi, 451), jadi
+    dibatasi options fetchMarkets=['spot'].
+  - Kraken berjalan penuh lewat endpoint defaultnya. Tidak ada API key,
+    tidak ada order, hanya data publik. Tidak ada error rate limit.

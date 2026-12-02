@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latihan PWA Offline</title>
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+<h1>Halo, PWA!</h1>
+<p>Halaman ini tetap bisa dibuka tanpa internet berkat service worker.</p>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js')
+    .then(() => console.log('SW terdaftar'))
+    .catch((e) => console.log('SW gagal:', e));
+}
+</script>
+</body>
+</html>

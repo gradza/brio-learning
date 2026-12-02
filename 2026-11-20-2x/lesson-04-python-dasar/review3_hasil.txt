@@ -1,0 +1,5 @@
+Nilai ujian ke-1 (0-100): Nilai ujian ke-2 (0-100): Nilai ujian ke-3 (0-100): Nilai ujian ke-4 (0-100): Nilai ujian ke-5 (0-100): Daftar nilai: [85, 72, 55, 90, 48]
+Total: 350
+Rata-rata: 70.0
+Lulus: 3, Belum lulus: 2
+Predikat kelas: Baik

@@ -1,0 +1,69 @@
+Data: SOL/USDT H4, 200 candle, 2026-10-18 20:00:00+00:00 s/d 2026-11-21 00:00:00+00:00 (UTC)
+Close pertama: 104.11 | Close terakhir: 67.86 | Tertinggi: 108.49 | Terendah: 67.86
+
+--- Nilai akhir (candle terakhir) ---
+SMA 20 : 72.75 | EMA 20 : 71.76
+SMA 200: 90.49 (hanya di candle terakhir) | EMA 200: 86.83
+Close terakhir 67.86: di bawah semua MA
+
+--- 5 momen pertama harga memotong SMA 20 / EMA 20 ---
+  2026-10-27 16:00 UTC | close 101.16 | memotong SMA20 ke ATAS
+  2026-10-27 20:00 UTC | close 101.35 | memotong EMA20 ke ATAS
+  2026-10-28 12:00 UTC | close 101.05 | memotong SMA20 ke BAWAH
+  2026-10-28 12:00 UTC | close 101.05 | memotong EMA20 ke BAWAH
+  2026-10-28 16:00 UTC | close 103.06 | memotong SMA20 ke ATAS
+  2026-10-28 16:00 UTC | close 103.06 | memotong EMA20 ke ATAS
+  2026-10-29 00:00 UTC | close 99.69 | memotong SMA20 ke BAWAH
+  2026-10-29 00:00 UTC | close 99.69 | memotong EMA20 ke BAWAH
+  2026-10-29 12:00 UTC | close 102.70 | memotong SMA20 ke ATAS
+  2026-10-29 12:00 UTC | close 102.70 | memotong EMA20 ke ATAS
+  2026-10-29 16:00 UTC | close 99.82 | memotong SMA20 ke BAWAH
+  2026-10-29 16:00 UTC | close 99.82 | memotong EMA20 ke BAWAH
+Total persilangan (SMA20+EMA20): 24
+
+--- Kecepatan reaksi (lag MA setelah titik balik harga) ---
+  SMA20: lag = [5, 1, 20, 1, 15, 1, 11, 4] | rata-rata 7.2 candle (dari 8 titik balik terukur)
+  EMA20: lag = [1, 20, 1, 15, 1, 11, 4] | rata-rata 7.6 candle (dari 7 titik balik terukur)
+
+--- Harga vs EMA 200 ---
+Persilangan harga vs EMA 200: 7 kali
+  2026-10-19 16:00 UTC | close 104.03 | ke BAWAH
+  2026-10-19 20:00 UTC | close 105.08 | ke ATAS
+  2026-10-20 08:00 UTC | close 104.12 | ke BAWAH
+  2026-10-20 12:00 UTC | close 105.89 | ke ATAS
+  2026-10-22 16:00 UTC | close 103.63 | ke BAWAH
+  2026-10-23 08:00 UTC | close 104.54 | ke ATAS
+  2026-10-23 16:00 UTC | close 103.56 | ke BAWAH
+
+--- Sudut baru R3: berapa % persilangan yang BERBALIK dalam 5 candle (sinyal palsu)? ---
+  Persilangan SMA20/EMA20: 7/24 berbalik dalam 5 candle (29% sinyal palsu menurut ukuran ini)
+  Persilangan EMA 200: 4/7 berbalik dalam 5 candle (57% bila ada)
+
+--- Konteks 5 persilangan pertama: tren jelas atau sideways? ---
+  2026-10-27 16:00 UTC | SMA20 ke ATAS | slope EMA20 5-candle -0.50% | deviasi -0.18% | SIDEWAYS/CHOPPY
+  2026-10-27 20:00 UTC | EMA20 ke ATAS | slope EMA20 5-candle -0.34% | deviasi +0.01% | SIDEWAYS/CHOPPY
+  2026-10-28 12:00 UTC | SMA20 ke BAWAH | slope EMA20 5-candle +0.22% | deviasi -0.50% | SIDEWAYS/CHOPPY
+  2026-10-28 16:00 UTC | SMA20 ke ATAS | slope EMA20 5-candle +0.36% | deviasi +1.33% | SIDEWAYS/CHOPPY
+  2026-10-29 00:00 UTC | SMA20 ke BAWAH | slope EMA20 5-candle +0.08% | deviasi -1.86% | SIDEWAYS/CHOPPY
+
+--- Kuis latihan (data nyata) ---
+Q: Garis MA mana yang paling jarang disilangi harga pada SOL H4 ini, dan mengapa?
+A: EMA 200 (hanya 7 kali) vs SMA20/EMA20 (24 kali).
+   Penalaran: MA periode panjang bergerak lambat dan halus, jadi harga
+   jarang bolak-balik menembusnya; MA 20 yang responsif justru sering
+   disilangi saat harga choppy — persis peringatan materi bahwa MA
+   bekerja buruk di ranging dan crossover selalu terlambat.
+
+Catatan jujur: EMA 200 awal periode masih pemanasan (seed = close pertama);
+SMA 200 hanya terdefinisi di candle terakhir karena data cuma 200 candle.
+
+Catatan jujur R3: pada SOL H4 ini lag rata-rata EMA 20 (7,6 candle) justru
+sedikit LEBIH BESAR dari SMA 20 (7,2) — berlawanan dengan teori. Penyebabnya
+metodologi: lag diukur dari candle pertama slope MA berbalik, dan 1 dari 8
+titik balik tidak terukur untuk EMA (tidak berbalik dalam 21 candle), plus
+outlier lag 15-20 candle mendominasi rata-rata. Jadi klaim "EMA lebih cepat"
+terbukti di BTC H4 R1 (5,2 vs 5,8) dan ETH H1 R2 (2,4 vs 3,7), tetapi TIDAK
+terbukti di SOL H4 R3 — perbedaan kecil ini adalah noise pengukuran, bukan
+bukti EMA lebih lambat. Pelajaran: satu metrik lag pada 8 titik balik tidak
+cukup untuk menggeneralisasi; EMA lebih cepat secara konstruksi (bobot
+harga terbaru), tetapi pada data choppy keunggulannya bisa tertutup noise.

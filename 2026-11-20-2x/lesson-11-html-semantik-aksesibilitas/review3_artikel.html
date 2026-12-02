@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Teknologi — Blog Brio</title>
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 0; }
+    a:focus, button:focus, input:focus, textarea:focus { outline: 3px solid #2563eb; outline-offset: 2px; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; }
+    header, main, footer { max-width: 720px; margin: 0 auto; padding: 1rem; }
+    nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; }
+    form { display: grid; gap: .5rem; max-width: 420px; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#konten-utama">Lewati ke konten utama</a>
+  <header>
+    <p>Blog Brio</p>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#artikel">Artikel</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="konten-utama">
+    <article>
+      <h1>Blog Teknologi</h1>
+      <h2>Belajar Git dari Nol</h2>
+      <p><time datetime="2026-11-20">20 November 2026</time></p>
+      <figure>
+        <img src="git-branch.jpg" alt="Diagram cabang Git yang bercabang dari main lalu digabung kembali">
+        <figcaption>Cabang Git memungkinkan eksperimen tanpa merusak kode utama.</figcaption>
+      </figure>
+      <img src="hiasan.png" alt="">
+      <section>
+        <h3>Commit Kecil dan Sering</h3>
+        <p>Commit kecil lebih mudah ditinjau dan lebih mudah dibatalkan jika ada kesalahan.</p>
+      </section>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Tinggalkan komentar</legend>
+          <label for="nama">Nama:</label>
+          <input type="text" id="nama" name="nama" required>
+          <label for="komentar">Komentar:</label>
+          <textarea id="komentar" name="komentar" rows="4" required></textarea>
+          <button type="submit">Kirim komentar</button>
+        </fieldset>
+      </form>
+    </article>
+    <article>
+      <h2>Docker untuk Pemula</h2>
+      <p><time datetime="2026-11-20">20 November 2026</time></p>
+      <section>
+        <h3>Container Bukan Mesin Virtual</h3>
+        <p>Container berbagi kernel sistem operasi, sehingga lebih ringan dan lebih cepat dinyalakan daripada mesin virtual.</p>
+      </section>
+    </article>
+    <aside>
+      <h2>Artikel Terkait</h2>
+      <ul>
+        <li><a href="#git">Belajar Git dari Nol</a></li>
+        <li><a href="#docker">Docker untuk Pemula</a></li>
+        <li><a href="#cicd">CI/CD dengan GitHub Actions</a></li>
+      </ul>
+    </aside>
+  </main>
+  <footer>
+    <p>Ditulis oleh Brio — Blog Brio &copy; 2026</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI untuk Pemula — Blog Brio</title>
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 0; }
+    a:focus { outline: 3px solid #2563eb; outline-offset: 2px; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; }
+    header, main, footer { max-width: 720px; margin: 0 auto; padding: 1rem; }
+    nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#konten-utama">Lewati ke konten utama</a>
+  <header>
+    <p>Blog Brio</p>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#artikel">Artikel</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="konten-utama">
+    <article>
+      <h1>AI untuk Pemula: Apa yang Sebenarnya Dilakukan Model Bahasa</h1>
+      <p><time datetime="2026-11-20">20 November 2026</time></p>
+      <figure>
+        <img src="ai-model.jpg" alt="Ilustrasi jaringan saraf yang memproses teks menjadi prediksi kata berikutnya">
+        <figcaption>Model bahasa memprediksi kata berikutnya dari konteks sebelumnya.</figcaption>
+      </figure>
+      <img src="hiasan.png" alt="">
+      <section>
+        <h2>Model Hanya Memprediksi Kata Berikutnya</h2>
+        <p>Di balik jawaban yang tampak pintar, model bahasa bekerja dengan satu tugas sederhana yang diulang: menebak kata berikutnya yang paling mungkin.</p>
+        <h3>Latihan Membuat Model Paham Konteks</h3>
+        <p>Semakin panjang konteks yang diberikan, semakin tepat prediksi model — tetapi konteks yang salah juga membuat jawabannya salah.</p>
+      </section>
+      <section>
+        <h2>Batasan yang Perlu Diingat</h2>
+        <p>Model bisa salah dengan percaya diri, datanya bisa kedaluwarsa, dan ia tidak benar-benar memahami dunia seperti manusia.</p>
+        <h3>Cara Memverifikasi Jawaban AI</h3>
+        <p>Periksa sumbernya, uji kodenya dengan menjalankannya, dan jangan terima angka tanpa bukti.</p>
+      </section>
+      <aside>
+        <h2>Artikel Terkait</h2>
+        <ul>
+          <li><a href="#numpy">Python untuk AI: NumPy</a></li>
+          <li><a href="#prompt">Prompt Engineering untuk Developer</a></li>
+          <li><a href="#rag">RAG: Retrieval Augmented Generation</a></li>
+        </ul>
+      </aside>
+      <form action="#" method="post">
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" name="nama" required>
+        <label for="komentar">Komentar:</label>
+        <textarea id="komentar" name="komentar" rows="4" required></textarea>
+        <button type="submit">Kirim komentar</button>
+      </form>
+    </article>
+  </main>
+  <footer>
+    <p>Ditulis oleh Brio — Blog Brio &copy; 2026</p>
+  </footer>
+</body>
+</html>

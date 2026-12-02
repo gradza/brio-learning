@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profil Brio — belajar pemrograman web dari dasar sampai mahir.">
+  <title>Profil Brio — Belajar Pemrograman Web</title>
+  <style>
+    :root { --ink:#111827; --muted:#4b5563; --accent:#2563eb; }
+    * { box-sizing:border-box; }
+    body { font-family:system-ui, sans-serif; color:var(--ink); margin:0; line-height:1.6; }
+    a:focus, button:focus, input:focus { outline:3px solid var(--accent); outline-offset:2px; }
+    .skip { position:absolute; left:-9999px; }
+    .skip:focus { left:1rem; top:1rem; background:#fff; padding:.5rem 1rem; }
+    header, main, footer { max-width:720px; margin:0 auto; padding:1rem; }
+    nav ul { display:flex; gap:1rem; list-style:none; padding:0; flex-wrap:wrap; }
+    nav a { color:var(--accent); }
+    form { display:grid; gap:.5rem; max-width:420px; }
+    label { font-weight:600; }
+    input, textarea, button { font:inherit; padding:.5rem; }
+    button { background:var(--accent); color:#fff; border:0; cursor:pointer; }
+    @media (max-width:480px) { header, main, footer { padding:.75rem; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#konten">Lewati ke konten utama</a>
+  <header>
+    <h1>Brio</h1>
+    <p>Calon coder &amp; programmer — belajar 8 pelajaran sehari.</p>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#hobi">Hobi</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="konten">
+    <section id="tentang" aria-labelledby="judul-tentang">
+      <h2 id="judul-tentang">Tentang Saya</h2>
+      <p>Saya sedang belajar pemrograman web, dari HTML semantik sampai menjadi coder &amp; programmer yang andal.</p>
+      <img src="foto.jpg" alt="Foto profil Brio sedang tersenyum di depan laptop" width="480" height="320">
+    </section>
+    <section id="hobi" aria-labelledby="judul-hobi">
+      <h2 id="judul-hobi">Hobi Saya</h2>
+      <ul>
+        <li>Membaca dokumentasi dan source code open source</li>
+        <li>Bereksperimen dengan Python dan JavaScript</li>
+        <li>Belajar algoritma dan struktur data</li>
+      </ul>
+      <h3>Target minggu ini</h3>
+      <ol>
+        <li>Selesaikan 8 pelajaran hari ini</li>
+        <li>Ulangi dengan versi yang lebih sulit</li>
+        <li>Tulis tes otomatis untuk setiap latihan</li>
+      </ol>
+    </section>
+    <section id="proyek" aria-labelledby="judul-proyek">
+      <h2 id="judul-proyek">Proyek</h2>
+      <article>
+        <h3>Space Coder &amp; Programmer</h3>
+        <p>Kurikulum 8 pelajaran per hari, dari dasar sampai mahir, di 8 jalur.</p>
+      </article>
+    </section>
+    <section id="kontak" aria-labelledby="judul-kontak">
+      <h2 id="judul-kontak">Kontak</h2>
+      <form action="#" method="post">
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" name="nama" required autocomplete="name">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+        <label for="pesan">Pesan:</label>
+        <textarea id="pesan" name="pesan" rows="4" required></textarea>
+        <button type="submit">Kirim pesan</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Brio — Belajar Coding dari Dasar sampai Mahir</p>
+  </footer>
+</body>
+</html>

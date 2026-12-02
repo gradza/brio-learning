@@ -1,0 +1,7 @@
+OK: GET /users/2 -> (200, 'Ervin Howell (Antonette)')
+OK: GET /posts?userId=2 -> (200, '10 post, semua userId=2')
+OK: GET /albums?userId=2 -> (200, '10 album, semua userId=2')
+OK: POST /comments -> (201, 'id baru 501')
+OK: GET /posts/5 -> (200, 'nesciunt quas odio')
+
+Semua 5/5 panggilan lulus (GET user 2 + POST 201).

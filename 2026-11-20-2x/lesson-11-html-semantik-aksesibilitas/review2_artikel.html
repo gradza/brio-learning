@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cara Kerja Internet untuk Pemula — Blog Brio</title>
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 0; }
+    a:focus { outline: 3px solid #2563eb; outline-offset: 2px; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; }
+    header, main, footer { max-width: 720px; margin: 0 auto; padding: 1rem; }
+    nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#konten-utama">Lewati ke konten utama</a>
+  <header>
+    <p>Blog Brio</p>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#artikel">Artikel</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="konten-utama">
+    <article>
+      <h1>Cara Kerja Internet untuk Pemula</h1>
+      <p><time datetime="2026-11-20">20 November 2026</time> — oleh Brio</p>
+      <figure>
+        <img src="internet.jpg" alt="Ilustrasi komputer yang terhubung ke server melalui jaringan internet">
+        <figcaption>Permintaan dari browser diteruskan ke server, lalu server membalas dengan halaman.</figcaption>
+      </figure>
+      <section>
+        <h2>Dari Browser ke Server</h2>
+        <p>Saat kamu mengetik alamat web, browser mengirim permintaan HTTP ke server. Server mencari halaman yang diminta, lalu mengirimkannya kembali sebagai respons.</p>
+        <p>Proses ini terjadi dalam hitungan milidetik, tetapi melibatkan banyak langkah: DNS, koneksi, permintaan, dan respons.</p>
+      </section>
+      <section>
+        <h2>Apa Itu DNS</h2>
+        <p>DNS bekerja seperti buku telepon internet: ia mengubah nama domain yang mudah diingat menjadi alamat IP yang dipahami komputer.</p>
+      </section>
+      <section>
+        <h2>Mengapa HTTPS Penting</h2>
+        <p>HTTPS mengenkripsi data antara browser dan server, sehingga kata sandi dan data pribadi tidak bisa dibaca orang lain di tengah jalan.</p>
+      </section>
+      <img src="garis-pemisah.png" alt="">
+      <aside>
+        <h2>Artikel Terkait</h2>
+        <ul>
+          <li><a href="#http">HTTP dan REST API Dasar</a></li>
+          <li><a href="#html">HTML Semantik dan Aksesibilitas</a></li>
+          <li><a href="#css">CSS Layout: Flexbox dan Grid</a></li>
+        </ul>
+      </aside>
+    </article>
+  </main>
+  <footer>
+    <p>&copy; 2026 Blog Brio</p>
+  </footer>
+</body>
+</html>

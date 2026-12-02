@@ -1,0 +1,67 @@
+======================================================================
+L22 PUTARAN 3 — BIAS D1 JENDELA LAMA (100 candle pertama) vs SEKARANG
+======================================================================
+
+=== BTCUSDT/USDT — D1 jendela lama (100 candle, 2026-07-25 s/d 2026-11-01) ===
+  Close akhir jendela : 78,354.00 USD
+  EMA 200 (aproksimasi, 100 candle): 73,058.17 — harga DI ATAS (+7.25%)
+  Struktur            : LH + LL (downtrend)
+  Swing high terakhir : 81,971.00 (2026-10-29)
+  Swing low terakhir  : 79,220.74 (2026-10-24)
+  => BIAS D1 (jendela lama): NETRAL
+  vs BIAS D1 putaran 1 (jendela penuh): BEARISH  => BERUBAH
+
+=== ETHUSDT/USDT — D1 jendela lama (100 candle, 2026-07-25 s/d 2026-11-01) ===
+  Close akhir jendela : 2,275.31 USD
+  EMA 200 (aproksimasi, 100 candle): 2,201.53 — harga DI ATAS (+3.35%)
+  Struktur            : LH + LL (downtrend)
+  Swing high terakhir : 2,391.55 (2026-10-28)
+  Swing low terakhir  : 2,282.46 (2026-10-24)
+  => BIAS D1 (jendela lama): NETRAL
+  vs BIAS D1 putaran 1 (jendela penuh): NETRAL-BEARISH  => BERUBAH
+
+=== SOLUSDT/USDT — D1 jendela lama (100 candle, 2026-07-25 s/d 2026-11-01) ===
+  Close akhir jendela : 94.53 USD
+  EMA 200 (aproksimasi, 100 candle): 91.35 — harga DI ATAS (+3.48%)
+  Struktur            : LH + LL (downtrend)
+  Swing high terakhir : 103.85 (2026-10-28)
+  Swing low terakhir  : 98.62 (2026-10-24)
+  => BIAS D1 (jendela lama): NETRAL
+  vs BIAS D1 putaran 1 (jendela penuh): BEARISH  => BERUBAH
+
+======================================================================
+B. BIAS W1 BTC — HTF DI ATAS D1 (40 candle)
+======================================================================
+  Close W1 terakhir : 58,316.62 USD (terakhir 2026-11-16)
+  EMA 200 (W1)      : 69,124.81 [APROKSIMASI KUAT: hanya 40 candle]
+  EMA 50 (W1)       : 71,783.15 — harga DI BAWAH EMA 50
+  Posisi vs EMA 200 : DI BAWAH (-15.64%)
+  Swing high W1     : 87,395.67 (2026-09-21) vs 82,300.00
+  Swing low W1      : 74,967.97 (2026-09-14) vs 57,800.19
+  Kesimpulan W1: struktur W1 masih HH+HL (swing high terakhir
+  87,395.67 > 82,300.00; swing low terakhir 74,967.97 > 57,800.19),
+  TETAPI harga jauh di bawah EMA 200 dan EMA 50 W1. Jadi W1 itu
+  campuran: rezim mingguan melemah (harga < EMA), struktur mingguan
+  belum patah. W1 TIDAK mengonfirmasi penuh bias D1 bearish, juga
+  tidak membatalkannya — W1 lebih lambat. EMA 200 W1 dari 40 candle
+  TIDAK boleh dipakai sendirian.
+
+KESIMPULAN PUTARAN 3: Bias HTF bukan label permanen — bandingkan
+bias jendela lama vs jendela penuh di atas. Perubahan bias adalah
+informasi (rezim berganti), bukan kesalahan peta. Selalu tulis
+tanggal jendela data di samping bias yang dilaporkan.
+
+KUIS REVIEW 3 (buatan mandiri dari materi L22 — bukan kuis Space)
+----------------------------------------------------------------------
+  Pertanyaan: Setelah CHoCH bearish di D1 — harga menutup di bawah
+  HL terakhir — apa yang menegaskan bahwa reversal benar terjadi?
+  Opsi 0: Satu candle hijau pada candle berikutnya
+  Opsi 1: Harga membuat LH lalu LL berikutnya dan gagal kembali ke
+          atas level yang ditembus saat retest
+  Opsi 2: EMA 9 memotong EMA 21 ke atas di M15
+  Opsi 3: Volume M15 naik sebentar lalu turun lagi
+  PENALARAN: materi L22 (dan L19 CHoCH) — CHoCH hanya peringatan
+  dini; reversal ditegaskan bila harga membuat LH dan LL berikutnya
+  serta gagal kembali di atas level yang ditembus saat retest.
+  Satu candle hijau atau sinyal M15 tidak menegaskan reversal D1.
+  => JAWABAN: indeks 1 — BENAR.

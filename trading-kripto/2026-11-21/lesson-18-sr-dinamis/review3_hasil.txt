@@ -1,0 +1,67 @@
+Data: ETH/USDT D1, 120 candle, 2026-07-25 00:00:00+00:00 s/d 2026-11-21 00:00:00+00:00
+Harga terakhir: 1609.07 USDT
+
+Total swing low: 16, swing high: 17
+Swing low (10 terakhir):
+  idx 61 | 2026-09-24 00:00 | low 2600.15
+  idx 65 | 2026-09-28 00:00 | low 2635.69
+  idx 69 | 2026-10-02 00:00 | low 2650.88
+  idx 75 | 2026-10-08 00:00 | low 2406.11
+  idx 82 | 2026-10-15 00:00 | low 2318.00
+  idx 85 | 2026-10-18 00:00 | low 2329.00
+  idx 91 | 2026-10-24 00:00 | low 2282.46
+  idx 97 | 2026-10-30 00:00 | low 2174.08
+  idx 103 | 2026-11-05 00:00 | low 2206.28
+  idx 113 | 2026-11-15 00:00 | low 1711.08
+
+=== TRENDLINE NAIK (A) — sentuhan terbanyak sebelum jebol ===
+Titik 1: idx 7 | 2026-08-01 00:00 | low 1822.06
+Titik 2: idx 17 | 2026-08-11 00:00 | low 1853.62
+Kemiringan: +3.16 USDT per candle D1
+Sentuhan garis bawah SEBELUM garis jebol: 4x (pantulan close 4x, hanya wick 0x)
+    -> idx 19 2026-08-13 00:00 low 1863.67 (garis 1859.93) close 1886.15 | pantulan close
+    -> idx 20 2026-08-14 00:00 low 1864.28 (garis 1863.09) close 1882.20 | pantulan close
+    -> idx 22 2026-08-16 00:00 low 1869.17 (garis 1869.40) close 1876.00 | pantulan close
+    -> idx 23 2026-08-17 00:00 low 1872.46 (garis 1872.56) close 1913.60 | pantulan close
+GARIS JEBOL (close pertama di bawah garis): idx 106 2026-11-08 00:00 close 2127.46 (garis 2134.50)
+
+=== TRENDLINE NAIK (B) — pasangan naik TERAKHIR (paling baru) ===
+Titik 1: idx 97 | 2026-10-30 00:00 | low 2174.08
+Titik 2: idx 103 | 2026-11-05 00:00 | low 2206.28
+Kemiringan: +5.37 USDT per candle D1
+Sentuhan garis bawah SEBELUM garis jebol: 2x (pantulan close 2x, hanya wick 0x)
+    -> idx 104 2026-11-06 00:00 low 2210.00 (garis 2211.65) close 2238.67 | pantulan close
+    -> idx 105 2026-11-07 00:00 low 2223.15 (garis 2217.01) close 2240.24 | pantulan close
+GARIS JEBOL (close pertama di bawah garis): idx 106 2026-11-08 00:00 close 2127.46 (garis 2222.38)
+
+=== CHANNEL (garis atas paralel, dari trendline A) ===
+Jangkar garis atas: swing high idx 27 | 2026-08-21 00:00 | high 2546.78
+Lebar channel (offset vertikal): 661.60 USDT
+Sentuhan garis atas SETELAH jangkar, sebelum jebol: 3x (pantulan close 3x, hanya wick 0x)
+    -> idx 33 2026-08-27 00:00 high 2566.53 (garis 2565.72) close 2510.94 | pantulan close
+    -> idx 51 2026-09-14 00:00 high 2615.00 (garis 2622.52) close 2515.75 | pantulan close
+    -> idx 55 2026-09-18 00:00 high 2646.00 (garis 2635.15) close 2612.14 | pantulan close
+GARIS ATAS JEBOL (close pertama di atas garis): idx 57 2026-09-20 00:00 close 2645.21 (garis 2641.46)
+
+=== RENCANA JIKA HARGA MENUTUP DI LUAR GARIS BAWAH ===
+1. Penutupan D1 di bawah garis bawah = trendline naik GAGAL (wick saja belum cukup).
+2. Jangan langsung short: tunggu retest garis dari bawah — bila retest ditolak
+   (close tetap di bawah garis), garis berubah jadi resistance dinamis.
+3. Batalkan bias naik; acu ke support horizontal berikutnya (L10: zona
+   1575.93-1587.01; di bawah itu tidak ada zona teruji dalam data D1 ini).
+Paper only — tanpa order nyata, tanpa uang asli.
+
+=== KUIS PUTARAN 1 (verifikasi) ===
+Pertanyaan: Trendline uptrend yang valid umumnya ditarik dengan cara apa?
+Opsi 0: Menghubungkan dua atau lebih swing low yang makin tinggi
+Opsi 1: Menghubungkan harga penutupan acak tanpa pola
+Opsi 2: Hanya memakai satu titik harga
+Opsi 3: Menggambar garis horizontal saja
+Jawaban: indeks 0 — BENAR. Sesuai materi: trendline naik menghubungkan dua
+atau lebih swing low yang makin tinggi; makin banyak titik sentuh, makin diperhatikan.
+
+=== KESIMPULAN JUJUR PUTARAN 3 (ETH D1) ===
+- Trendline (A) 1-11 Agu (120 candle D1): 4 sentuhan pantulan close, lalu garis bertahan ~80 hari dan JEBOL pada 8 Nov 00:00 UTC (close 2127.46 di bawah garis 2134.50). Channel atas (lebar 661.60 USDT): 3 sentuhan pantulan close, jebol ke atas 20 Sep (close 2645.21 di atas garis 2641.46).
+- Trendline (B) TERAKHIR 30 Okt-5 Nov: 2 sentuhan (6-7 Nov, pantulan close), lalu JEBOL 8 Nov 00:00 UTC (close 2127.46 di bawah garis 2222.38) — jebol yang sama dengan garis (A), dua garis berbeda jebol di candle yang sama.
+- Pola konsisten di semua timeframe/aset: trendline naik terakhir jebol pada 8 Nov (D1), 19 Nov (BTC H4), 20 Nov (ETH H4). Tidak ada trendline naik yang masih utuh saat ini — bias naik batal di semua timeframe yang diperiksa. Rencana: tunggu retest garis dari bawah; bila ditolak, garis jadi resistance dinamis.
+- Paper only. Tidak ada order, tidak ada uang asli.

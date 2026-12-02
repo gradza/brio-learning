@@ -1,0 +1,108 @@
+==============================================================================
+L21 PUTARAN 3 RESMI (reviewId 33) — R:R MINIMUM 1:2 & EXPECTANCY, H4
+Periode data : 2026-10-18 20:00:00+00:00 s.d. 2026-11-21 00:00:00+00:00 (200 candle H4, Binance)
+Modal simulasi: $10,000 | Risiko 0.5% per trade -> 1R = $50
+Aturan: swing fraktal (jendela 2 candle), entry = close 2 candle setelah
+swing, stop = level swing, target = entry +/- R x jarak risiko,
+horizon maks 24 candle H4 (4 hari), kena duluan yang menang;
+stop & target kena dalam 1 candle yang sama -> KALAH (konservatif).
+==============================================================================
+
+15 SETUP (entry/stop/target dari data nyata; hasil simulasi):
+------------------------------------------------------------------------------
+# 1 SOL SHORT R:R 1:2.0 entry $    104.41 | stop $    105.69 | target $    101.85
+     risiko $      1.28 | entry 20 Oct 2026 04:00 UTC (swing #6) | hasil -1.00R (stop kena dulu -> KALAH, candle #10)
+# 2 BTC LONG  R:R 1:3.0 entry $ 81,504.32 | stop $ 81,200.00 | target $ 82,417.28
+     risiko $    304.32 | entry 20 Oct 2026 08:00 UTC (swing #7) | hasil +3.00R (target kena dulu -> MENANG, candle #10)
+# 3 ETH LONG  R:R 1:1.5 entry $  2,384.68 | stop $  2,372.62 | target $  2,402.77
+     risiko $     12.06 | entry 20 Oct 2026 08:00 UTC (swing #7) | hasil +1.50R (target kena dulu -> MENANG, candle #10)
+# 4 BTC LONG  R:R 1:2.0 entry $ 80,416.01 | stop $ 79,368.67 | target $ 82,510.69
+     risiko $  1,047.34 | entry 26 Oct 2026 08:00 UTC (swing #43) | hasil -1.00R (stop kena dulu -> KALAH, candle #66)
+# 5 ETH SHORT R:R 1:3.0 entry $  2,324.55 | stop $  2,344.72 | target $  2,264.04
+     risiko $     20.17 | entry 26 Oct 2026 20:00 UTC (swing #46) | hasil -1.00R (stop kena dulu -> KALAH, candle #52)
+# 6 SOL SHORT R:R 1:1.5 entry $    100.95 | stop $    102.73 | target $     98.28
+     risiko $      1.78 | entry 26 Oct 2026 20:00 UTC (swing #46) | hasil -1.00R (stop kena dulu -> KALAH, candle #57)
+# 7 SOL LONG  R:R 1:2.0 entry $     95.60 | stop $     95.26 | target $     96.28
+     risiko $      0.34 | entry 01 Nov 2026 04:00 UTC (swing #78) | hasil -1.00R (stop kena dulu -> KALAH, candle #81)
+# 8 BTC SHORT R:R 1:3.0 entry $ 77,799.29 | stop $ 78,285.00 | target $ 76,342.16
+     risiko $    485.71 | entry 01 Nov 2026 16:00 UTC (swing #81) | hasil -1.00R (stop kena dulu -> KALAH, candle #84)
+# 9 ETH SHORT R:R 1:1.5 entry $  2,286.62 | stop $  2,317.84 | target $  2,239.79
+     risiko $     31.22 | entry 02 Nov 2026 08:00 UTC (swing #85) | hasil +1.50R (target kena dulu -> MENANG, candle #89)
+#10 BTC LONG  R:R 1:2.0 entry $ 73,870.02 | stop $ 73,510.00 | target $ 74,590.06
+     risiko $    360.02 | entry 09 Nov 2026 04:00 UTC (swing #126) | hasil +2.00R (target kena dulu -> MENANG, candle #129)
+#11 SOL LONG  R:R 1:3.0 entry $     85.57 | stop $     85.02 | target $     87.22
+     risiko $      0.55 | entry 09 Nov 2026 04:00 UTC (swing #126) | hasil +3.00R (target kena dulu -> MENANG, candle #129)
+#12 ETH SHORT R:R 1:1.5 entry $  2,135.24 | stop $  2,151.90 | target $  2,110.25
+     risiko $     16.66 | entry 09 Nov 2026 20:00 UTC (swing #130) | hasil +1.50R (target kena dulu -> MENANG, candle #133)
+#13 BTC SHORT R:R 1:2.0 entry $ 64,882.87 | stop $ 65,696.16 | target $ 63,256.29
+     risiko $    813.29 | entry 16 Nov 2026 20:00 UTC (swing #172) | hasil +2.00R (target kena dulu -> MENANG, candle #184)
+#14 ETH SHORT R:R 1:3.0 entry $  1,820.67 | stop $  1,866.89 | target $  1,682.01
+     risiko $     46.22 | entry 16 Nov 2026 20:00 UTC (swing #172) | hasil +3.00R (target kena dulu -> MENANG, candle #196)
+#15 SOL SHORT R:R 1:1.5 entry $     71.58 | stop $     72.92 | target $     69.57
+     risiko $      1.34 | entry 16 Nov 2026 20:00 UTC (swing #172) | hasil -1.00R (stop kena dulu -> KALAH, candle #176)
+
+==============================================================================
+HASIL PER KELOMPOK & TOTAL (1R = $50):
+------------------------------------------------------------------------------
+
+Kelompok R:R 1:2.0 (n=5):
+   Menang 2/5 -> win rate = 40.0%
+   Rata-rata win  = 2.00R   | rata-rata loss = 1.00R
+   Expectancy = 0.40 x 2.00 - 0.60 x 1.00 = +0.200R per trade
+   Total kelompok = +1.0R = $+50.00
+   Breakeven win rate kelompok ini = 1/(1+2.0) = 33.3% (di bawah itu expectancy negatif)
+
+Kelompok R:R 1:3.0 (n=5):
+   Menang 3/5 -> win rate = 60.0%
+   Rata-rata win  = 3.00R   | rata-rata loss = 1.00R
+   Expectancy = 0.60 x 3.00 - 0.40 x 1.00 = +1.400R per trade
+   Total kelompok = +7.0R = $+350.00
+   Breakeven win rate kelompok ini = 1/(1+3.0) = 25.0% (di bawah itu expectancy negatif)
+
+Kelompok R:R 1:1.5 (n=5):
+   Menang 3/5 -> win rate = 60.0%
+   Rata-rata win  = 1.50R   | rata-rata loss = 1.00R
+   Expectancy = 0.60 x 1.50 - 0.40 x 1.00 = +0.500R per trade
+   Total kelompok = +2.5R = $+125.00
+   Breakeven win rate kelompok ini = 1/(1+1.5) = 40.0% (di bawah itu expectancy negatif)
+
+TOTAL 15 trade:
+   Menang 8/15 -> win rate = 53.3%
+   Rata-rata win = 2.19R | rata-rata loss = 1.00R
+   Expectancy = 0.533 x 2.19 - 0.467 x 1.00 = +0.700R per trade
+   Total = +10.5R = $+525.00 dari modal $10,000 (+5.25%)
+
+==============================================================================
+KESIMPULAN:
+- Kelompok 1:2 TETAP POSITIF (+0.20R/trade) meski win
+  rate-nya hanya 40% (< 50%): karena tiap kemenangan membayar 2R, breakeven-
+  nya cuma 33,3% — di bawah 40% itu. Inilah gunanya R:R minimum 1:2.
+- Kelompok 1:3 paling menguntungkan (+1.40R/trade, WR 60%), dan 1:1,5 juga positif (+0.50R/trade, WR 60%).
+- KOREKSI JUJUR terhadap premis soal: dalam sampel 15 trade ini kelompok
+  1:1,5 TIDAK negatif dan TIDAK ber-win-rate tertinggi (seri 60% dengan
+  1:3). Tapi premis itu tetap BISA terjadi, dan alasannya murni matematika:
+  breakeven 1:1,5 adalah 40% — tertinggi dari ketiganya (1:2 = 33,3%,
+  1:3 = 25%). Contoh: WR 38% (tertinggi, mis. vs 1:3 yang 30%) pada 1:1,5
+  memberi expectancy 0,38x1,5 - 0,62x1 = -0,05R (negatif), sementara 1:3
+  pada WR 30% memberi 0,30x3 - 0,70x1 = +0,20R (positif). Jadi win rate
+  tertinggi saja tidak menjamin untung — yang menentukan adalah kombinasi
+  win rate DENGAN besar payoff.
+==============================================================================
+BATAS JUJUR: sampel hanya 15 setup dari SATU periode (18 Okt-21 Nov 2026),
+satu rezim pasar (ketiga aset turun ~30% dalam periode itu), aturan entry
+mekanis berbasis kuantil swing (bukan sinyal konfirmasi), tanpa fee/slippage,
+tanpa ukuran posisi dinamis. 15 trade TIDAK CUKUP untuk menilai strategi —
+hasil ini latihan hitung expectancy, bukan bukti strategi menguntungkan.
+==============================================================================
+
+KUIS RESMI (L21, reviewId 33):
+100 trade: menang 30x (rata-rata +2,5R), kalah 70x (rata-rata -1R).
+Hitungan: win rate = 30/100 = 0,30; loss rate = 70/100 = 0,70.
+         Expectancy = 0,30 x 2,5R - 0,70 x 1R = 0,75R - 0,70R = +0,05R/trade.
+         Total 100 trade = 100 x +0,05R = +5R (mis. 1R=$50 -> +$250).
+Artinya: strategi masih menguntungkan TIPIS meski win rate hanya 30%,
+karena rata-rata kemenangan (2,5R) cukup besar untuk menutup 70% kekalahan.
+JAWABAN KUIS: indeks [1] — "+0,05R per trade — strategi masih
+menguntungkan tipis meski win rate hanya 30%"
+==============================================================================
+Paper trading saja: tanpa uang asli, tanpa API key, tanpa order, tanpa wallet.

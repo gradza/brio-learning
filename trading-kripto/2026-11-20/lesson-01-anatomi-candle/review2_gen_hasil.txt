@@ -1,0 +1,85 @@
+====================================================================================================
+L1 — ANATOMI CANDLE — PUTARAN 2 (reviewId 5) — ETH/USDT H4
+Sumber data: Binance public REST API, data-api.binance.vision/api/v3/klines
+Diambil: 2026-11-20 12:49 UTC
+Mode: demo/chart saja, PAPER TRADING — tanpa uang asli.
+====================================================================================================
+
+TABEL 12 CANDLE TERAKHIR ETH/USDT H4
+----------------------------------------------------------------------------------------------------
+Waktu (UTC)              Open     High      Low    Close    Body  UpWick  LoWick   Range  Body%
+----------------------------------------------------------------------------------------------------
+2026-11-18 16:00 UTC  1768.59  1787.42  1732.83  1756.02   12.57   18.83   23.19   54.59  23.0%
+2026-11-18 20:00 UTC  1756.01  1784.00  1748.51  1777.19   21.18    6.81    7.50   35.49  59.7%
+2026-11-19 00:00 UTC  1777.19  1794.46  1764.11  1793.88   16.69    0.58   13.08   30.35  55.0%
+2026-11-19 04:00 UTC  1793.88  1811.44  1793.88  1804.28   10.40    7.16    0.00   17.56  59.2%
+2026-11-19 08:00 UTC  1804.28  1813.59  1798.00  1807.34    3.06    6.25    6.28   15.59  19.6%
+2026-11-19 12:00 UTC  1807.34  1817.57  1768.23  1781.89   25.45   10.23   13.66   49.34  51.6%
+2026-11-19 16:00 UTC  1781.88  1791.57  1750.63  1770.82   11.06    9.69   20.19   40.94  27.0%
+2026-11-19 20:00 UTC  1770.82  1770.82  1736.28  1757.32   13.50    0.00   21.04   34.54  39.1%
+2026-11-20 00:00 UTC  1757.31  1770.55  1723.52  1746.17   11.14   13.24   22.65   47.03  23.7%
+2026-11-20 04:00 UTC  1746.18  1755.14  1717.82  1752.78    6.60    2.36   28.36   37.32  17.7%
+2026-11-20 08:00 UTC  1752.77  1763.33  1743.10  1749.02    3.75   10.56    5.92   20.23  18.5%
+2026-11-20 12:00 UTC  1749.01  1750.62  1727.53  1740.68    8.33    1.61   13.15   23.09  36.1%
+----------------------------------------------------------------------------------------------------
+CATATAN: candle H4 terakhir (12:00 UTC 20 Nov) BELUM TUTUP saat data diambil
+(tutup 16:00 UTC) — angkanya masih bisa berubah; 11 candle sebelumnya sudah tutup.
+
+1) DUA CANDLE PALING DECISIF (rasio body/range tertinggi)
+----------------------------------------------------------------------------------------------------
+  * 2026-11-18 20:00 UTC — bullish, body 21.18 dari range 35.49 = 59.7% (upper wick 6.81, lower wick 7.50)
+  * 2026-11-19 04:00 UTC — bullish, body 10.40 dari range 17.56 = 59.2% (upper wick 7.16, lower wick 0.00)
+
+2) DUA CANDLE PALING RAGU / PALING BANYAK PENOLAKAN (total wick vs body)
+----------------------------------------------------------------------------------------------------
+  * 2026-11-20 04:00 UTC — bullish, total wick 30.72 vs body 6.60 = 4.65x body (body/range hanya 17.7%)
+  * 2026-11-20 08:00 UTC — bearish, total wick 16.48 vs body 3.75 = 4.39x body (body/range hanya 18.5%)
+
+INTERPRETASI KEEMPAT CANDLE (1-2 kalimat tiap candle)
+----------------------------------------------------------------------------------------------------
+  a) 2026-11-18 20:00 UTC (decisif, bullish, body 59,7%):
+     Pembeli mendorong harga dari open 1756,01 ke close 1777,19 dan close dekat high
+     (upper wick hanya 6,81) — penolakan dari penjual di atas hampir tidak ada.
+     Konfirmasi: candle H4 berikutnya harus close di atas 1777,19 agar dorongan ini
+     dianggap berlanjut, bukan sekadar pantulan satu candle.
+
+  b) 2026-11-19 04:00 UTC (decisif, bullish, body 59,2%):
+     Open = low (1793,88, lower wick 0,00): pembeli menguasai penuh sejak candle dibuka
+     sampai close 1804,28; penolakan atas kecil (high 1811,44, upper wick 7,16).
+     Konfirmasi: close H4 berikutnya di atas 1804,28 (atau bertahan di atas 1800)
+     sebelum menganggap level 1800-an sudah diterima pasar.
+
+  c) 2026-11-20 04:00 UTC (paling ragu, lower wick 28,36 = 4,3x body):
+     Penjual sempat menekan harga jauh ke 1717,82, tetapi pembeli menolak keras dan
+     menutup candle di 1752,78 — pantulan dari bawah, bukan kekuatan beli dari open.
+     Konfirmasi: candle berikutnya harus close di atas 1752,78 dengan body besar;
+     kalau malah close di bawah 1717,82, penolakan itu gagal dan tekanan jual lanjut.
+
+  d) 2026-11-20 08:00 UTC (ragu, upper wick 10,56 = 2,8x body):
+     Pembeli sempat mendorong ke 1763,33, tetapi penjual menekan balik dan harga ditutup
+     1749,02 — sedikit di bawah open 1752,77 — jadi dorongan beli di sesi ini ditolak.
+     Konfirmasi: close berikutnya di bawah low 1743,10 menegaskan penolakan atas;
+     close di atas 1763,33 sebaliknya membatalkan penolakan itu.
+
+3) BANDINGKAN SATU CANDLE H4 DENGAN CANDLE D1 PADA HARI YANG SAMA
+----------------------------------------------------------------------------------------------------
+  H4 2026-11-19 12:00 UTC: O 1807.34 H 1817.57 L 1768.23 C 1781.89 — body 25.45 (51.6% dari range), bearish, upper wick 10.23, lower wick 13.66.
+  D1 2026-11-19: O 1777.19 H 1817.57 L 1736.28 C 1757.32 — body 19.87 (24.4% dari range), bearish, upper wick 40.38, lower wick 21.04.
+
+  KESIMPULAN (2 kalimat): Ceritanya BERBEDA. Candle H4 pukul 12:00 tanggal 19 Nov
+  menunjukkan penjualan yang decisif (body 51,6% dari range, close jauh di bawah open),
+  sedangkan candle D1 hari yang sama tampak ragu (body hanya 24,4% dengan upper wick
+  panjang 40,38) karena pagi hari harga sempat naik kuat ke 1817,57 sebelum ditekan
+  turun ke 1736,28 — jadi D1 merangkum tarik-menarik seharian, H4 memperlihatkan
+  sesi mana penjual benar-benar menang.
+
+KUIS PUTARAN 2 — VERIFIKASI HITUNGAN
+----------------------------------------------------------------------------------------------------
+  Soal: candle ETH H4: Open $3.500, High $3.580, Low $3.420, Close $3.450.
+  Body kecil, upper wick paling panjang, lower wick pendek. Interpretasi?
+  Hitungan: body |3450-3500| = 50; upper wick 3580-3500 = 80; lower wick 3450-3420 = 30. Upper wick (80) > body (50) > lower wick (30).
+  Jawaban benar: indeks 1 — "Penjual menolak harga tinggi — harga sempat naik jauh
+  di atas open, lalu ditekan turun dan ditutup sedikit di bawah open."
+
+PENUTUP: semua di atas hanya analisis kertas/chart. Tidak ada posisi dibuka,
+tidak ada uang asli yang dipakai.

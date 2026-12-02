@@ -1,0 +1,72 @@
+Total candle ETH/USDT H1: 200
+Rentang: 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (UTC)
+Close terakhir: $1,609.23
+
+ 1. 2026-11-20 08:00 UTC | O $1,752.77 H $1,759.91 L $1,747.69 C $1,751.28 | bearish  | body $  1.49 | sumbu atas $  7.14 bawah $  3.59 (terpanjang: atas $  7.14) | SMA20 $1,760.75 | tren: downtrend | searah tren
+     Konfirmasi: candle berikut bearish (close $1,745.98) -> MENGONFIRMASI arah
+ 2. 2026-11-20 09:00 UTC | O $1,751.29 H $1,754.24 L $1,743.10 C $1,745.98 | bearish  | body $  5.31 | sumbu atas $  2.95 bawah $  2.88 (terpanjang: atas $  2.95) | SMA20 $1,757.37 | tren: downtrend | searah tren
+     Konfirmasi: candle berikut bullish (close $1,756.86) -> TIDAK mengonfirmasi / membatalkan arah
+ 3. 2026-11-20 10:00 UTC | O $1,745.98 H $1,763.33 L $1,745.52 C $1,756.86 | bullish  | body $ 10.88 | sumbu atas $  6.47 bawah $  0.46 (terpanjang: atas $  6.47) | SMA20 $1,755.28 | tren: ranging/sideways | -
+     Konfirmasi: candle berikut bearish (close $1,749.02) -> TIDAK mengonfirmasi / membatalkan arah
+ 4. 2026-11-20 11:00 UTC | O $1,756.86 H $1,758.45 L $1,746.66 C $1,749.02 | bearish  | body $  7.84 | sumbu atas $  1.59 bawah $  2.36 (terpanjang: bawah $  2.36) | SMA20 $1,753.64 | tren: ranging/sideways | -
+     Konfirmasi: candle berikut bearish (close $1,739.39) -> MENGONFIRMASI arah
+ 5. 2026-11-20 12:00 UTC | O $1,749.01 H $1,750.62 L $1,727.53 C $1,739.39 | bearish  | body $  9.62 | sumbu atas $  1.61 bawah $ 11.86 (terpanjang: bawah $ 11.86) | SMA20 $1,752.19 | tren: downtrend | searah tren
+     Konfirmasi: candle berikut bullish (close $1,754.43) -> TIDAK mengonfirmasi / membatalkan arah
+ 6. 2026-11-20 13:00 UTC | O $1,739.39 H $1,757.92 L $1,728.12 C $1,754.43 | bullish  | body $ 15.04 | sumbu atas $  3.49 bawah $ 11.27 (terpanjang: bawah $ 11.27) | SMA20 $1,751.35 | tren: uptrend | searah tren
+     Konfirmasi: candle berikut bearish (close $1,743.24) -> TIDAK mengonfirmasi / membatalkan arah
+ 7. 2026-11-20 14:00 UTC | O $1,754.43 H $1,759.63 L $1,724.67 C $1,743.24 | bearish  | body $ 11.19 | sumbu atas $  5.20 bawah $ 18.57 (terpanjang: bawah $ 18.57) | SMA20 $1,749.63 | tren: ranging/sideways | -
+     Konfirmasi: candle berikut bearish (close $1,655.57) -> MENGONFIRMASI arah
+ 8. 2026-11-20 15:00 UTC | O $1,743.24 H $1,748.51 L $1,650.00 C $1,655.57 | bearish  | body $ 87.67 | sumbu atas $  5.27 bawah $  5.57 (terpanjang: bawah $  5.57) | SMA20 $1,743.86 | tren: downtrend | searah tren
+     Konfirmasi: candle berikut bearish (close $1,645.64) -> MENGONFIRMASI arah
+ 9. 2026-11-20 16:00 UTC | O $1,655.56 H $1,661.85 L $1,624.37 C $1,645.64 | bearish  | body $  9.92 | sumbu atas $  6.29 bawah $ 21.27 (terpanjang: bawah $ 21.27) | SMA20 $1,738.09 | tren: downtrend | searah tren
+     Konfirmasi: candle berikut bearish (close $1,631.12) -> MENGONFIRMASI arah
+10. 2026-11-20 17:00 UTC | O $1,645.64 H $1,645.64 L $1,618.69 C $1,631.12 | bearish  | body $ 14.52 | sumbu atas $  0.00 bawah $ 12.43 (terpanjang: bawah $ 12.43) | SMA20 $1,732.56 | tren: downtrend | searah tren
+     Konfirmasi: candle berikut bearish (close $1,616.67) -> MENGONFIRMASI arah
+11. 2026-11-20 18:00 UTC | O $1,631.20 H $1,643.55 L $1,610.00 C $1,616.67 | bearish  | body $ 14.53 | sumbu atas $ 12.35 bawah $  6.67 (terpanjang: atas $ 12.35) | SMA20 $1,725.37 | tren: downtrend | searah tren
+     Konfirmasi: candle berikut bearish (close $1,607.97) -> MENGONFIRMASI arah
+12. 2026-11-20 19:00 UTC | O $1,616.66 H $1,618.79 L $1,581.47 C $1,607.97 | bearish  | body $  8.69 | sumbu atas $  2.13 bawah $ 26.50 (terpanjang: bawah $ 26.50) | SMA20 $1,717.90 | tren: downtrend | searah tren
+     Konfirmasi: candle berikut bearish (close $1,602.42) -> MENGONFIRMASI arah
+13. 2026-11-20 20:00 UTC | O $1,607.98 H $1,616.65 L $1,586.50 C $1,602.42 | bearish  | body $  5.56 | sumbu atas $  8.67 bawah $ 15.92 (terpanjang: bawah $ 15.92) | SMA20 $1,710.15 | tren: downtrend | searah tren
+     Konfirmasi: candle berikut bullish (close $1,619.25) -> TIDAK mengonfirmasi / membatalkan arah
+14. 2026-11-20 21:00 UTC | O $1,602.42 H $1,632.69 L $1,594.84 C $1,619.25 | bullish  | body $ 16.83 | sumbu atas $ 13.44 bawah $  7.58 (terpanjang: atas $ 13.44) | SMA20 $1,704.33 | tren: downtrend | melawan tren
+     Konfirmasi: candle berikut bullish (close $1,622.84) -> MENGONFIRMASI arah
+15. 2026-11-20 22:00 UTC | O $1,619.26 H $1,628.27 L $1,614.80 C $1,622.84 | bullish  | body $  3.58 | sumbu atas $  5.43 bawah $  4.46 (terpanjang: atas $  5.43) | SMA20 $1,697.98 | tren: downtrend | melawan tren
+     Konfirmasi: candle berikut bullish (close $1,623.09) -> MENGONFIRMASI arah
+16. 2026-11-20 23:00 UTC | O $1,622.84 H $1,629.58 L $1,619.13 C $1,623.09 | bullish  | body $  0.25 | sumbu atas $  6.49 bawah $  3.71 (terpanjang: atas $  6.49) | SMA20 $1,691.82 | tren: downtrend | melawan tren
+     Konfirmasi: candle berikut bullish (close $1,623.46) -> MENGONFIRMASI arah
+17. 2026-11-21 00:00 UTC | O $1,623.10 H $1,628.91 L $1,621.52 C $1,623.46 | bullish  | body $  0.36 | sumbu atas $  5.45 bawah $  1.58 (terpanjang: atas $  5.45) | SMA20 $1,686.63 | tren: downtrend | melawan tren
+     Konfirmasi: candle berikut bullish (close $1,626.11) -> MENGONFIRMASI arah
+18. 2026-11-21 01:00 UTC | O $1,623.46 H $1,629.46 L $1,618.00 C $1,626.11 | bullish  | body $  2.65 | sumbu atas $  3.35 bawah $  5.46 (terpanjang: bawah $  5.46) | SMA20 $1,680.86 | tren: downtrend | melawan tren
+     Konfirmasi: candle berikut bearish (close $1,620.34) -> TIDAK mengonfirmasi / membatalkan arah
+19. 2026-11-21 02:00 UTC | O $1,626.12 H $1,628.51 L $1,616.29 C $1,620.34 | bearish  | body $  5.78 | sumbu atas $  2.39 bawah $  4.05 (terpanjang: bawah $  4.05) | SMA20 $1,674.37 | tren: downtrend | searah tren
+     Konfirmasi: candle berikut bearish (close $1,609.23) -> MENGONFIRMASI arah
+20. 2026-11-21 03:00 UTC | O $1,620.33 H $1,620.74 L $1,605.00 C $1,609.23 | bearish  | body $ 11.10 | sumbu atas $  0.41 bawah $  4.23 (terpanjang: bawah $  4.23) | SMA20 $1,667.20 | tren: downtrend | searah tren
+     Konfirmasi: tidak ada candle berikutnya (candle terakhir data)
+
+RINGKASAN 20 candle ETH H1 terakhir: bullish 7, bearish 13, doji 0
+Rata-rata body: $12.14 | rata-rata sumbu terpanjang: $9.96
+
+=== 5 CANDLE TERBESAR (body) + KONTEKS TREN ===
+1. 2026-11-20 15:00 UTC — bearish, body $87.67, sumbu atas $5.27, bawah $5.57, range $98.51, close $1,655.57, SMA20 $1,743.86
+   Konteks tren: downtrend (searah tren). candle berikut bearish (close $1,645.64) -> MENGONFIRMASI arah.
+2. 2026-11-20 21:00 UTC — bullish, body $16.83, sumbu atas $13.44, bawah $7.58, range $37.85, close $1,619.25, SMA20 $1,704.33
+   Konteks tren: downtrend (melawan tren). candle berikut bullish (close $1,622.84) -> MENGONFIRMASI arah.
+3. 2026-11-20 13:00 UTC — bullish, body $15.04, sumbu atas $3.49, bawah $11.27, range $29.80, close $1,754.43, SMA20 $1,751.35
+   Konteks tren: uptrend (searah tren). candle berikut bearish (close $1,743.24) -> TIDAK mengonfirmasi / membatalkan arah.
+4. 2026-11-20 18:00 UTC — bearish, body $14.53, sumbu atas $12.35, bawah $6.67, range $33.55, close $1,616.67, SMA20 $1,725.37
+   Konteks tren: downtrend (searah tren). candle berikut bearish (close $1,607.97) -> MENGONFIRMASI arah.
+5. 2026-11-20 17:00 UTC — bearish, body $14.52, sumbu atas $0.00, bawah $12.43, range $26.95, close $1,631.12, SMA20 $1,732.56
+   Konteks tren: downtrend (searah tren). candle berikut bearish (close $1,616.67) -> MENGONFIRMASI arah.
+
+=== KUIS PUTARAN 2 (disusun dari materi L9; BUKAN kuis server Space) ===
+Pertanyaan: Candle bearish besar muncul di tengah uptrend kuat, tepat setelah higher high,
+tanpa menembus support / higher low terakhir. Interpretasi paling hati-hati adalah?
+Opsi 0: Pasti reversal turun, langsung short
+Opsi 1: Candle merah selalu berarti tren naik sudah berakhir
+Opsi 2: Hanya satu candle; kemungkinan koreksi/pullback dalam uptrend — tunggu konfirmasi dan lihat apakah HL bertahan  <-- JAWABAN (indeks 2)
+Opsi 3: Abaikan saja, candle bearish tidak pernah berarti apa-apa
+Penalaran: materi L9 — candle bearish di dalam uptrend bisa hanya koreksi; satu candle tidak
+cukup untuk prediksi; baca body/sumbu/posisi + konteks tren + konfirmasi candle berikutnya.
+Opsi 0/1 mengklaim kepastian yang materi tolak; opsi 3 mengabaikan informasi candle.
+Jawaban indeks 2 BENAR.
+Paper only. Semua angka dihitung skrip ini dari klines publik Binance, bukan dikarang.

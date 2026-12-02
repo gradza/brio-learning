@@ -1,0 +1,27 @@
+10 CANDLE D1, 11–20 HARI LALU (2026-11-01 s.d. 2026-11-10) — BTC/USDT
+Tanggal           Open      High       Low     Close     Body   UpWick   LoWick    Range Body/Range  Arah
+2026-11-01    77582.02  78422.23  77517.20  78354.00   771.98    68.23    64.82   905.03      0.85  Bullish
+2026-11-02    78354.01  78878.01  76705.00  76816.00  1538.01   524.00   111.00  2173.01      0.71  Bearish
+2026-11-03    76816.01  78063.30  76388.88  77453.86   637.85   609.44   427.13  1674.42      0.38  Bullish
+2026-11-04    77453.85  81196.01  75736.38  80504.01  3050.16   692.00  1717.47  5459.63      0.56  Bullish
+2026-11-05    80504.01  80918.01  75208.42  76088.01  4416.00   414.00   879.59  5709.59      0.77  Bearish
+2026-11-06    76088.01  76416.24  74888.00  75844.00   244.01   328.23   956.00  1528.24      0.16  Bearish
+2026-11-07    75844.00  76249.99  75571.08  75867.59    23.59   382.40   272.92   678.91      0.03  Bullish
+2026-11-08    75867.58  76200.00  73510.00  74851.44  1016.14   332.42  1341.44  2690.00      0.38  Bearish
+2026-11-09    74851.44  75599.22  73750.00  75368.41   516.97   230.81  1101.44  1849.22      0.28  Bullish
+2026-11-10    75368.41  75442.01  72727.27  73796.06  1572.35    73.60  1068.79  2714.74      0.58  Bearish
+
+Body rata-rata : 1378.71  (putaran 1: 1515.77)
+Range rata-rata: 2538.28  (putaran 1: 2880.82)
+Kesimpulan: pada 1–10 Nov volatilitas (range) 88% dari 11–20 Nov — hanya sedikit lebih tenang; dua candle terbesar justru ada di jendela ini (4–5 Nov, range $5.459 & $5.709).
+
+2 BODY TERPANJANG (jendela ini):
+- 2026-11-05: body $4416.00 (Bearish), range $5709.59 — candle penentu arah pada masanya.
+- 2026-11-04: body $3050.16 (Bullish), range $5459.63 — candle penentu arah pada masanya.
+2 WICK TERPANJANG (jendela ini):
+- 2026-11-04: total wick $2409.47 (atas $692.00, bawah $1717.47), body $3050.16 — harga sempat menyapu jauh ke satu/banyak arah lalu kembali.
+- 2026-11-08: total wick $1673.86 (atas $332.42, bawah $1341.44), body $1016.14 — harga sempat menyapu jauh ke satu/banyak arah lalu kembali.
+
+Candle doji-ish (body <10% range): 1 — 2026-11-07
+
+KUIS LATIHAN (data nyata): candle D1 2026-11-05 open $80504.01, close $76088.01, high $80918.01, low $75208.42 -> body $4416.00, range $5709.59.

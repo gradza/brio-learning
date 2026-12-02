@@ -1,0 +1,7 @@
+Zona A — Supply $73.500-74.000 | 2026-11-10 13:30 UTC | masuk $73,898 -> 2 jam kemudian $73,008 | TURUN (zona menahan)
+Zona A — Supply $73.500-74.000 | 2026-11-10 18:30 UTC | masuk $73,556 -> 2 jam kemudian $73,684 | NAIK (zona ditembus)
+Zona A — Supply $73.500-74.000 | 2026-11-11 22:45 UTC | masuk $73,941 -> 2 jam kemudian $74,091 | NAIK (zona ditembus)
+Zona B — Supply $64.500-65.500 | 2026-11-14 15:15 UTC | masuk $65,214 -> 2 jam kemudian $65,607 | NAIK (zona ditembus)
+Zona B — Supply $64.500-65.500 | 2026-11-15 00:00 UTC | masuk $64,416 -> 2 jam kemudian $63,855 | TURUN (zona menahan)
+Zona B — Supply $64.500-65.500 | 2026-11-16 14:00 UTC | masuk $64,499 -> 2 jam kemudian $64,351 | TURUN (zona menahan)
+Zona B — Supply $64.500-65.500 | 2026-11-17 21:30 UTC | masuk $64,387 -> 2 jam kemudian $64,999 | NAIK (zona ditembus)

@@ -1,0 +1,48 @@
+========================================================================
+KUIS Lesson 7 Ronde 3 — verifikasi opsi 1 di lab lokal
+Target HANYA http://127.0.0.1:8767 (POST /api/profile, GET /api/admin)
+Sesi yang sama di semua request: Cookie: session=wiener
+========================================================================
+
+--- 1. role=user (nilai ASLI) ---
+POST /api/profile {"name":"wiener","role":"user"}
+-> 200 | panjang: 547 karakter | Panel Admin: tidak ada (profil biasa)
+
+--- 2. role=admin (nilai UJI) ---
+POST /api/profile {"name":"wiener","role":"admin"}
+-> 200 | panjang: 616 karakter | Panel Admin: MUNCUL
+
+--- 3. role=superuser (nilai TIDAK VALID) ---
+POST /api/profile {"name":"wiener","role":"superuser"}
+-> 200 | panjang: 598 karakter | Panel Admin: tidak ada | teks: 'Role tidak dikenal'
+
+--- 4. GET /api/admin (cek OTORISASI SERVER, sesi yang sama) ---
+GET /api/admin   [Cookie: session=wiener]
+-> 403 | panjang: 521 karakter | isi: '403 — akses admin ditolak (role server-side: user)'
+
+--- 5. role=admin (ULANGI — reproduksibilitas) ---
+POST /api/profile {"name":"wiener","role":"admin"} (kedua kali)
+-> 200 | panjang: 616 karakter | Panel Admin: MUNCUL (konsisten dengan langkah 2)
+GET /api/admin lagi -> 403 (otorisasi tetap ditolak)
+
+------------------------------------------------------------------------
+TABEL PERBANDINGAN (prosedur opsi 1)
+Langkah                          Status  Panjang (kar.) Panel Admin
+1. role=user (ASLI)              200     547      tidak ada
+2. role=admin (UJI)              200     616      MUNCUL
+3. role=superuser (TIDAK VALID)  200     598      tidak ada
+4. GET /api/admin (CEK OTORISASI) 403     521      tidak ada
+5. role=admin (ULANG)            200     616      MUNCUL
+
+KESIMPULAN (verifikasi opsi 1):
+  - role=admin MENGUBAH TAMPILAN (panel muncul, langkah 2 & 5 konsisten),
+    TAPI otorisasi server TIDAK BERUBAH (GET /api/admin tetap 403,
+    role server-side tetap 'user' — langkah 4).
+  - Nilai tidak valid (langkah 3) membuktikan server membedakan
+    nilai: bukan 'apa pun yang dikirim selalu menampilkan panel'.
+  - Jadi temuan ini BUKAN privilege escalation di lab ini — hanya
+    perubahan tampilan. Laporan yang hanya menulis 'role=admin ->
+    panel admin muncul' TANPA langkah 4 akan menyesatkan triager.
+  - Prosedur yang benar (opsi 1): nilai asli + nilai tidak valid
+    + cek otorisasi server + simpan pasangan request/response.
+========================================================================

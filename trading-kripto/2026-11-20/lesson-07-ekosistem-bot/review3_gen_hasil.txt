@@ -1,0 +1,118 @@
+# L7 — PUTARAN 3 (reviewId 15): Studi Kasus Pemilihan Bot & Uji Data Publik
+Space: Trading Kripto | Day-1 | 2026-11-20 | Paper trading saja — tanpa uang asli, tanpa API key live
+File kode: review3_gen_pemilihan_bot.py (dijalankan 2026-11-20 12:53 UTC / 19:53 WIB)
+
+## CATATAN JUJUR TENTANG ALAT
+- CCXT TIDAK tersedia di environment ini (verifikasi: `import ccxt` -> ModuleNotFoundError).
+  Bagian "praktik CCXT publik" dikerjakan dengan padanan setara: endpoint REST publik
+  Binance di https://data-api.binance.vision/api/v3/klines (mirror resmi data publik;
+  api.binance.com mengembalikan HTTP 451 dari VM ini). Hanya GET data publik, tanpa
+  API key, tanpa order — setara `ccxt.binance().fetch_ohlcv()` tanpa kredensial.
+- Semua angka di bawah adalah hasil hitungan nyata dari data yang benar-benar diambil
+  saat skrip dijalankan, bukan angka karangan.
+
+## 1) ANALISIS 3 PROFIL (10 menit)
+
+### Profil A — Market-making di 2 exchange, order beli/jual berlapis
+- PALING COCOK: **Hummingbot**. Dibuat khusus untuk market-making lintas exchange
+  (Binance dan Coinbase sama-sama didukung konektor resminya), punya quoting
+  berlapis (multiple order levels), manajemen inventory, dan mode paper trading /
+  dry-run untuk menguji strategi sebelum live. Tidak perlu membangun konektor
+  exchange dari nol.
+- PALING TIDAK COCOK: **OctoBot**. Bot strategi umum untuk pemula; tidak punya
+  mesin market-making (quoting dua sisi + manajemen inventory + penyeimbang posisi
+  antar-exchange). Memakainya untuk MM berarti membangun logika intinya sendiri.
+- Risiko utama profil A: inventory menumpuk di satu sisi saat tren satu arah,
+  dan selisih harga antar-exchange (basis) bisa menggerus profit quoting.
+
+### Profil B — Trader Python, backtest + optimasi strategi swing pada data historis
+- PALING COCOK: **Freqtrade**. Ditulis Python, backtesting dan hyperopt
+  (optimasi parameter) bawaan, strategi ditulis sebagai class Python, dan ada
+  mode dry-run. Persis untuk alur riset: backtest -> optimasi -> dry-run -> live.
+- PALING TIDAK COCOK: **Hummingbot**. Framework market-making; setup-nya berat
+  dan bukan alat backtest/optimasi strategi swing. Memaksanya untuk backtest
+  swing sama dengan memakai obeng untuk memalu paku.
+- Risiko utama profil B: overfitting — strategi yang "sempurna" di backtest bisa
+  gagal total di data baru (out-of-sample), apalagi tanpa biaya/fee dan slippage
+  yang realistis.
+
+### Profil C — Pemula non-koding, bot siap pakai, antarmuka sederhana
+- PALING COCOK: **OctoBot**. Antarmuka web/GUI, strategi bawaan yang tinggal
+  dipilih, instalasi mudah, dibuat untuk pengguna tanpa koding. Strategi otomatis
+  dasar bisa jalan tanpa menulis satu baris kode pun.
+- PALING TIDAK COCOK: **CCXT**. CCXT bukan bot — ini library. Memakainya berarti
+  menulis seluruh bot sendiri: koneksi exchange, penempatan order, penanganan
+  error, pencatatan log. Untuk pemula non-koding, ini bukan "tidak cocok" saja,
+  melainkan tidak bisa dipakai sama sekali.
+- Risiko utama profil C: pemula mudah percaya pada strategi bawaan tanpa paham
+  risikonya, lalu menyalakan bot dengan modal besar tanpa dry-run.
+
+## 2) PRAKTIK DATA PUBLIK — OHLCV ETH/USDT vs SOL/USDT, 4h, 7 hari terakhir
+Sumber: GET data-api.binance.vision/api/v3/klines, 42 candle 4h,
+periode 2026-11-13 16:00 UTC s/d 2026-11-20 12:00 UTC. Diambil 2026-11-20 12:53 UTC.
+
+| Ukuran | ETH/USDT | SOL/USDT |
+|---|---|---|
+| Open awal -> close akhir | 1934,92 -> 1743,69 | 80,03 -> 71,40 |
+| Perubahan harga 7 hari | -9,88% | -10,78% |
+| Tertinggi 7 hari | 1956,50 | 80,59 |
+| Terendah 7 hari | 1711,08 | 67,41 |
+| Rentang high-low | 14,34% | 19,55% |
+| Rata-rata range per candle 4h | 42,99 USDT | 1,92 USDT |
+| Volatilitas (stdev return 4h) | 1,33% | 1,51% |
+| Return 4h terbesar / terkecil | +2,80% / -3,63% | +3,37% / -3,98% |
+| Volume rata-rata per candle | 57.461,90 | 520.891,08 |
+
+Perbandingan: SOL/USDT lebih volatil daripada ETH/USDT — rentang high-low lebih
+lebar 5,21 poin persen (19,55% vs 14,34%) dan stdev return 4h 1,14x lebih besar
+(1,51% vs 1,33%). Keduanya sama-sama turun ~10% dalam 7 hari. Implikasi praktis:
+stop-loss dan ukuran posisi untuk SOL harus lebih longgar / lebih kecil daripada ETH.
+
+Keterbatasan data publik yang ditemukan:
+1. Candle terakhir (buka 12:00 UTC) masih berjalan saat diambil (tutup 16:00 UTC)
+   — close-nya belum final dan bisa berubah.
+2. Data hanya dari SATU exchange (Binance spot). Harga di Coinbase bisa berbeda;
+   spread/selisih antar-exchange tidak terlihat dari kline.
+3. Kline hanya OHLCV — tidak ada order book, funding rate, atau volume taker
+   buy/sell, jadi tidak bisa menilai likuiditas nyata.
+4. Endpoint publik kena rate limit; data historis panjang harus di-paging
+   (maks 1000 candle per request).
+
+## 3) RENCANA DRY-RUN — Profil C (OctoBot, pemula non-koding), 5 langkah
+Dipilih profil C karena profil dengan risiko "tidak paham alat" paling besar,
+jadi dry-run-nya harus paling ketat.
+
+Langkah 1 — Siapkan OctoBot dalam mode simulasi/paper trading dengan modal
+  simulasi $1.000, dan pastikan TIDAK ada API key live yang terpasang
+  (hanya koneksi simulasi; periksa ulang halaman pengaturan sebelum start).
+Langkah 2 — Pilih SATU strategi bawaan yang paling sederhana (mis. strategi
+  tren dasar), catat parameter default-nya, dan jalankan 7 hari penuh tanpa
+  mengubah parameter di tengah jalan.
+Langkah 3 — Tentukan batas kerugian harian: maksimal -2% dari modal simulasi
+  ($20/hari). Jika tercapai, bot dimatikan hari itu dan dievaluasi keesokan
+  harinya — tidak ada "coba lagi" di hari yang sama.
+Langkah 4 — Tentukan kondisi darurat untuk mematikan bot segera (kill switch):
+  (a) kerugian harian menyentuh -2%; (b) harga aset jatuh >5% dalam 1 jam
+  (crash mendadak); (c) bot menempatkan order di luar parameter yang dicatat
+  (order aneh / jumlah tidak wajar); (d) exchange/API tidak merespons >15 menit.
+Langkah 5 — Evaluasi mingguan: bandingkan hasil dry-run dengan buy-and-hold,
+  putuskan lanjut / ubah parameter / berhenti. TIDAK ada live trading sebelum
+  2 minggu dry-run berturut-turut tanpa pelanggaran batas di langkah 3-4.
+
+3 hal yang wajib dicek di log setiap hari:
+  1. Apakah semua order yang tercatat di log cocok dengan strategi dan parameter
+     yang dicatat (tidak ada order liar/double order)?
+  2. Apakah ada error / reconnect / penolakan order dari exchange, dan apa
+     penyebabnya?
+  3. Berapa PnL harian berjalan vs batas -2% — masih jauh atau sudah dekat?
+
+## KUIS PUTARAN 3 (L7)
+Soal: trader ingin market-making di Binance dan Coinbase bersamaan, order beli/jual
+berlapis, mengujinya dulu tanpa uang asli, tidak ingin membangun konektor dari nol —
+pilihan paling tepat?
+Jawaban benar — indeks 1:
+"Menggunakan Hummingbot, karena dibuat khusus untuk market-making lintas exchange
+dan bisa diuji dengan paper trading/dry-run sebelum live."
+Alasan (verifikasi dari isi soal): kata kunci soal — market-making lintas exchange +
+order berlapis + uji tanpa uang asli + tanpa membangun konektor — semuanya adalah
+fitur inti Hummingbot, sesuai analisis Profil A di atas.

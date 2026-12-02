@@ -1,0 +1,68 @@
++ pwd
+/home/hatch
++ mkdir -p lab-organisasi/tugas/2026 lab-organisasi/arsip/backup
++ cd lab-organisasi
++ touch laporan.txt data.csv catatan-penting.txt sementara.tmp .rencana.txt
++ echo 'Rencana belajarku: menguasai terminal Linux sampai mahir, lalu lanjut ke shell scripting dan Git.'
++ echo 'Isi laporan latihan terminal.'
++ echo nama,nilai
++ echo 'Catatan penting: selalu cek pwd sebelum rm.'
++ echo 'File sementara, akan dihapus.'
++ pwd
+/home/hatch/lab-organisasi
++ ls -la
+total 20
+drwxrws--- 1 root nogroup 146 Nov 20 09:46 .
+drwxrws--- 1 root nogroup 494 Nov 20 09:46 ..
+-rw-rw---- 1 root nogroup  98 Nov 20 09:46 .rencana.txt
+drwxrws--- 1 root nogroup  12 Nov 20 09:46 arsip
+-rw-rw---- 1 root nogroup  44 Nov 20 09:46 catatan-penting.txt
+-rw-rw---- 1 root nogroup  11 Nov 20 09:46 data.csv
+-rw-rw---- 1 root nogroup  30 Nov 20 09:46 laporan.txt
+-rw-rw---- 1 root nogroup  30 Nov 20 09:46 sementara.tmp
+drwxrws--- 1 root nogroup   8 Nov 20 09:46 tugas
++ mv laporan.txt catatan-penting.txt tugas/2026/
++ mv data.csv arsip/
++ cp tugas/2026/laporan.txt arsip/backup/laporan-backup.txt
++ mv tugas/2026/catatan-penting.txt tugas/2026/catatan-final.txt
++ cd tugas/2026
++ ls -la
+total 8
+drwxrws--- 1 root nogroup 56 Nov 20 09:46 .
+drwxrws--- 1 root nogroup  8 Nov 20 09:46 ..
+-rw-rw---- 1 root nogroup 44 Nov 20 09:46 catatan-final.txt
+-rw-rw---- 1 root nogroup 30 Nov 20 09:46 laporan.txt
++ cd ..
++ pwd
+/home/hatch/lab-organisasi/tugas
++ cd -
+/home/hatch/lab-organisasi/tugas/2026
++ pwd
+/home/hatch/lab-organisasi/tugas/2026
++ cd /home/hatch/lab-organisasi
++ cat .rencana.txt
+Rencana belajarku: menguasai terminal Linux sampai mahir, lalu lanjut ke shell scripting dan Git.
++ rm sementara.tmp .rencana.txt
++ rmdir arsip/backup
+rmdir: failed to remove 'arsip/backup': Directory not empty
++ echo 'rmdir GAGAL (benar): arsip/backup TIDAK kosong karena berisi laporan-backup.txt, jadi rmdir menolak menghapusnya'
+rmdir GAGAL (benar): arsip/backup TIDAK kosong karena berisi laporan-backup.txt, jadi rmdir menolak menghapusnya
++ cd /home/hatch
++ ls -R lab-organisasi
+lab-organisasi:
+arsip
+tugas
+
+lab-organisasi/arsip:
+backup
+data.csv
+
+lab-organisasi/arsip/backup:
+laporan-backup.txt
+
+lab-organisasi/tugas:
+2026
+
+lab-organisasi/tugas/2026:
+catatan-final.txt
+laporan.txt

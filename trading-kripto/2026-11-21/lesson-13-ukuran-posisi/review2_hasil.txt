@@ -1,0 +1,56 @@
+========================================================================
+L13 PUTARAN 2 — UKURAN POSISI di ETH (variasi baru; R1 memakai BTC)
+Periode data : 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (200 candle H1)
+Harga entry referensi (close candle terakhir ETH): $1,609.23
+Rumus: Ukuran Posisi (ETH) = (Akun x %Risiko) / Jarak Stop
+========================================================================
+
+Skenario 1: Akun $2,000 | Risiko 2.0% = $40.00 | Jarak stop $100
+  Ukuran posisi = $40.00 / $100 = 0.400000 ETH
+  Nilai notional = 0.400000 ETH x $1,609.23 = $643.69 (32.18% dari akun)
+  Stop loss (long) = $1,509.23
+
+Skenario 2: Akun $2,000 | Risiko 2.0% = $40.00 | Jarak stop $200
+  Ukuran posisi = $40.00 / $200 = 0.200000 ETH
+  Nilai notional = 0.200000 ETH x $1,609.23 = $321.85 (16.09% dari akun)
+  Stop loss (long) = $1,409.23
+
+Skenario 3: Akun $2,000 | Risiko 2.0% = $40.00 | Jarak stop $400
+  Ukuran posisi = $40.00 / $400 = 0.100000 ETH
+  Nilai notional = 0.100000 ETH x $1,609.23 = $160.92 (8.05% dari akun)
+  Stop loss (long) = $1,209.23
+
+Skenario 4: Akun $10,000 | Risiko 2.0% = $200.00 | Jarak stop $200
+  Ukuran posisi = $200.00 / $200 = 1.000000 ETH
+  Nilai notional = 1.000000 ETH x $1,609.23 = $1,609.23 (16.09% dari akun)
+  Stop loss (long) = $1,409.23
+
+Skenario 5: Akun $10,000 | Risiko 0.5% = $50.00 | Jarak stop $200
+  Ukuran posisi = $50.00 / $200 = 0.250000 ETH
+  Nilai notional = 0.250000 ETH x $1,609.23 = $402.31 (4.02% dari akun)
+  Stop loss (long) = $1,409.23
+
+========================================================================
+PERBANDINGAN: JARAK STOP DIPERLEBAR (skenario 1 -> 2 -> 3)
+========================================================================
+  Stop $ 100: ukuran 0.400000 ETH (notional $643.69) | risiko tetap $40.00
+  Stop $ 200: ukuran 0.200000 ETH (notional $321.85) | risiko tetap $40.00
+  Stop $ 400: ukuran 0.100000 ETH (notional $160.92) | risiko tetap $40.00
+  Stop $100 -> $400 (4x): ukuran 0.400000 -> 0.100000 ETH = mengecil 4,0x. Risiko dolar TETAP $40.
+  Verifikasi: 0.4000 ETH x $100 = $40.00, 0.2000 ETH x $200 = $40.00, 0.1000 ETH x $400 = $40.00 -> semua = risiko $40,00. COCOK.
+
+  Skenario 2 vs 4: akun $2.000 -> $10.000: ukuran 0.200000 -> 1.000000 ETH (5x).
+  Skenario 4 vs 5: risiko 2% -> 0,5%: ukuran 1.000000 -> 0.250000 ETH (seperempat).
+
+  Catatan jujur: risiko 2% per trade menggandakan kecepatan drawdown vs 1%.
+  5x loss beruntun di 2% = -10% akun; di 1% = -5%. Materi: 1% titik awal.
+
+KUIS LATIHAN (data nyata, penalaran dari materi):
+  Soal: Akun $2.000, risiko 2% ($40), entry ETH di harga close terakhir
+  $1,609.23, stop $200 di bawah entry. Berapa ukuran posisi?
+  Hitung: $40 / $200 = 0,20 ETH -> jawaban 0,20 ETH (skenario 2 di atas).
+  Penalaran: risiko dolar dulu ($40), baru dibagi jarak stop; stop lebih
+  lebar tidak menambah risiko dolar, ia memperkecil ukuran posisi.
+========================================================================
+Semua angka dihitung skrip dari data nyata; bukan karangan.
+Paper trading saja — tanpa uang asli, tanpa API key, tanpa order.

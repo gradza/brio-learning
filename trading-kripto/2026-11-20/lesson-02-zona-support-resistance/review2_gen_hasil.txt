@@ -1,0 +1,240 @@
+====================================================================================================
+L2 — ZONA SUPPORT / RESISTANCE — PUTARAN 2 (reviewId 6) — ETH/USDT H1 & M15
+Sumber data: Binance public REST API, data-api.binance.vision/api/v3/klines
+Diambil: 2026-11-20 12:50 UTC
+H1: 200 candle (12-20 Nov 2026). M15: 200 candle (18-20 Nov 2026).
+Mode: demo/chart saja, PAPER TRADING — tanpa uang asli.
+====================================================================================================
+
+--- TIMEFRAME H1 (200 candle) ---
+
+R2 [resistance] — kotak $1,833 - $1,847
+  Dasar: Cluster swing high H1 15-17 Nov: 1845,18 / 1841,28 / 1842,85 / 1843,49 / 1838,59
+  Event sentuhan: 12 (pantulan/bounce: 11, jebol/lewat: 1)
+    11-14 14:00..11-14 20:00: masuk dari above, keluar below (JEBOL/LEWAT), wick 1772.00-1894.45, close akhir 1783.80, ada body close di dalam zona
+    11-15 03:00..11-15 03:00: masuk dari below, keluar below (BOUNCE), wick 1813.14-1834.41, close akhir 1818.81, hanya wick
+    11-15 09:00..11-15 14:00: masuk dari below, keluar below (BOUNCE), wick 1794.43-1845.18, close akhir 1806.99, ada body close di dalam zona
+    11-15 20:00..11-15 20:00: masuk dari below, keluar below (BOUNCE), wick 1816.80-1834.47, close akhir 1826.17, hanya wick
+    11-15 23:00..11-16 00:00: masuk dari below, keluar below (BOUNCE), wick 1806.67-1842.85, close akhir 1814.42, ada body close di dalam zona
+    11-16 02:00..11-16 02:00: masuk dari below, keluar below (BOUNCE), wick 1804.73-1834.31, close akhir 1825.47, hanya wick
+    11-16 14:00..11-16 15:00: masuk dari below, keluar below (BOUNCE), wick 1800.61-1866.89, close akhir 1820.00, ada body close di dalam zona
+    11-16 17:00..11-16 17:00: masuk dari below, keluar below (BOUNCE), wick 1820.00-1837.27, close akhir 1821.29, hanya wick
+    11-16 22:00..11-16 22:00: masuk dari below, keluar below (BOUNCE), wick 1828.13-1838.59, close akhir 1828.18, hanya wick
+    11-17 03:00..11-17 08:00: masuk dari below, keluar below (BOUNCE), wick 1812.42-1843.49, close akhir 1820.08, ada body close di dalam zona
+    11-17 14:00..11-17 14:00: masuk dari below, keluar below (BOUNCE), wick 1807.53-1833.08, close akhir 1815.20, hanya wick
+    11-17 23:00..11-17 23:00: masuk dari below, keluar below (BOUNCE), wick 1814.52-1836.00, close akhir 1824.88, hanya wick
+
+R1 [resistance] — kotak $1,810 - $1,820
+  Dasar: Swing high H1 18 Nov 1819,65 dan 19 Nov 1817,57 / 1813,59 / 1811,44
+  Event sentuhan: 15 (pantulan/bounce: 10, jebol/lewat: 5)
+    11-14 16:00..11-14 17:00: masuk dari above, keluar above (BOUNCE), wick 1811.29-1858.25, close akhir 1843.28, hanya wick
+    11-14 20:00..11-14 20:00: masuk dari above, keluar below (JEBOL/LEWAT), wick 1772.00-1839.68, close akhir 1783.80, hanya wick
+    11-15 02:00..11-15 05:00: masuk dari below, keluar below (BOUNCE), wick 1725.81-1834.41, close akhir 1800.65, ada body close di dalam zona
+    11-15 08:00..11-15 09:00: masuk dari below, keluar above (JEBOL/LEWAT), wick 1777.45-1845.18, close akhir 1822.50, ada body close di dalam zona
+    11-15 12:00..11-15 12:00: masuk dari above, keluar above (BOUNCE), wick 1815.10-1840.88, close akhir 1835.93, hanya wick
+    11-15 14:00..11-16 08:00: masuk dari above, keluar below (JEBOL/LEWAT), wick 1794.43-1842.85, close akhir 1806.06, ada body close di dalam zona
+    11-16 10:00..11-16 11:00: masuk dari below, keluar below (BOUNCE), wick 1796.23-1814.50, close akhir 1806.14, hanya wick
+    11-16 14:00..11-16 21:00: masuk dari below, keluar above (JEBOL/LEWAT), wick 1800.61-1866.89, close akhir 1829.40, ada body close di dalam zona
+    11-16 23:00..11-17 03:00: masuk dari above, keluar above (BOUNCE), wick 1810.73-1836.83, close akhir 1832.77, ada body close di dalam zona
+    11-17 06:00..11-17 06:00: masuk dari above, keluar above (BOUNCE), wick 1816.06-1836.00, close akhir 1826.20, hanya wick
+    11-17 08:00..11-17 15:00: masuk dari above, keluar below (JEBOL/LEWAT), wick 1751.39-1833.94, close akhir 1785.45, ada body close di dalam zona
+    11-17 21:00..11-18 10:00: masuk dari below, keluar below (BOUNCE), wick 1796.83-1836.00, close akhir 1806.93, ada body close di dalam zona
+    11-19 07:00..11-19 07:00: masuk dari below, keluar below (BOUNCE), wick 1801.42-1811.44, close akhir 1804.28, hanya wick
+    11-19 10:00..11-19 11:00: masuk dari below, keluar below (BOUNCE), wick 1801.65-1813.59, close akhir 1807.34, hanya wick
+    11-19 13:00..11-19 15:00: masuk dari below, keluar below (BOUNCE), wick 1768.23-1817.57, close akhir 1781.89, ada body close di dalam zona
+
+FLIP [flip (support -> resistance -> direbut lagi)] — kotak $1,785 - $1,800
+  Dasar: Support 16-17 Nov (low 1787,11 / 1785,81), jebol 18 Nov, retest sbg resistance 19 Nov 01:00 (high 1790,36 ditolak), direbut kembali 19 Nov 03:00-06:00
+  Event sentuhan: 17 (pantulan/bounce: 12, jebol/lewat: 5)
+    11-14 20:00..11-14 21:00: masuk dari above, keluar below (JEBOL/LEWAT), wick 1751.82-1839.68, close akhir 1773.75, hanya wick
+    11-15 02:00..11-15 02:00: masuk dari below, keluar above (JEBOL/LEWAT), wick 1725.81-1821.99, close akhir 1815.36, hanya wick
+    11-15 05:00..11-15 08:00: masuk dari above, keluar above (BOUNCE), wick 1773.13-1813.68, close akhir 1811.42, ada body close di dalam zona
+    11-15 14:00..11-15 14:00: masuk dari above, keluar above (BOUNCE), wick 1794.43-1833.07, close akhir 1806.99, hanya wick
+    11-16 09:00..11-16 10:00: masuk dari above, keluar above (BOUNCE), wick 1791.41-1811.14, close akhir 1808.88, ada body close di dalam zona
+    11-16 12:00..11-16 13:00: masuk dari above, keluar above (BOUNCE), wick 1787.11-1808.63, close akhir 1803.78, hanya wick
+    11-17 10:00..11-17 11:00: masuk dari above, keluar above (BOUNCE), wick 1785.81-1822.50, close akhir 1822.29, ada body close di dalam zona
+    11-17 15:00..11-17 22:00: masuk dari above, keluar above (BOUNCE), wick 1751.39-1820.81, close akhir 1814.52, ada body close di dalam zona
+    11-18 02:00..11-18 02:00: masuk dari above, keluar above (BOUNCE), wick 1796.83-1811.62, close akhir 1803.94, hanya wick
+    11-18 04:00..11-18 04:00: masuk dari above, keluar above (BOUNCE), wick 1798.05-1811.70, close akhir 1804.24, hanya wick
+    11-18 10:00..11-18 14:00: masuk dari above, keluar below (JEBOL/LEWAT), wick 1756.00-1813.74, close akhir 1776.20, ada body close di dalam zona
+    11-18 17:00..11-18 17:00: masuk dari below, keluar below (BOUNCE), wick 1747.80-1787.42, close akhir 1768.48, hanya wick
+    11-19 00:00..11-19 01:00: masuk dari below, keluar below (BOUNCE), wick 1765.34-1790.36, close akhir 1778.99, hanya wick
+    11-19 03:00..11-19 06:00: masuk dari below, keluar above (JEBOL/LEWAT), wick 1764.11-1808.76, close akhir 1807.87, ada body close di dalam zona
+    11-19 08:00..11-19 09:00: masuk dari above, keluar above (BOUNCE), wick 1798.00-1809.97, close akhir 1806.61, hanya wick
+    11-19 12:00..11-19 12:00: masuk dari above, keluar above (BOUNCE), wick 1793.05-1807.81, close akhir 1806.26, hanya wick
+    11-19 14:00..11-19 18:00: masuk dari above, keluar below (JEBOL/LEWAT), wick 1750.63-1817.57, close akhir 1777.71, ada body close di dalam zona
+
+S1 [support] — kotak $1,748 - $1,765
+  Dasar: Swing low H1: 1751,39 (17 Nov), 1750,63 (19 Nov), 1748,51 (18 Nov), 1764,11 (19 Nov)
+  Event sentuhan: 9 (pantulan/bounce: 6, jebol/lewat: 3)
+    11-14 21:00..11-15 00:00: masuk dari above, keluar below (JEBOL/LEWAT), wick 1729.16-1795.03, close akhir 1740.77, hanya wick
+    11-15 02:00..11-15 02:00: masuk dari below, keluar above (JEBOL/LEWAT), wick 1725.81-1821.99, close akhir 1815.36, hanya wick
+    11-17 15:00..11-17 15:00: masuk dari above, keluar above (BOUNCE), wick 1751.39-1818.10, close akhir 1785.45, hanya wick
+    11-18 14:00..11-18 17:00: masuk dari above, keluar above (BOUNCE), wick 1732.83-1798.00, close akhir 1768.48, ada body close di dalam zona
+    11-18 19:00..11-18 23:00: masuk dari above, keluar above (BOUNCE), wick 1748.51-1784.00, close akhir 1777.19, ada body close di dalam zona
+    11-19 03:00..11-19 03:00: masuk dari above, keluar above (BOUNCE), wick 1764.11-1794.46, close akhir 1793.88, hanya wick
+    11-19 16:00..11-19 17:00: masuk dari above, keluar above (BOUNCE), wick 1750.63-1788.67, close akhir 1771.28, hanya wick
+    11-19 20:00..11-20 03:00: masuk dari above, keluar below (JEBOL/LEWAT), wick 1723.52-1770.82, close akhir 1746.17, ada body close di dalam zona
+    11-20 06:00..11-20 12:00: masuk dari below, keluar below (BOUNCE), wick 1727.53-1763.33, close akhir 1739.01, ada body close di dalam zona
+
+S2 [support] — kotak $1,711 - $1,737
+  Dasar: Swing low H1: 1711,08 (15 Nov), 1732,83 (18 Nov), 1736,28 (19 Nov), 1717,82 (20 Nov)
+  Event sentuhan: 6 (pantulan/bounce: 6, jebol/lewat: 0)
+    11-14 22:00..11-14 23:00: masuk dari above, keluar above (BOUNCE), wick 1729.16-1773.72, close akhir 1769.20, hanya wick
+    11-15 01:00..11-15 02:00: masuk dari above, keluar above (BOUNCE), wick 1711.08-1821.99, close akhir 1815.36, ada body close di dalam zona
+    11-18 16:00..11-18 16:00: masuk dari above, keluar above (BOUNCE), wick 1732.83-1770.63, close akhir 1749.30, hanya wick
+    11-19 21:00..11-19 21:00: masuk dari above, keluar above (BOUNCE), wick 1736.28-1762.11, close akhir 1741.60, hanya wick
+    11-20 01:00..11-20 05:00: masuk dari above, keluar above (BOUNCE), wick 1717.82-1770.55, close akhir 1741.54, ada body close di dalam zona
+    11-20 12:00..11-20 12:00: masuk dari above, keluar above (BOUNCE), wick 1727.53-1750.62, close akhir 1739.01, hanya wick
+--- TIMEFRAME M15 (200 candle) ---
+
+R2 [resistance] — kotak $1,833 - $1,847
+  Dasar: Cluster swing high H1 15-17 Nov: 1845,18 / 1841,28 / 1842,85 / 1843,49 / 1838,59
+  Event sentuhan: 0 (pantulan/bounce: 0, jebol/lewat: 0)
+
+R1 [resistance] — kotak $1,810 - $1,820
+  Dasar: Swing high H1 18 Nov 1819,65 dan 19 Nov 1817,57 / 1813,59 / 1811,44
+  Event sentuhan: 5 (pantulan/bounce: 5, jebol/lewat: 0)
+    11-19 07:00..11-19 07:00: masuk dari below, keluar below (BOUNCE), wick 1802.93-1811.44, close akhir 1803.18, hanya wick
+    11-19 10:00..11-19 10:00: masuk dari below, keluar below (BOUNCE), wick 1805.38-1813.59, close akhir 1805.52, hanya wick
+    11-19 11:30..11-19 11:45: masuk dari below, keluar below (BOUNCE), wick 1806.61-1813.52, close akhir 1807.34, hanya wick
+    11-19 13:00..11-19 13:00: masuk dari below, keluar below (BOUNCE), wick 1806.03-1811.54, close akhir 1807.11, hanya wick
+    11-19 13:45..11-19 15:00: masuk dari below, keluar below (BOUNCE), wick 1795.11-1817.57, close akhir 1798.64, ada body close di dalam zona
+
+FLIP [flip (support -> resistance -> direbut lagi)] — kotak $1,785 - $1,800
+  Dasar: Support 16-17 Nov (low 1787,11 / 1785,81), jebol 18 Nov, retest sbg resistance 19 Nov 01:00 (high 1790,36 ditolak), direbut kembali 19 Nov 03:00-06:00
+  Event sentuhan: 11 (pantulan/bounce: 8, jebol/lewat: 3)
+    11-18 11:00..11-18 14:30: masuk dari above, keluar below (JEBOL/LEWAT), wick 1757.26-1806.93, close akhir 1766.44, ada body close di dalam zona
+    11-18 17:30..11-18 17:30: masuk dari below, keluar below (BOUNCE), wick 1772.20-1787.42, close akhir 1774.33, hanya wick
+    11-19 00:30..11-19 01:15: masuk dari below, keluar below (BOUNCE), wick 1773.19-1790.36, close akhir 1775.60, ada body close di dalam zona
+    11-19 03:45..11-19 06:00: masuk dari below, keluar above (JEBOL/LEWAT), wick 1780.93-1806.87, close akhir 1802.47, ada body close di dalam zona
+    11-19 08:45..11-19 08:45: masuk dari above, keluar above (BOUNCE), wick 1798.00-1805.00, close akhir 1803.07, hanya wick
+    11-19 09:15..11-19 09:30: masuk dari above, keluar above (BOUNCE), wick 1799.33-1809.00, close akhir 1807.46, ada body close di dalam zona
+    11-19 12:15..11-19 12:45: masuk dari above, keluar above (BOUNCE), wick 1793.05-1807.81, close akhir 1806.26, ada body close di dalam zona
+    11-19 14:45..11-19 15:30: masuk dari above, keluar below (JEBOL/LEWAT), wick 1768.23-1815.87, close akhir 1775.91, ada body close di dalam zona
+    11-19 16:30..11-19 16:30: masuk dari below, keluar below (BOUNCE), wick 1775.70-1788.54, close akhir 1781.30, hanya wick
+    11-19 17:30..11-19 17:30: masuk dari below, keluar below (BOUNCE), wick 1773.20-1788.67, close akhir 1774.21, hanya wick
+    11-19 18:15..11-19 18:30: masuk dari below, keluar below (BOUNCE), wick 1771.52-1791.57, close akhir 1782.97, ada body close di dalam zona
+
+S1 [support] — kotak $1,748 - $1,765
+  Dasar: Swing low H1: 1751,39 (17 Nov), 1750,63 (19 Nov), 1748,51 (18 Nov), 1764,11 (19 Nov)
+  Event sentuhan: 10 (pantulan/bounce: 9, jebol/lewat: 1)
+    11-18 14:30..11-18 14:45: masuk dari above, keluar above (BOUNCE), wick 1756.00-1798.00, close akhir 1776.20, hanya wick
+    11-18 15:30..11-18 17:15: masuk dari above, keluar above (BOUNCE), wick 1732.83-1776.62, close akhir 1775.08, ada body close di dalam zona
+    11-18 19:00..11-18 23:00: masuk dari above, keluar above (BOUNCE), wick 1748.51-1771.99, close akhir 1768.37, ada body close di dalam zona
+    11-19 03:00..11-19 03:15: masuk dari above, keluar above (BOUNCE), wick 1764.11-1779.97, close akhir 1778.54, hanya wick
+    11-19 16:45..11-19 17:15: masuk dari above, keluar above (BOUNCE), wick 1750.63-1784.30, close akhir 1777.74, ada body close di dalam zona
+    11-19 20:00..11-19 21:15: masuk dari above, keluar below (JEBOL/LEWAT), wick 1742.17-1770.82, close akhir 1745.49, ada body close di dalam zona
+    11-19 21:45..11-20 01:45: masuk dari below, keluar below (BOUNCE), wick 1723.52-1770.55, close akhir 1735.73, ada body close di dalam zona
+    11-20 02:45..11-20 03:45: masuk dari below, keluar below (BOUNCE), wick 1732.01-1755.86, close akhir 1746.17, ada body close di dalam zona
+    11-20 06:45..11-20 07:15: masuk dari below, keluar below (BOUNCE), wick 1740.69-1750.89, close akhir 1742.70, ada body close di dalam zona
+    11-20 07:45..11-20 12:00: masuk dari below, keluar below (BOUNCE), wick 1727.53-1763.33, close akhir 1733.69, ada body close di dalam zona
+
+S2 [support] — kotak $1,711 - $1,737
+  Dasar: Swing low H1: 1711,08 (15 Nov), 1732,83 (18 Nov), 1736,28 (19 Nov), 1717,82 (20 Nov)
+  Event sentuhan: 5 (pantulan/bounce: 5, jebol/lewat: 0)
+    11-18 16:30..11-18 16:45: masuk dari above, keluar above (BOUNCE), wick 1732.83-1755.88, close akhir 1749.30, hanya wick
+    11-19 21:45..11-19 21:45: masuk dari above, keluar above (BOUNCE), wick 1736.28-1748.23, close akhir 1741.60, hanya wick
+    11-20 01:45..11-20 03:00: masuk dari above, keluar above (BOUNCE), wick 1723.52-1757.99, close akhir 1739.34, ada body close di dalam zona
+    11-20 04:00..11-20 05:45: masuk dari above, keluar above (BOUNCE), wick 1717.82-1746.42, close akhir 1741.54, ada body close di dalam zona
+    11-20 12:00..11-20 12:15: masuk dari above, keluar above (BOUNCE), wick 1727.53-1750.62, close akhir 1742.42, ada body close di dalam zona
+
+M15-ONLY [support intraday (hanya terlihat jelas di M15)] — kotak $1,798 - $1,802
+  Dasar: Swing low M15 19 Nov pagi: 1798,00 / 1801,42 / 1801,65 / 1802,00 — di H1 zona ini menyatu dengan zona FLIP
+  Event sentuhan: 10 (pantulan/bounce: 7, jebol/lewat: 3)
+    11-18 11:00..11-18 13:30: masuk dari above, keluar below (JEBOL/LEWAT), wick 1789.06-1806.93, close akhir 1793.60, ada body close di dalam zona
+    11-18 14:30..11-18 14:30: masuk dari below, keluar below (BOUNCE), wick 1757.26-1798.00, close akhir 1766.44, hanya wick
+    11-19 04:00..11-19 06:15: masuk dari below, keluar above (JEBOL/LEWAT), wick 1793.88-1806.87, close akhir 1802.94, ada body close di dalam zona
+    11-19 07:15..11-19 07:30: masuk dari above, keluar above (BOUNCE), wick 1801.42-1805.99, close akhir 1802.75, hanya wick
+    11-19 08:30..11-19 08:45: masuk dari above, keluar above (BOUNCE), wick 1798.00-1806.43, close akhir 1803.07, ada body close di dalam zona
+    11-19 09:15..11-19 09:30: masuk dari above, keluar above (BOUNCE), wick 1799.33-1809.00, close akhir 1807.46, ada body close di dalam zona
+    11-19 11:00..11-19 11:15: masuk dari above, keluar above (BOUNCE), wick 1801.65-1808.44, close akhir 1807.91, hanya wick
+    11-19 12:15..11-19 12:45: masuk dari above, keluar above (BOUNCE), wick 1793.05-1807.81, close akhir 1806.26, ada body close di dalam zona
+    11-19 13:15..11-19 13:15: masuk dari above, keluar above (BOUNCE), wick 1802.00-1809.91, close akhir 1804.31, hanya wick
+    11-19 14:45..11-19 15:15: masuk dari above, keluar below (JEBOL/LEWAT), wick 1785.62-1815.87, close akhir 1789.73, ada body close di dalam zona
+
+====================================================================================================
+RINGKASAN PER ZONA (H1 vs M15)
+====================================================================================================
+Zona     Kotak           H1 event  H1 bounce  M15 event  M15 bounce 
+R2       $1,833-$1,847   12        11         0          0          
+R1       $1,810-$1,820   15        10         5          5          
+FLIP     $1,785-$1,800   17        12         11         8          
+S1       $1,748-$1,765   9         6          10         9          
+S2       $1,711-$1,737   6         6          5          5          
+M15-ONLY $1,798-$1,802   0         0          10         7          
+
+BANDINGKAN H1 DAN M15
+----------------------------------------------------------------------------------------------------
+  * R2 (1833-1847): terlihat di H1 (12 event, 11 bounce) tetapi TIDAK ADA di M15
+    (0 event — harga tidak pernah mencapai 1833 selama 18-20 Nov). Zona H1 murni,
+    tidak teruji dalam 2 hari terakhir: kuat secara historis, tetapi sudah dingin.
+  * R1 (1810-1820): terlihat di kedua timeframe. H1: 15 event/10 bounce; M15: 5 event/
+    5 bounce — semua penolakan 19 Nov (high 1811,44 / 1813,59 / 1817,57) hanya wick,
+    close selalu kembali di bawah zona. Konfirmasi lintas timeframe = lebih kuat.
+  * FLIP (1785-1800): terlihat di kedua timeframe. H1: 17 event/12 bounce; M15: 11 event/
+    8 bounce. M15 memperlihatkan detail flip-nya: retest resistance 19 Nov 00:30-01:15
+    (high 1790,36 ditolak) lalu direbut 03:45-06:00 (close 1802,47 di atas zona).
+  * S1 (1748-1765): terlihat di kedua timeframe. H1: 9 event/6 bounce; M15: 10 event/
+    9 bounce — tetapi event TERAKHIR di kedua timeframe adalah jebol (19 Nov 20:00 -
+    20 Nov 03:00, close 1746,17 di bawah zona) dan retest 20 Nov 06:00-12:00 dari bawah
+    ditolak (wick high 1763,33, close 1739,01). Zona ini BARU SAJA BERUBAH PERAN.
+  * S2 (1711-1737): terlihat di kedua timeframe. H1: 6 event/6 bounce (0 jebol);
+    M15: 5 event/5 bounce (0 jebol). Tidak satu pun close H1/M15 di bawah 1711 dalam
+    200 candle. Zona paling konsisten lintas timeframe.
+  * M15-ONLY (1798-1802): HANYA muncul di M15 (10 event/7 bounce, support intraday
+    19 Nov pagi: low 1798,00 / 1801,42 / 1801,65). Di H1 zona ini tidak berdiri
+    sendiri — menyatu dengan kotak FLIP 1785-1800. Zona M15-only lebih lemah karena
+    hanya diuji dalam satu sesi pagi dan tidak pernah dikonfirmasi H1.
+
+  KESIMPULAN MANA LEBIH KUAT: zona yang terlihat di H1 DAN M15 lebih kuat daripada
+  zona M15-only, karena diuji dua timeframe dan menahan lebih banyak sentuhan. S2
+  terkuat (0 jebol di 200 candle H1 + 200 candle M15); zona M15-only 1798-1802
+  terlemah karena sempit, hanya satu sesi, dan sudah jebol 19 Nov 14:45-15:15.
+
+ZONA TERKUAT: S2 — $1.711 - $1.737 (support)
+----------------------------------------------------------------------------------------------------
+  Bukti: 6/6 event H1 bounce, 5/5 event M15 bounce, 0 close di bawah zona dalam
+  200 candle H1. Pantulan terakhir kuat: event 20 Nov 01:00-05:00 (low 1717,82,
+  5 candle H1 menyentuh zona, close akhir 1741,54 kembali di atas zona); pantulan
+  terbesar: 15 Nov 01:00-02:00, low 1711,08 lalu candle H1 berikutnya close
+  1815,36 (body +84,76). Semua sentuhan berupa wick ke bawah + close kembali di
+  atas zona — tidak pernah ada body H1 yang menutup di bawah 1711.
+  RENCANA PAPER-TRADING (S2): tunggu harga turun lagi ke kotak 1711-1737; JANGAN
+  beli di tengah zona. Konfirmasi yang ditunggu: (1) candle H1 menyentuh zona lalu
+  CLOSE kembali di atas 1737 dengan body bullish yang jelas, (2) candle H1
+  berikutnya close di atas close candle pantulan. Baru anggap zona bertahan.
+  Batal (zona jebol) jika: ada close H1 DI BAWAH 1711, lalu retest 1711-1737 dari
+  bawah ditolak (close tetap di bawah 1711) — saat itu S2 berubah jadi resistance.
+
+ZONA PALING RAPUH: S1 — $1.748 - $1.765 (support, BARU JEBOL 20 Nov)
+----------------------------------------------------------------------------------------------------
+  Bukti: event terakhir H1 (19 Nov 20:00 - 20 Nov 03:00) masuk dari atas dan keluar
+  di bawah (close 1746,17) — jebol dengan body, bukan hanya wick. Retest dari bawah
+  20 Nov 06:00-12:00 (H1) dan 06:45-07:15 (M15) ditolak: wick naik ke 1763,33 /
+  1750,89 tetapi close 1739,01 / 1742,70 tetap di bawah zona. S1 sudah berubah peran
+  menjadi resistance — pantulan terakhirnya lemah (candle-candle kecil, harga kembali
+  masuk ke bawah zona).
+  RENCANA PAPER-TRADING (S1): anggap zona ini SUDAH JEBOL sampai terbukti sebaliknya.
+  Konfirmasi bertahan (untuk long paper): tunggu close H1 KEMBALI DI ATAS 1765, lalu
+  retest 1748-1765 dari atas dan close tetap di atas 1748 — baru S1 valid lagi.
+  Konfirmasi jebol (untuk short paper): retest dari bawah ditolak sekali lagi dengan
+  close H1 di bawah 1748 dan candle berikutnya body bearish besar — itu menegaskan
+  S1 kini resistance. Tanpa salah satu konfirmasi itu, tidak ada keputusan.
+
+KUIS PUTARAN 2 — VERIFIKASI
+----------------------------------------------------------------------------------------------------
+  Soal: chart ETH/USDT H1, harga turun ke zona support 3.120-3.180. Wick sempat
+  turun ke 3.095, tetapi candle H1 ditutup di 3.145 dan candle berikutnya naik
+  dengan body besar. Penilaian?
+  Verifikasi: wick menembus ke 3.095 (di bawah zona 3.120) tetapi CLOSE 3.145
+  kembali DI DALAM zona — penembusan hanya wick, bukan body. Candle berikutnya
+  naik dengan body besar = pantulan kuat. Zona bertahan.
+  Jawaban benar: indeks 1 — "Zona masih valid, karena penembusan hanya berupa
+  wick, harga menutup kembali di dalam zona, lalu memantul kuat."
+  Catatan: harga 3.120-3.180 pada soal adalah skenario hipotetis dari server;
+  harga pasar ETH/USDT saat latihan ini ~$1.740 (20 Nov 2026), jadi angka soal
+  dipakai apa adanya untuk menjawab kuis, bukan sebagai harga pasar nyata.
+
+PENUTUP: semua di atas hanya analisis kertas/chart. Tidak ada posisi dibuka,
+tidak ada uang asli yang dipakai.

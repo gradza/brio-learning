@@ -1,0 +1,8 @@
+Kontrol wildcard — 22 Nov 2026 ~10:18 WIB
+nonsense google.com: 198.18.93.60
+nonsense example.org: 198.18.93.61
+nonsense wikipedia.org: 198.18.93.62
+nonsense example.com #1: 198.18.93.63
+nonsense example.com #2: 198.18.93.64
+NS example.com: 
+A example.com: 198.18.93.58 

@@ -1,0 +1,22 @@
+PC=00 LOAD R1,a  -> R1=14 (RAM -> register)
+PC=01 LOAD R2,b  -> R2=6 (RAM -> register)
+PC=02 MUL R3,R1,R2 -> 14x6=84 (ALU)
+PC=03 LOAD R4,c  -> R4=9 (RAM -> register)
+PC=04 SUB R5,R3,R4 -> 84-9=75 (ALU)
+PC=05 STORE hasil1,R5 -> RAM[hasil1]=75
+PC=06 LOAD R6,d  -> R6=27 (RAM -> register)
+PC=07 LOAD R7,e  -> R7=48 (RAM -> register)
+PC=08 ADD R8,R6,R7 -> 27+48=75 (ALU)
+PC=09 LOAD R9,f  -> R9=2 (RAM -> register)
+PC=10 MUL R10,R8,R9 -> 75x2=150 (ALU)
+PC=11 STORE hasil2,R10 -> RAM[hasil2]=150
+PC=12 PRINT R5 -> output: 75
+PC=13 PRINT R10 -> output: 150
+PC=14 HALT -> berhenti
+
+Total instruksi dieksekusi: 15 (satu per satu, berurutan)
+Register akhir: {'R1': 14, 'R2': 6, 'R3': 84, 'R4': 9, 'R5': 75, 'R6': 27, 'R7': 48, 'R8': 75, 'R9': 2, 'R10': 150}
+RAM akhir: {'a': 14, 'b': 6, 'c': 9, 'd': 27, 'e': 48, 'f': 2, 'hasil1': 75, 'hasil2': 150}
+
+OK: hasil1 = (14x6)-9 = 75 ; hasil2 = (27+48)x2 = 150
+Kesimpulan: CPU mengeksekusi instruksi satu per satu (fetch-decode-execute); register = tempat kerja cepat CPU, RAM = penyimpanan nama->nilai yang bertahan antar instruksi.

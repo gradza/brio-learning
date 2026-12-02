@@ -1,0 +1,20 @@
+=== api.py ===
+24:def request(
+74:def get(
+90:def options(url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response:
+102:def head(url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response:
+117:def post(
+137:def put(
+154:def patch(
+171:def delete(url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response:
+
+=== sessions.py (fungsi Session utama) ===
+132:    def send(self, request: PreparedRequest, **kwargs: Any) -> Response: ...
+186:    def resolve_redirects(
+309:    def rebuild_auth(
+334:    def rebuild_proxies(
+370:    def rebuild_method(
+511:    def prepare_request(self, request: Request) -> PreparedRequest:
+557:    def request(
+752:    def send(self, request: PreparedRequest, **kwargs: Any) -> Response:
+870:    def get_adapter(self, url: str) -> BaseAdapter:

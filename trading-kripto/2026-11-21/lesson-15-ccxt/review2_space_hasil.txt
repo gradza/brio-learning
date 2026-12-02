@@ -1,0 +1,86 @@
+=================================================================
+L15 PUTARAN 2 RESMI (reviewId 44) — CCXT ASLI: ETH/USDT 3 Exchange
+Tanggal: 2026-11-21 | Skrip: review2_space_ccxt_tiga_exchange.py
+=================================================================
+
+STATUS TOOL (jujur, diperiksa dulu sebelum kerja):
+- CCXT ASLI v4.5.93 di venv /tmp/venv-ccxt (BUKAN padanan). Python sistem
+  VM tidak punya CCXT (ModuleNotFoundError) — venv putaran 1 dipakai ulang.
+- Binance lewat data-api.binance.vision (endpoint publik resmi Binance)
+  karena api.binance.com mengembalikan HTTP 451 dari VM ini. Kraken dan
+  OKX lewat endpoint default CCXT masing-masing — ketiganya berjalan penuh.
+- Tanpa API key, tanpa secret, tanpa order — hanya endpoint publik.
+- Waktu jalan: 2026-11-21 ~10:53 WIB (candle terakhir 15m: 1795232700000).
+
+HASIL (satu kode, ganti hanya nama exchange; enableRateLimit=True):
+  exchange   last ETH/USDT   beda vs termurah   spread bid-ask
+  binance      1568.65 USDT        +0.0172%        0.00064%
+  kraken       1568.38 USDT         0.0000%        0.02424%
+  okx          1568.66 USDT        +0.0179%        0.00064%
+  Selisih harga max-min: 0.28 USDT (0.0179%) — sangat kecil, pasar efisien.
+  (Run sebelumnya sempat 0.0490% / 0.1181% — selisih bergerak tiap detik
+   karena harga live; yang dicatat di atas adalah run terakhir yang bersih.)
+
+  Waktu respons (run terakhir):
+    binance: ticker 3.458s, ohlcv 0.152s, book 0.150s
+    kraken : ticker 2.193s, ohlcv 1.226s, book 1.191s
+    okx    : ticker 2.858s, ohlcv 0.226s, book 0.338s
+  Kraken paling lambat di OHLCV/order book (~1.2s) tapi tercepat di ticker;
+  Binance/OKX konsisten cepat di semua endpoint (<0.4s kecuali ticker
+  pertama yang memuat markets).
+
+  20 candle 15m per exchange: lengkap, OHLCV antar-exchange hampir identik
+  (contoh candle 1795231800000: Binance L=1555.55 C=1567.02; Kraken
+  L=1555.55 C=1562.98; OKX L=1554.63 C=1567.20 — wajar, beda tick terakhir).
+  Order book 5 level berhasil di ketiga exchange.
+
+  Error / rate limit selama pengambilan data: TIDAK ADA.
+  UJI ERROR SENGAJA fetch_ticker('ETH/XYZ'):
+    binance -> ccxt.base.errors.BadSymbol: binance does not have market symbol ETH/XYZ
+    kraken  -> ccxt.base.errors.BadSymbol: kraken does not have market symbol ETH/XYZ
+    okx     -> ccxt.base.errors.BadSymbol: okx does not have market symbol ETH/XYZ
+  Ketiganya ditangkap try/except, program TIDAK berhenti. Jenis errornya
+  SAMA di semua exchange — bukti lain antarmuka CCXT memang terpadu,
+  termasuk kelas errornya (BadSymbol, bukan pesan mentah tiap exchange).
+
+PEMERIKSAAN KODE (AI, langkah 4 latihan — dilakukan di dalam skrip):
+  Pola pemakaian nyata yang dicari: apiKey, secret, create_order,
+  fetch_balance, privateKey, password (regex assignment/pemanggilan).
+  Ditemukan: TIDAK ADA. Method yang dipakai hanya fetch_ticker,
+  fetch_ohlcv, fetch_order_book — ketiganya endpoint publik tanpa
+  autentikasi. Hasil: LOLOS. (Kata 'secret'/'create_order' hanya muncul di
+  docstring/komentar yang menjelaskan larangan, bukan pemakaian.)
+
+KESIMPULAN (3-4 kalimat):
+  Binance dan OKX paling konsisten: harga hampir sama (selisih 0.0007%),
+  spread paling tipis (0.00064%) dan respons tercepat di semua endpoint.
+  Kraken harganya tetap dalam 0.02% dari keduanya, tapi spread-nya ~38x
+  lebih lebar dan respons OHLCV/order book-nya ~1.2 detik — masih aman
+  untuk analisis 15m, tapi kurang ideal untuk eksekusi cepat. Jika bot
+  yang sama dipindah ke exchange keempat, yang harus diubah hanya nama
+  exchange dan (bila perlu) override URL endpoint-nya; logika analisis,
+  penanganan error BadSymbol, dan enableRateLimit tetap sama — namun
+  wajib diuji dulu dengan data publik dan dicek spread serta format
+  order book-nya, karena tiap exchange bisa berbeda kedalaman bukunya.
+
+KUIS RESMI PUTARAN 2 (reviewId 44):
+  Pertanyaan: "Kamu sudah punya skrip Python dengan CCXT yang berhasil
+  mengambil harga dan candle ETH/USDT dari Binance. Atasanmu meminta skrip
+  yang sama dipakai untuk Kraken dan OKX tanpa mengubah logika analisisnya.
+  Langkah paling tepat dan aman adalah apa?"
+  Opsi 0: tulis ulang dari nol per exchange (salah — justru membuang
+    keunggulan CCXT; tiap exchange memang beda API mentahnya, tapi CCXT
+    sudah menyeragamkannya).
+  Opsi 1: ganti hanya nama exchange (ccxt.kraken()), tetap pakai method
+    yang sama, uji dengan data publik tanpa API key <-- BENAR.
+  Opsi 2: masukkan API key lalu langsung market order (salah — melanggar
+    aturan paper trading dan berisiko uang asli).
+  Opsi 3: instal library berbeda per exchange (salah — sama dengan opsi 0,
+    kehilangan antarmuka terpadu).
+  Jawaban: indeks 1.
+  Penalaran: latihan ini membuktikannya langsung — satu fungsi ambil()
+  yang sama dipakai untuk Binance, Kraken, dan OKX; yang berubah hanya
+  getattr(ccxt, exchange_id) dan override URL Binance (451). fetch_ticker,
+  fetch_ohlcv, dan fetch_order_book bekerja identik di ketiganya, bahkan
+  error BadSymbol-nya pun sama. Tidak ada API key yang dipakai karena
+  semua endpoint bersifat publik.

@@ -1,0 +1,50 @@
+Total candle ETH/USDT H1: 200
+Rentang: 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (UTC)
+
+Doji di seluruh 200 candle ETH H1: 17 (8.5%)
+Per jenis (semua 200 candle): {'long-legged': 15, 'dragonfly': 2}
+
+=== 10 DOJI TERBARU (ETH/USDT H1) ===
+1. 2026-11-17 12:00 UTC — dragonfly | O $1,822.30 H $1,825.36 L $1,812.27 C $1,823.48 | body $1.18 (9.0% range) | range $13.09 | sumbu atas $1.88 bawah $10.03
+   Konteks: ranging (+0.42% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-17 13:00 bullish close $1,829.12; candle+2 11-17 14:00 bearish close $1,815.20. Perubahan close doji -> candle+2: -0.45%.
+2. 2026-11-17 18:00 UTC — long-legged | O $1,787.94 H $1,805.60 L $1,782.85 C $1,790.11 | body $2.17 (9.5% range) | range $22.75 | sumbu atas $15.49 bawah $5.09
+   Konteks: setelah tren kuat turun (-1.77% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-17 19:00 bullish close $1,791.14; candle+2 11-17 20:00 bullish close $1,800.72. Perubahan close doji -> candle+2: +0.59%.
+3. 2026-11-18 02:00 UTC — long-legged | O $1,803.15 H $1,811.62 L $1,796.83 C $1,803.94 | body $0.79 (5.3% range) | range $14.79 | sumbu atas $7.68 bawah $6.32
+   Konteks: setelah tren kuat naik (+1.39% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-18 03:00 bullish close $1,805.16; candle+2 11-18 04:00 bearish close $1,804.24. Perubahan close doji -> candle+2: +0.02%.
+4. 2026-11-18 04:00 UTC — long-legged | O $1,805.16 H $1,811.70 L $1,798.05 C $1,804.24 | body $0.92 (6.7% range) | range $13.65 | sumbu atas $6.54 bawah $6.19
+   Konteks: ranging (+0.84% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-18 05:00 bullish close $1,811.71; candle+2 11-18 06:00 bearish close $1,809.52. Perubahan close doji -> candle+2: +0.29%.
+5. 2026-11-19 05:00 UTC — long-legged | O $1,800.59 H $1,802.27 L $1,796.12 C $1,800.11 | body $0.48 (7.8% range) | range $6.15 | sumbu atas $1.68 bawah $3.99
+   Konteks: setelah tren kuat naik (+2.54% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-19 06:00 bullish close $1,807.87; candle+2 11-19 07:00 bearish close $1,804.28. Perubahan close doji -> candle+2: +0.23%.
+6. 2026-11-19 12:00 UTC — dragonfly | O $1,807.34 H $1,807.81 L $1,793.05 C $1,806.26 | body $1.08 (7.3% range) | range $14.76 | sumbu atas $0.47 bawah $13.21
+   Konteks: setelah tren kuat naik (+2.10% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-19 13:00 bullish close $1,813.60; candle+2 11-19 14:00 bearish close $1,798.55. Perubahan close doji -> candle+2: -0.43%.
+7. 2026-11-19 17:00 UTC — long-legged | O $1,768.27 H $1,788.67 L $1,750.63 C $1,771.28 | body $3.01 (7.9% range) | range $38.04 | sumbu atas $17.39 bawah $17.64
+   Konteks: setelah tren kuat turun (-2.00% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-19 18:00 bullish close $1,777.71; candle+2 11-19 19:00 bearish close $1,770.82. Perubahan close doji -> candle+2: -0.03%.
+8. 2026-11-20 00:00 UTC — long-legged | O $1,757.31 H $1,763.50 L $1,750.65 C $1,757.47 | body $0.16 (1.2% range) | range $12.85 | sumbu atas $6.03 bawah $6.66
+   Konteks: setelah tren kuat turun (-2.29% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-20 01:00 bearish close $1,735.73; candle+2 11-20 02:00 bullish close $1,749.80. Perubahan close doji -> candle+2: -0.44%.
+9. 2026-11-20 23:00 UTC — long-legged | O $1,622.84 H $1,629.58 L $1,619.13 C $1,623.09 | body $0.25 (2.4% range) | range $10.45 | sumbu atas $6.49 bawah $3.71
+   Konteks: setelah tren kuat turun (-7.50% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-21 00:00 bullish close $1,623.46; candle+2 11-21 01:00 bullish close $1,626.11. Perubahan close doji -> candle+2: +0.19%.
+10. 2026-11-21 00:00 UTC — long-legged | O $1,623.10 H $1,628.91 L $1,621.52 C $1,623.46 | body $0.36 (4.9% range) | range $7.39 | sumbu atas $5.45 bawah $1.58
+   Konteks: setelah tren kuat turun (-6.89% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-21 01:00 bullish close $1,626.11; candle+2 11-21 02:00 bearish close $1,620.34. Perubahan close doji -> candle+2: -0.19%.
+
+=== KUIS PUTARAN 2 (disusun dari materi L17; BUKAN kuis server Space) ===
+Pertanyaan: Sebuah doji muncul di tengah ranging datar, jauh dari support/resistance,
+setelah harga bergerak sideways berhari-hari. Apa penilaian paling tepat?
+Opsi 0: Itu sinyal reversal kuat, langsung entry melawan arah terakhir
+Opsi 1: Kemungkinan besar tidak berarti apa-apa — tidak ada tren yang bisa diragukan dan tidak ada level penting di dekatnya; tunggu konteks yang lebih jelas  <-- JAWABAN (indeks 1)
+Opsi 2: Doji di ranging selalu diikuti lonjakan volume besar
+Opsi 3: Semua doji, di mana pun muncul, sama bermaknanya
+Penalaran: materi L17 — doji di tengah ranging yang datar sering tidak berarti apa-apa
+karena memang tidak ada tren yang bisa diragukan; doji bermakna setelah pergerakan kuat
+di level penting + konfirmasi. Opsi 0/2/3 bertentangan dengan itu.
+Jawaban indeks 1 BENAR.
+Paper only. Semua angka dihitung skrip ini dari klines publik Binance, bukan dikarang.

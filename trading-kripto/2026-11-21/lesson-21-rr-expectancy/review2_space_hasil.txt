@@ -1,0 +1,77 @@
+==============================================================================
+L21 PUTARAN 2 RESMI — R:R MINIMUM 1:2 DAN EXPECTANCY (H4 BTC & ETH)
+Risiko tetap 0.5% modal per trade (1R = 0.5%) | 12 setup | horizon 12 candle H4 (48 jam)
+==============================================================================
+
+BTCUSDT H4: 2026-10-18 20:00:00+00:00 s.d. 2026-11-21 00:00:00+00:00 (200 candle)
+  Setup  1 BTCUSDT 23 Oct 20:00 SHORT entry $ 81,189.43 stop $ 82,060.88 1R=$  871.45 | 2R: +2.00R (target) | 3R: +1.19R (horizon)
+  Setup  2 BTCUSDT 28 Oct 00:00 LONG  entry $ 81,145.11 stop $ 79,506.00 1R=$1,639.11 | 2R: -1.00R (stop) | 3R: -1.00R (stop)
+  Setup  3 BTCUSDT 01 Nov 04:00 SHORT entry $ 77,991.28 stop $ 77,897.03 1R=$   94.25 | 2R: -1.00R (stop) | 3R: -1.00R (stop)
+  Setup  4 BTCUSDT 05 Nov 08:00 LONG  entry $ 80,390.01 stop $ 78,001.77 1R=$2,388.24 | 2R: -1.00R (stop) | 3R: -1.00R (stop)
+  Setup  5 BTCUSDT 09 Nov 12:00 SHORT entry $ 75,533.53 stop $ 76,095.32 1R=$  561.79 | 2R: +2.00R (target) | 3R: +3.00R (target)
+  Setup  6 BTCUSDT 13 Nov 16:00 SHORT entry $ 69,060.50 stop $ 71,701.22 1R=$2,640.72 | 2R: +2.00R (target) | 3R: +1.56R (horizon)
+
+ETHUSDT H4: 2026-10-18 20:00:00+00:00 s.d. 2026-11-21 00:00:00+00:00 (200 candle)
+  Setup  7 ETHUSDT 23 Oct 20:00 SHORT entry $  2,387.60 stop $  2,417.77 1R=$   30.17 | 2R: +2.00R (target) | 3R: +3.00R (target)
+  Setup  8 ETHUSDT 28 Oct 00:00 LONG  entry $  2,360.63 stop $  2,297.44 1R=$   63.19 | 2R: -1.00R (stop) | 3R: -1.00R (stop)
+  Setup  9 ETHUSDT 01 Nov 04:00 LONG  entry $  2,270.30 stop $  2,238.57 1R=$   31.73 | 2R: -1.00R (stop) | 3R: -1.00R (stop)
+  Setup 10 ETHUSDT 05 Nov 08:00 LONG  entry $  2,421.00 stop $  2,310.00 1R=$  111.00 | 2R: -1.00R (stop) | 3R: -1.00R (stop)
+  Setup 11 ETHUSDT 09 Nov 12:00 SHORT entry $  2,147.54 stop $  2,243.56 1R=$   96.02 | 2R: +0.75R (horizon) | 3R: +0.75R (horizon)
+  Setup 12 ETHUSDT 13 Nov 16:00 SHORT entry $  1,953.98 stop $  2,023.33 1R=$   69.35 | 2R: +2.00R (target) | 3R: +3.00R (target)
+
+==============================================================================
+SKENARIO TP 2R
+==============================================================================
+  Setup: 12 | Menang: 6 | Kalah: 6
+  Win rate        = 6/12 = 50.0%
+  Rata-rata win   = 1.79R
+  Rata-rata loss  = 1.00R
+  Expectancy      = (0.500 x 1.79) - (0.500 x 1.00) = +0.3960R per trade
+  Dalam % modal   = +0.198% per trade (1R = 0.5%)
+
+==============================================================================
+SKENARIO TAHAN 3R
+==============================================================================
+  Setup: 12 | Menang: 6 | Kalah: 6
+  Win rate        = 6/12 = 50.0%
+  Rata-rata win   = 2.08R
+  Rata-rata loss  = 1.00R
+  Expectancy      = (0.500 x 2.08) - (0.500 x 1.00) = +0.5415R per trade
+  Dalam % modal   = +0.271% per trade (1R = 0.5%)
+
+==============================================================================
+PERBANDINGAN & KESIMPULAN JURNAL
+==============================================================================
+  TP 2R : win rate 50.0% | expectancy +0.3960R/trade
+  Tahan 3R: win rate 50.0% | expectancy +0.5415R/trade
+  Di sampel ini win rate KEDUA skenario SAMA (50%), jadi
+  keunggulan 3R bukan dari win rate — melainkan dari rata-rata win yang
+  lebih besar (2.08R vs 1.79R): target lebih
+  jauh membayar saat kena. Prinsip umumnya tetap: 3R boleh punya win rate
+  lebih rendah dari 2R dan tetap lebih untung, karena ambang impasnya
+  lebih rendah (25% vs 33%) — di sampel ini efek itu belum terlihat
+  karena win rate-nya kebetulan sama.
+  -> Skenario lebih menguntungkan di sampel ini: Tahan 3R.
+  Win rate impas: 1:2 -> 1/(1+2) = 33,3% | 1:3 -> 1/(1+3) = 25,0%.
+  Artinya target 3R boleh kalah lebih sering (cukup menang 1 dari 4)
+  dan tetap impas — tapi tiap kekalahan 'hampir menang' (sentuh 2R lalu
+  berbalik ke stop) terasa mahal; itulah trade-off menahan sampai 3R.
+  BATAS JUJUR: 12 setup dari satu periode 18 Okt-21 Nov 2026 TIDAK cukup
+  untuk menilai strategi. Expectancy di atas hanya latihan hitung —
+  butuh ratusan trade di banyak rezim pasar sebelum ada kesimpulan strategi.
+
+==============================================================================
+KUIS RESMI L21 (hitung expectancy masing-masing)
+==============================================================================
+  1R = 1% modal. Expectancy = (WR x avg win) - ((1-WR) x avg loss).
+  Trader A: (0,30 x 3R) - (0,70 x 1R) = 0,90 - 0,70 = +0.20R per trade
+  Trader B: (0,55 x 1R) - (0,45 x 1R) = 0,55 - 0,45 = +0.10R per trade
+  -> Trader A lebih menguntungkan (+0,20R vs +0,10R per trade),
+     meski win rate A (30%) jauh di bawah B (55%).
+  -> Jawaban: opsi [0] "Trader A lebih menguntungkan: A +0,20R, B +0,10R per trade".
+  Bukan opsi [1] (itu memakai win rate mentah sebagai expectancy),
+  bukan opsi [2] (0,90R lupa mengurangi kerugian 0,70R),
+  bukan opsi [3] (keduanya untung, bukan merugi).
+==============================================================================
+Semua angka dihitung skrip dari data nyata; bukan karangan.
+Paper trading saja — tanpa uang asli, tanpa API key, tanpa order.

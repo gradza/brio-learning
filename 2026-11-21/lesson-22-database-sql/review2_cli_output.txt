@@ -1,0 +1,16 @@
+--- Q3: peminjaman aktif (JOIN tiga tabel) ---
+Ayu|Belajar Python|2026-11-05
+Budi|Dasar-Dasar SQL|2026-11-10
+Citra|Belajar Python|2026-11-15
+--- Q4: jumlah pinjaman per anggota (LEFT JOIN + GROUP BY) ---
+Ayu|2
+Budi|1
+Citra|1
+Dedi|1
+Eko|0
+--- Q5: buku yang belum pernah dipinjam ---
+Fisika Dasar|Agus Prasetyo
+--- Jumlah baris ---
+anggota|5
+buku|5
+peminjaman|5

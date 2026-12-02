@@ -1,0 +1,57 @@
+======================================================================
+L22 PUTARAN 2 — BIAS HTF DI H4 (200 candle, EMA 200 penuh) vs D1
+======================================================================
+
+=== BTCUSDT/USDT — H4 (200 candle, terakhir 2026-11-21 07:00 WIB) ===
+  Close terakhir : 58,307.00 USD
+  EMA 200 (H4)   : 72,862.98 (penuh 200 candle, bukan aproksimasi)
+  Posisi harga   : DI BAWAH EMA 200 (-19.98%)
+  Swing high     : 64,080.80 (2026-11-19 15:00) vs 65,447.00 -> LH
+  Swing low      : 62,062.97 (2026-11-19 03:00) vs 63,336.00 -> LL
+  Struktur H4    : LH + LL (downtrend)
+  => BIAS H4     : BEARISH
+  vs BIAS D1 putaran 1: BEARISH  => SELARAS (sama-sama condong bearish)
+  PEMBATALAN H4: penutupan H4 di atas EMA 200 (72,862.98) dan di atas swing high 64,080.80 (LH terakhir) = BoS bullish H4.
+
+=== ETHUSDT/USDT — H4 (200 candle, terakhir 2026-11-21 07:00 WIB) ===
+  Close terakhir : 1,609.23 USD
+  EMA 200 (H4)   : 2,093.73 (penuh 200 candle, bukan aproksimasi)
+  Posisi harga   : DI BAWAH EMA 200 (-23.14%)
+  Swing high     : 1,817.57 (2026-11-19 19:00) vs 1,836.00 -> LH
+  Swing low      : 1,732.83 (2026-11-18 23:00) vs 1,751.39 -> LL
+  Struktur H4    : LH + LL (downtrend)
+  => BIAS H4     : BEARISH
+  vs BIAS D1 putaran 1: NETRAL-BEARISH  => SELARAS (sama-sama condong bearish)
+  PEMBATALAN H4: penutupan H4 di atas EMA 200 (2,093.73) dan di atas swing high 1,817.57 (LH terakhir) = BoS bullish H4.
+
+=== SOLUSDT/USDT — H4 (200 candle, terakhir 2026-11-21 07:00 WIB) ===
+  Close terakhir : 67.86 USD
+  EMA 200 (H4)   : 86.83 (penuh 200 candle, bukan aproksimasi)
+  Posisi harga   : DI BAWAH EMA 200 (-21.85%)
+  Swing high     : 75.65 (2026-11-19 19:00) vs 75.78 -> LH
+  Swing low      : 72.22 (2026-11-18 23:00) vs 71.07 -> HL
+  Struktur H4    : campuran/choppy (H turun, L naik)
+  => BIAS H4     : NETRAL-BEARISH
+  vs BIAS D1 putaran 1: BEARISH  => SELARAS (sama-sama condong bearish)
+  PEMBATALAN H4: penutupan H4 di atas EMA 200 (86.83) dan di atas swing high 75.65 (LH terakhir) = BoS bullish H4.
+
+KESIMPULAN: Bias H4 dibandingkan langsung dengan bias D1 putaran 1.
+Jika selaras, filter arah makin kuat (dua HTF sepakat). Jika
+bertentangan, ikuti D1 sebagai HTF yang lebih tinggi dan perlakukan
+H4 sebagai peringatan dini, bukan pembatalan D1.
+
+KUIS REVIEW 2 (buatan mandiri dari materi L22 — bukan kuis Space)
+----------------------------------------------------------------------
+  Pertanyaan: Struktur D1 membuat HH/HL, tetapi harga masih di
+  bawah EMA 200. Bagaimana bias HTF-nya?
+  Opsi 0: Bullish penuh — struktur saja sudah cukup
+  Opsi 1: Campuran — tunggu konfirmasi atau kurangi ukuran posisi
+          paper trading
+  Opsi 2: Bearish penuh — EMA 200 saja yang menentukan
+  Opsi 3: Abaikan EMA 200, pakai M15 saja untuk bias
+  PENALARAN: materi L22 — 'saat keduanya bertentangan, misalnya
+  struktur D1 naik tetapi harga masih di bawah EMA 200, biasnya
+  campuran dan lebih aman untuk menunggu konfirmasi atau mengurangi
+  ukuran posisi'. Opsi 0 mengabaikan rezim, opsi 2 mengabaikan
+  struktur, opsi 3 memakai TF rendah sebagai bias.
+  => JAWABAN: indeks 1 — BENAR.

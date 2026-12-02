@@ -1,0 +1,7 @@
+OK: GET /comments?postId=1 -> (200, '5 komentar, semua postId=1, pertama: [EMAIL-REDACTED]')
+OK: GET /albums/1 -> (200, 'quidem molestiae enim')
+OK: GET /photos?albumId=1 -> (200, '50 foto, semua albumId=1')
+OK: GET /todos?userId=1 -> (200, '20 todo, selesai: 11')
+OK: GET /todos/1 -> (200, 'delectus aut autem')
+
+Semua 5/5 panggilan lulus (GET + query param, resource baru).

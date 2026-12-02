@@ -1,0 +1,4 @@
+Jumlah mata pelajaran: Nilai mata pelajaran ke-1 (0-100): Nilai mata pelajaran ke-2 (0-100): Nilai mata pelajaran ke-3 (0-100): Total: 255
+Rata-rata: 85.00
+Predikat: B - Baik
+Status: Lulus

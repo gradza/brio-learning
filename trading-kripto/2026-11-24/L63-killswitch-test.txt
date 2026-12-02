@@ -1,0 +1,8 @@
+STRESS TEST KILL-SWITCH (-2R harian)
+close -1R -> PnL harian -1R, trip=False, boleh trade=True
+close +2R -> PnL harian +1R, trip=False, boleh trade=True
+close -1R -> PnL harian +0R, trip=False, boleh trade=True
+close -1R -> PnL harian -1R, trip=False, boleh trade=True
+close -1R -> PnL harian -2R, trip=True, boleh trade=False
+
+POSITION SIZE: equity $5000, entry 60000, SL 59400 -> qty 0.0833 BTC (risk $50 / jarak $600)

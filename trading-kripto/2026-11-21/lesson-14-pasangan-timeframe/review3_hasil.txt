@@ -1,0 +1,44 @@
+======================================================================
+L14 PUTARAN 3 — STABILITAS PETA: DATA DIPOTONG DI 2026-11-21 02:00 WIB
+(putaran 1 memakai data penuh s/d 21 Nov 10:15; di sini ~8 jam terakhir dibuang)
+======================================================================
+
+  1d   (119 candle, terakhir 2026-11-20 07:00 WIB)
+      close 58,951.51 vs EMA200 72,597.34 | LH+LL (downtrend) | bias BEARISH
+      vs putaran 1 (BEARISH): SAMA
+  4h   (198 candle, terakhir 2026-11-20 23:00 WIB)
+      close 58,558.66 vs EMA200 73,150.55 | LH+LL (downtrend) | bias BEARISH
+      vs putaran 1 (BEARISH): SAMA
+  1h   (191 candle, terakhir 2026-11-21 01:00 WIB)
+      close 58,418.01 vs EMA200 64,992.43 | LH+LL (downtrend) | bias BEARISH
+      vs putaran 1 (BEARISH): SAMA
+  15m  (166 candle, terakhir 2026-11-21 01:45 WIB)
+      close 58,418.01 vs EMA200 61,974.36 | LH+LL (downtrend) | bias BEARISH
+      vs putaran 1 (NETRAL-BEARISH): BERUBAH
+  5m   (100 candle, terakhir 2026-11-21 01:55 WIB)
+      close 58,418.01 vs EMA200 61,030.56 | campuran/choppy | bias NETRAL-BEARISH
+      vs putaran 1 (BEARISH): BERUBAH
+
+KESIMPULAN STABILITAS:
+  Bias tiap timeframe pada jendela lama dibandingkan dengan putaran 1
+  (lihat penanda SAMA/BERUBAH di atas). Jika mayoritas SAMA, peta
+  putaran 1 bukan artefak jam-jam terakhir — bias bearish sudah
+  terbentuk sebelum 21 Nov 02:00. Jika ada yang BERUBAH, perubahan itu
+  justru informasi: bias TF rendah bergerak lebih cepat daripada
+  bias HTF, sesuai sifat timeframe dalam materi.
+
+KUIS REVIEW 3 (buatan mandiri dari materi L14 — bukan kuis Space)
+----------------------------------------------------------------------
+  Pertanyaan: Bias D1 naik, tetapi H1 turun tajam. Interpretasi
+  yang benar menurut materi adalah?
+  Opsi 0: Otomatis sinyal short — H1 selalu menang atas D1
+  Opsi 1: Bisa jadi pullback dalam tren naik; tulis peran tiap TF
+          dan tunggu struktur H4 selaras sebelum menilai
+  Opsi 2: Abaikan D1 sepenuhnya, ikuti H1 saja
+  Opsi 3: Langsung beli karena H1 sudah murah
+  PENALARAN: materi L14 menegaskan 'jika bias D1 naik tetapi H1
+  turun tajam, itu bukan otomatis sinyal short; itu bisa berarti
+  pullback' dan 'tulis peran tiap timeframe sebelum trading agar
+  tidak berpindah timeframe hanya untuk membenarkan keinginan
+  entry'. Opsi 0/2/3 melanggar prinsip itu.
+  => JAWABAN: indeks 1 — BENAR.

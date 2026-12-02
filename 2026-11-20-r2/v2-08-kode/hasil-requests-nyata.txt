@@ -1,0 +1,6 @@
+https://httpbin.org/get -> status 200 | Content-Type: application/json
+  kunci: ['args', 'headers', 'method', 'origin', 'url']
+https://jsonplaceholder.typicode.com/users/1 -> status 200 | Content-Type: application/json; charset=utf-8
+  kunci: ['address', 'company', 'email', 'id', 'name', 'phone', 'username', 'website']
+  name: Leanne Graham
+Kedua request nyata dengan pustaka requests berhasil, status 200.

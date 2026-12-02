@@ -1,0 +1,89 @@
+Sumber data: https://data-api.binance.vision/api/v3/klines symbol=ETHUSDT interval=1h limit=200
+Kandle: 200 | terakhir 11-20 12:00 UTC | close 1740.39 USDT
+Rata-rata volume 48 jam terakhir: 13,877 ETH
+
+=== TAHAP 1 — HANYA HARGA (indikator disembunyikan) ===
+  Swing H1 terakhir (berurutan):
+    11-17 14:00 UTC  SH  1833.08
+    11-17 15:00 UTC  SL  1751.39
+    11-17 23:00 UTC  SH  1836.00
+    11-18 02:00 UTC  SL  1796.83
+    11-18 07:00 UTC  SH  1819.65
+    11-18 16:00 UTC  SL  1732.83
+    11-19 03:00 UTC  SL  1764.11
+    11-19 14:00 UTC  SH  1817.57
+    11-19 17:00 UTC  SL  1750.63
+    11-19 21:00 UTC  SL  1736.28
+    11-20 01:00 UTC  SH  1770.55
+    11-20 04:00 UTC  SL  1717.82
+  Arah tren: DOWNTREND — swing high menurun (1843.49 -> 1833.08 -> 1836.00
+    -> 1819.65 -> 1817.57 -> 1770.55 = LH berurutan) dan swing low menurun
+    (1751.39 -> 1732.83 -> 1717.82 = LL berurutan). Tidak ada HH/HL baru.
+  Support terdekat : S1 1732.83 (SL 18 Nov 16:00), S2 1717.82 (low 20 Nov 04:00,
+                     terendah 48 jam terakhir)
+  Resistance terdekat: R1 1770.55 (SH 20 Nov 01:00), R2 1817.57 (SH 19 Nov 14:00)
+  Harga sekarang 1740.39 berada di antara S1 1732.83 dan R1 1770.55,
+  lebih dekat ke support — pantulan tanpa konfirmasi = melawan tren.
+
+=== TAHAP 2 — SATU INDIKATOR PER FUNGSI (EMA 50 / RSI 14 / ATR 14 / Volume) ===
+  Kondisi terakhir: harga 1740.39 vs EMA50 1771.33 (di bawah), EMA200 1845.57 (EMA50 di bawah EMA200 = tren bearish), RSI 41.6, ATR 19.45
+  6 momen/candle berbeda:
+  11-18 13:00 UTC  C 1790.37 | di bawah EMA50 (1812.95) | RSI  40.2 | ATR 15.56 menyempit (sblm 15.95) | Vol   8573 (di bawah rata-rata 13,877) | mendukung arah: TIDAK (volume di bawah rata-rata)
+  11-19 01:00 UTC  C 1778.99 | di bawah EMA50 (1795.73) | RSI  47.7 | ATR 19.44 melebar (sblm 19.01) | Vol   8950 (di bawah rata-rata 13,877) | mendukung arah: TIDAK (volume di bawah rata-rata)
+  11-19 13:00 UTC  C 1813.60 | di atas EMA50 (1798.30) | RSI  60.3 | ATR 15.25 menyempit (sblm 15.42) | Vol   8225 (di bawah rata-rata 13,877) | mendukung arah: TIDAK (volume di bawah rata-rata)
+  11-19 19:00 UTC  C 1770.82 | di bawah EMA50 (1793.89) | RSI  41.1 | ATR 19.81 menyempit (sblm 20.21) | Vol  10002 (di bawah rata-rata 13,877) | mendukung arah: TIDAK (volume di bawah rata-rata)
+  11-20 05:00 UTC  C 1741.54 | di bawah EMA50 (1778.45) | RSI  40.6 | ATR 22.28 melebar (sblm 22.22) | Vol  16450 (di atas rata-rata 13,877) | mendukung arah: TIDAK (volume besar tapi berlawanan arah tren)
+  11-20 12:00 UTC  C 1740.39 | di bawah EMA50 (1771.33) | RSI  41.6 | ATR 19.45 melebar (sblm 19.17) | Vol  12642 (di bawah rata-rata 13,877) | mendukung arah: TIDAK (volume di bawah rata-rata)
+
+=== TAHAP 3 — 2 RENCANA PAPER TRADE (risiko hipotetis 1% per trade) ===
+  Akun hipotetis $10,000 -> risiko $100 per trade. PAPER ONLY.
+
+  RENCANA A — SHORT pullback ke resistance (DIAMBIL, paper):
+    Harga: tren H1 LH/LL + harga mendekati R1 1770.55 (penolakan resistance).
+    Entry hipotetis : 1765.00 (limit di bawah R1 1770.55)
+    Stop loss       : 1785.00 (di atas R1 1770.55 + buffer; risiko 20.00/ETH)
+    Target          : 1725.00 (RR 1:2, reward 40.00; dekat S2 1717.82)
+    Ukuran          : $100 / 20.00 = 5.0 ETH | profit jika kena: $200
+    Dukungan indikator (3 dari 4 fungsi):
+      - Tren (EMA50): harga 1740.39 di bawah EMA50 1771.33 -> MENDUKUNG short
+      - Momentum (RSI): 41.6, netral-bearish, masih jauh dari oversold ->
+        masih ada ruang turun, MENDUKUNG
+      - Volatilitas (ATR): 19.45, melebar dari 19.17 -> pergerakan
+        searah tren mendapat bahan bakar, MENDUKUNG
+      - Volume: candle turun 04:00 volume 21.417 di atas rata-rata -> MENDUKUNG
+    Keputusan: AMBIL (harga + >=2 fungsi indikator searah).
+
+  RENCANA B — LONG pantulan di support S2 1717.82 (DITOLAK):
+    Harga: support S2 memang terdekat, tapi struktur masih LH/LL (downtrend),
+    belum ada HH/HL atau breakout penolakan yang terkonfirmasi.
+    Entry hipotetis : 1725.00 | SL 1705.00 (di bawah S2; risiko 20.00) |
+    Target 1765.00 (RR 1:2). Ukuran: 5.0 ETH, risiko $100.
+    Indikator: EMA50 di atas harga (tren melawan long), RSI 41.6 netral
+    (bukan oversold, bukan sinyal beli), ATR melebar (volatilitas melawan
+    posisi long tanpa konfirmasi). Harga bertentangan dengan indikator tren:
+    menurut prinsip 'harga dulu, baru indikator', struktur harga (LH/LL)
+    tetap bearish — pantulan di support saja bukan pembalikan tren.
+    Keputusan: TOLAK. Tunggu struktur berubah (HH/HL atau close H1 di atas
+    R1 1770.55) sebelum mempertimbangkan long.
+
+=== KESIMPULAN ===
+  Harga mengalahkan indikator: 19 Nov 13:00 — harga menembus ke atas EMA50
+  (close 1813.60 vs EMA50 1798.30, RSI naik ke 60.3) seolah bullish, tetapi
+  volume hanya 8.225 (di bawah rata-rata 13.869) dan ATR menyempit —
+  dorongan itu palsu: harga berbalik turun dan mencetak low baru 1717.82
+  pada 20 Nov 04:00 (LL baru, di bawah LL sebelumnya 1732.83). EMA 50 yang
+  lagging sempat memberi sinyal tren naik tepat sebelum harga jatuh — harga
+  lebih dulu, indikator menyusul.
+  Indikator mengonfirmasi harga: 20 Nov 04:00 — candle merah besar, harga
+  di bawah EMA50 (1727.31 vs 1779.96), RSI turun ke 34.1, ATR melebar
+  (22.22 dari 21.73), volume 21.417 di atas rata-rata: keempat fungsi searah
+  dengan candle turun — konfirmasi penuh bahwa tekanan jual nyata, bukan
+  sekadar noise.
+  Paling menyesatkan jika dibaca sendirian: RSI(14). Selama penurunan dari
+  1843 ke 1717 (lebih dari 120 poin), RSI hanya bergerak 33-48 dan tidak
+  pernah menyentuh oversold (<30); sebaliknya RSI 60.3 pada 19 Nov 13:00
+  justru muncul di puncak pullback yang kemudian gagal. Membaca RSI saja
+  akan membuat trader mengira 'belum oversold, aman beli di dip' sementara
+  harga terus mencetak LL. EMA 50 juga lagging, tetapi setidaknya konsisten
+  dengan arah tren; RSI tanpa konteks struktur harga adalah yang paling
+  sering memberi rasa aman yang palsu.

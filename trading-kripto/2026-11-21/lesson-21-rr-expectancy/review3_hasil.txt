@@ -1,0 +1,125 @@
+==============================================================================
+L21 PUTARAN 3 — R:R 1:2 & EXPECTANCY di SOL, horizon 36 candle
+            (variasi baru; R1 BTC horizon 48, R2 ETH horizon 48)
+Periode data : 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (200 candle H1)
+Aturan: long, entry=close, stop=low terendah 5 candle sebelumnya,
+target=entry+2x risiko (R:R 1:2), horizon 36 candle.
+==============================================================================
+
+Trade  1 | entry candle #8 13 Nov 04:00 UTC
+  Entry $78.39 | Stop $77.92 | Risiko $0.47 | Target $79.33 | R:R 1:2
+  Hasil: WIN +2.00R (candle #10)
+
+Trade  2 | entry candle #16 13 Nov 12:00 UTC
+  Entry $80.70 | Stop $79.57 | Risiko $1.13 | Target $82.96 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #19)
+
+Trade  3 | entry candle #24 13 Nov 20:00 UTC
+  Entry $80.01 | Stop $78.92 | Risiko $1.09 | Target $82.19 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #25)
+
+Trade  4 | entry candle #32 14 Nov 04:00 UTC
+  Entry $75.56 | Stop $74.88 | Risiko $0.68 | Target $76.92 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #42)
+
+Trade  5 | entry candle #40 14 Nov 12:00 UTC
+  Entry $75.60 | Stop $74.98 | Risiko $0.62 | Target $76.84 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #42)
+
+Trade  6 | entry candle #50 14 Nov 22:00 UTC
+  Entry $69.13 | Stop $68.88 | Risiko $0.25 | Target $69.63 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #51) — stop & target kena di candle yang sama -> dihitung LOSS (konservatif)
+
+Trade  7 | entry candle #56 15 Nov 04:00 UTC
+  Entry $70.91 | Stop $67.41 | Risiko $3.50 | Target $77.91 | R:R 1:2
+  Hasil: WIN* +0.14R (candle #92) — tidak kena stop/target dalam horizon -> R mark-to-market
+
+Trade  8 | entry candle #64 15 Nov 12:00 UTC
+  Entry $72.88 | Stop $69.50 | Risiko $3.38 | Target $79.64 | R:R 1:2
+  Hasil: LOSS* -0.41R (candle #100) — tidak kena stop/target dalam horizon -> R mark-to-market
+
+Trade  9 | entry candle #72 15 Nov 20:00 UTC
+  Entry $71.91 | Stop $70.75 | Risiko $1.16 | Target $74.23 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #83)
+
+Trade 10 | entry candle #80 16 Nov 04:00 UTC
+  Entry $71.60 | Stop $71.17 | Risiko $0.43 | Target $72.46 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #81)
+
+Trade 11 | entry candle #88 16 Nov 12:00 UTC
+  Entry $70.71 | Stop $70.45 | Risiko $0.26 | Target $71.23 | R:R 1:2
+  Hasil: WIN +2.00R (candle #89)
+
+Trade 12 | entry candle #96 16 Nov 20:00 UTC
+  Entry $71.41 | Stop $69.93 | Risiko $1.48 | Target $74.37 | R:R 1:2
+  Hasil: WIN +2.00R (candle #123)
+
+Trade 13 | entry candle #104 17 Nov 04:00 UTC
+  Entry $73.03 | Stop $70.98 | Risiko $2.05 | Target $77.13 | R:R 1:2
+  Hasil: LOSS* -0.09R (candle #140) — tidak kena stop/target dalam horizon -> R mark-to-market
+
+Trade 14 | entry candle #112 17 Nov 12:00 UTC
+  Entry $73.67 | Stop $72.04 | Risiko $1.63 | Target $76.93 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #115)
+
+Trade 15 | entry candle #120 17 Nov 20:00 UTC
+  Entry $73.12 | Stop $71.07 | Risiko $2.05 | Target $77.22 | R:R 1:2
+  Hasil: WIN* +0.70R (candle #156) — tidak kena stop/target dalam horizon -> R mark-to-market
+
+Trade 16 | entry candle #128 18 Nov 04:00 UTC
+  Entry $74.94 | Stop $73.96 | Risiko $0.98 | Target $76.90 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #138)
+
+Trade 17 | entry candle #137 18 Nov 13:00 UTC
+  Entry $74.22 | Stop $74.10 | Risiko $0.12 | Target $74.46 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #138) — stop & target kena di candle yang sama -> dihitung LOSS (konservatif)
+
+Trade 18 | entry candle #144 18 Nov 20:00 UTC
+  Entry $73.07 | Stop $72.22 | Risiko $0.85 | Target $74.77 | R:R 1:2
+  Hasil: WIN +2.00R (candle #152)
+
+Trade 19 | entry candle #152 19 Nov 04:00 UTC
+  Entry $74.61 | Stop $72.55 | Risiko $2.06 | Target $78.73 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #169)
+
+Trade 20 | entry candle #160 19 Nov 12:00 UTC
+  Entry $74.86 | Stop $74.27 | Risiko $0.59 | Target $76.04 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #163)
+
+==============================================================================
+RINGKASAN 20 TRADE PAPER (SOL H1, R:R 1:2, horizon 36 candle)
+==============================================================================
+  Total trade          : 20
+  Win                  : 6  | Loss: 14
+  Terselesaikan (kena stop/target): 16 | Mark-to-market (horizon habis): 4
+  Win rate             : 30.0%  (breakeven R:R 1:2 = 33,3%)
+  Rata-rata win        : 1.47R
+  Rata-rata loss       : 0.89R
+  Total                : -3.66R dari 20 trade
+  EXPECTANCY           : (0.30 x 1.47) - (0.70 x 0.89) = -0.1832R per trade
+
+==============================================================================
+KESIMPULAN JUJUR — LINTAS 3 PUTARAN (BTC / ETH / SOL):
+==============================================================================
+  - Ketiga putaran memakai aturan yang SAMA (long, stop swing low 5 candle,
+    target 2R, R:R 1:2) di tiga aset berbeda pada periode downtrend yang
+    sama — dan ketiganya menghasilkan expectancy NEGATIF. Itu bukan bukti
+    strategi R:R 1:2 selalu kalah; itu bukti long melawan downtrend kalah,
+    dan bukti bahwa 20 trade per aset terlalu sedikit untuk menilai apa pun.
+  - Horizon lebih pendek (36 vs 48 candle) menambah jumlah trade yang tidak
+    sempat kena target/stop dan dihitung mark-to-market — expectancy jadi
+    makin sensitif terhadap pilihan horizon. Uji minimal 30-50 trade,
+    beberapa periode & rezim pasar, baru menilai strategi (sesuai materi).
+  - Fee & slippage belum dihitung di semua putaran; expectancy nyata lebih
+    rendah dari angka-angka di atas.
+
+KUIS LATIHAN (data nyata, penalaran dari materi):
+  Soal: R:R 1:2, breakeven win rate-nya 33,3%. Bila sebuah strategi punya
+  win rate 50% dengan rata-rata win 2R dan rata-rata loss 1R, expectancy-nya?
+  Hitung: (0,50 x 2) - (0,50 x 1) = 1,00 - 0,50 = +0,50R per trade.
+  Penalaran: di atas breakeven 33,3%, expectancy positif — strategi seperti
+  ini menguntungkan DALAM JANGKA PANJANG bila angka-angka itu stabil pada
+  sampel besar (30-50+ trade), bukan pada 20 trade seperti di latihan ini.
+==============================================================================
+Semua angka di atas dihitung skrip dari data nyata; bukan karangan.
+Paper trading saja — tanpa uang asli, tanpa API key, tanpa order.

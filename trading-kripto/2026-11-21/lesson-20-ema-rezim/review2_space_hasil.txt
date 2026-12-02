@@ -1,0 +1,114 @@
+==============================================================================
+PUTARAN 2 RESMI — L20 EMA 9/21 & EMA 50/200 Rezim Pasar (id 20, reviewId 21)
+Trading Kripto 2026-11-21 | ETH/USDT H1 + D1 | paper trading, tanpa uang asli
+==============================================================================
+Data H1: 200 candle, 2026-11-12 20:00 UTC s/d 2026-11-21 03:00 UTC
+Data D1: 120 candle, 2026-07-25 s/d 2026-11-21
+BATAS JUJUR: D1 hanya 120 candle (< 200). EMA 200 D1 = aproksimasi seed close
+pertama; bobot seed tersisa setelah 120 candle = 30%, setelah 20 candle = 82%.
+Persilangan EMA 50/200 D1 di awal periode (Jul-Agu) TIDAK BOLEH dibaca sebagai
+sinyal rezim yang presisi. EMA 200 H1 di candle ke-50 pun masih menyimpan 61%
+bobot seed; klasifikasi rezim di bawah ini mengandalkan jarak harga ke EMA 200
+yang besar (ratusan USDT), bukan selisih tipis.
+
+--- Rezim H1 vs D1 (candle terakhir tiap timeframe) ---
+H1 (terakhir 2026-11-21 03:00 UTC):
+  Close 1609.23 | EMA 9 1626.42 | EMA 21 1659.78 | EMA 50 1709.84 | EMA 200 1810.53
+  Harga DI BAWAH EMA 200 (deviasi -11.12%) | Harga DI BAWAH EMA 50
+  Susunan EMA atas->bawah: EMA 200 > EMA 50 > EMA 21 > EMA 9
+  EMA 50 DI BAWAH EMA 200 (-5.56%) -> rezim BEARISH (death-cross alignment)
+  Harga di bawah EMA 200: 197/200 candle (98%); 196 candle terakhir berturut-turut di bawah
+D1 (terakhir 2026-11-21):
+  Close 1609.07 | EMA 9 1779.08 | EMA 21 1955.67 | EMA 50 2161.94 | EMA 200 2162.72
+  Harga DI BAWAH EMA 200 (deviasi -25.60%) | Harga DI BAWAH EMA 50
+  Susunan EMA atas->bawah: EMA 200 > EMA 50 > EMA 21 > EMA 9
+  EMA 50 DI BAWAH EMA 200 (-0.04%) -> rezim BEARISH (death-cross alignment)
+  Harga di bawah EMA 200: 21/120 candle (18%); 14 candle terakhir berturut-turut di bawah
+  Persilangan EMA 50/200 D1: 2026-07-26 GOLDEN, 2026-11-21 DEATH
+  -> EMA 50/200 D1 DEATH cross tepat di candle terakhir (2026-11-21): rezim D1
+     resmi berbalik bearish, TAPI ingat ini dihitung dari EMA 200 aproksimasi.
+KESIMPULAN REZIM: H1 dan D1 SEPAKAT bearish di akhir periode — harga di bawah
+EMA 200 di kedua timeframe, susunan EMA terbalik (200 > 50 > 21 > 9), EMA 50
+di bawah EMA 200. Tidak ada divergensi rezim antar timeframe di akhir periode;
+yang berbeda hanya skala: D1 jatuh dari puncak 2776,19 (21 Sep 2026) ke 1609,07,
+H1 jatuh dari 2016,63 ke 1609,23 dalam 8 hari terakhir.
+
+--- Persilangan EMA 9/21 di H1 (setelah candle ke-50, lewat pemanasan) ---
+Total: 10 persilangan | searah rezim EMA 200: 5 | melawan rezim: 5
+  2 contoh SEARAH rezim (DEATH saat harga di bawah EMA 200):
+   2026-11-16 01:00 UTC DEATH | close 1805.59 | harga DI BAWAH EMA 50 (1843.68) | 8 candle berikut: -0.42% (high 1834.31 / low 1791.41)
+   2026-11-16 05:00 UTC DEATH | close 1813.41 | harga DI BAWAH EMA 50 (1840.34) | 8 candle berikut: -0.53% (high 1824.32 / low 1787.11)
+  2 contoh MELAWAN rezim (GOLDEN saat harga di bawah EMA 200):
+   2026-11-15 22:00 UTC GOLDEN | close 1827.34 | harga DI BAWAH EMA 50 (1846.95) | 8 candle berikut: -0.55% (high 1842.85 / low 1803.63)
+   2026-11-16 02:00 UTC GOLDEN | close 1825.47 | harga DI BAWAH EMA 50 (1842.96) | 8 candle berikut: -0.91% (high 1831.00 / low 1791.41)
+  Statistik 8 candle berikut: SEARAH 4/5 lanjut searah (rata-rata -0.80%) |
+  MELAWAN 2/5 lanjut searah (rata-rata -0.67%) — sinyal melawan rezim hampir
+  selalu gagal; bahkan yang 'lanjut' pun naiknya < +1% (noise).
+
+--- Persilangan EMA 9/21 di D1 (dengan catatan warm-up) ---
+  2026-08-03 DEATH | close 1860.50 | harga DI BAWAH EMA 50 | SEARAH rezim EMA 200 | 8 candle: +1.19% | bobot seed EMA 200 saat itu 91%
+  2026-08-05 GOLDEN | close 1908.90 | harga DI ATAS EMA 50 | SEARAH rezim EMA 200 | 8 candle: -1.19% | bobot seed EMA 200 saat itu 90%
+  2026-08-14 DEATH | close 1882.20 | harga DI BAWAH EMA 50 | MELAWAN rezim EMA 200 | 8 candle: +28.71% | bobot seed EMA 200 saat itu 82%
+  2026-08-17 GOLDEN | close 1913.60 | harga DI ATAS EMA 50 | SEARAH rezim EMA 200 | 8 candle: +27.65% | bobot seed EMA 200 saat itu 79%
+  2026-10-09 DEATH | close 2487.70 | harga DI BAWAH EMA 50 | MELAWAN rezim EMA 200 | 8 candle: -3.41% | bobot seed EMA 200 saat itu 47%
+  Catatan: 4 dari 5 cross D1 terjadi saat bobot seed EMA 200 masih > 60%
+  (Agustus, candle ke-~10-25) -> klasifikasi 'searah/melawan' di sana lemah.
+  Yang kokoh: DEATH 2026-10-09 (bobot seed ~47%, harga di atas EMA 200 =
+  melawan rezim naik saat itu) dan rezim akhir: harga di bawah semua EMA.
+
+--- 3 simulasi paper trade SEARAH EMA 200 di H1 (sinyal melawan rezim DIABAIKAN) ---
+Modal Rp10.000.000 | risiko 0,5% = Rp50.000 ~ USD 3.125 per trade | SL di atas EMA 21
+untuk SHORT | target 1:2 (jarak TP = 2x jarak SL) | entry di close candle cross.
+TRADE 1 — SHORT 2026-11-16 01:00 UTC
+  Sinyal: DEATH cross EMA 9/21 | close 1805.59 | harga < EMA 200 (1935.34) dan < EMA 50 (1843.68)
+  Alasan: searah rezim bearish H1 (dan D1); abaikan golden cross di sekitarnya.
+  SL di atas EMA 21: 1819.24 | risiko 13.65 USDT | TP 1:2 di 1778.30 | ukuran 0.2290 ETH
+  Hasil: SL di 2026-11-16 02:00 UTC (1819.24)
+  P/L: -3.12 USDT = Rp-50,000
+TRADE 2 — SHORT 2026-11-17 10:00 UTC
+  Sinyal: DEATH cross EMA 9/21 | close 1788.93 | harga < EMA 200 (1902.79) dan < EMA 50 (1826.23)
+  Alasan: searah rezim bearish H1 (dan D1); abaikan golden cross di sekitarnya.
+  SL di atas EMA 21: 1819.70 | risiko 30.77 USDT | TP 1:2 di 1727.39 | ukuran 0.1016 ETH
+  Hasil: SL di 2026-11-17 11:00 UTC (1819.70)
+  P/L: -3.12 USDT = Rp-50,000
+TRADE 3 — SHORT 2026-11-19 16:00 UTC
+  Sinyal: DEATH cross EMA 9/21 | close 1768.28 | harga < EMA 200 (1857.49) dan < EMA 50 (1796.43)
+  Alasan: searah rezim bearish H1 (dan D1); abaikan golden cross di sekitarnya.
+  SL di atas EMA 21: 1792.81 | risiko 24.53 USDT | TP 1:2 di 1719.21 | ukuran 0.1274 ETH
+  Hasil: TP di 2026-11-20 04:00 UTC (1719.21)
+  P/L: +6.25 USDT = Rp+100,000
+TOTAL 3 trade: +0.00 USDT = Rp+0 (dari risiko total maks Rp150.000)
+Catatan jujur: SL di EMA 21 itu KETAT — EMA 21 hanya ~1% di atas entry saat
+pasar berosilasi, sehingga 2 dari 3 trade kena SL lebih dulu walau arah
+besarnya benar (harga akhirnya jatuh ke 1602). Searah rezim menaikkan peluang
+arah, tapi tidak menebus SL yang terlalu rapat; perlu buffer / konfirmasi candle.
+
+--- Kesimpulan (3 kalimat) ---
+1) Persilangan EMA 9/21 boleh diikuti hanya bila searah rezim EMA 200 — di periode
+   ini berarti DEATH cross saat harga di bawah EMA 200 (dan EMA 50), karena 8
+   candle sesudah sinyal searah mayoritas lanjut searah, sementara sinyal yang
+   melawan rezim hampir selalu gagal (golden cross di bawah EMA 200 naik < 1%).
+2) Persilangan yang melawan rezim harus diabaikan sebagai sinyal entry — ia hanya
+   pantulan jangka pendek di dalam tren besar, dan H1+D1 yang sama-sama bearish
+   di akhir periode menegaskan tidak ada alasan mencari long agresif.
+3) Searah rezim saja tidak cukup: SL tepat di EMA 21 terlalu rapat saat harga
+   berosilasi, jadi entry searah tetap butuh SL dengan buffer atau konfirmasi
+   candle penutup — buktinya 2 dari 3 simulasi searah ini kena SL duluan walau
+   arah besarnya benar, sehingga total ketiganya impas (Rp+0).
+
+--- Kuis resmi (reviewId 21) ---
+Soal: Harga SOL/USDT berada di bawah EMA 200, EMA 50 juga di bawah EMA 200 dan
+miring ke bawah, lalu EMA 9 memotong EMA 21 ke atas. Interpretasi dan tindakan
+paling tepat menurut konsep EMA 9/21 vs EMA 50/200?
+JAWABAN: [1]
+Penalaran: EMA 50/200 menentukan rezim — harga di bawah EMA 200 + EMA 50 di
+bawah EMA 200 dan miring ke bawah = rezim bearish besar yang jelas. EMA 9/21
+hanya membaca momentum jangka pendek; golden cross-nya di sini MELAWAN rezim,
+persis seperti 5 golden cross ETH H1 di atas yang terjadi di bawah EMA 200 dan
+8 candle sesudahnya mayoritas gagal lanjut naik (3 turun, 2 naik < 1%). Jadi
+itu hanya pantulan jangka pendek, bukan pembalikan tren: perlakukan sebagai
+pantulan, tunggu harga kembali di atas EMA 50/200 atau hindari long agresif.
+Opsi 0 salah: 'tren pendek berbalik' tidak sama dengan sinyal beli kuat bila
+rezim besar masih bearish. Opsi 2 salah: satu cross pendek tidak membatalkan
+EMA 200. Opsi 3 salah: EMA 9 naik tidak berarti harga akan turun — itu
+membalik logika cross (golden = momentum naik, bukan sinyal short).

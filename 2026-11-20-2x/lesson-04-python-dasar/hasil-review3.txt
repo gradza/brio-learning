@@ -1,0 +1,12 @@
+test_berat (review3_ongkir.TestOngkir.test_berat) ... ok
+test_express (review3_ongkir.TestOngkir.test_express) ... ok
+test_jauh (review3_ongkir.TestOngkir.test_jauh) ... ok
+test_proses_dan_muat (review3_ongkir.TestOngkir.test_proses_dan_muat) ... ok
+test_ringan_dekat (review3_ongkir.TestOngkir.test_ringan_dekat) ... ok
+test_sedang (review3_ongkir.TestOngkir.test_sedang) ... ok
+test_tidak_valid (review3_ongkir.TestOngkir.test_tidak_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

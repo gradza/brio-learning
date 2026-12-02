@@ -1,0 +1,88 @@
+ 1 (b)
+              6 BINARY_OP                0 (+)
+             10 RETURN_VALUE
+
+OK: 5 + 3 = 8 (RAM: a=5, b=3, hasil=8)
+OK: 10 + 7 = 17 (RAM: a=10, b=7, hasil=17)
+OK: 100 + 23 = 123 (RAM: a=100, b=23, hasil=123)
+OK: 2 + 2 = 4 (RAM: a=2, b=2, hasil=4)
+OK: 0 + 0 = 0 (RAM: a=0, b=0, hasil=0)
+OK: -5 + 5 = 0 (RAM: a=-5, b=5, hasil=0)
+OK: -10 + -20 = -30 (RAM: a=-10, b=-20, hasil=-30)
+OK: 1000000 + 2000000 = 3000000 (RAM: a=1000000, b=2000000, hasil=3000000)
+OK: 999 + 1 = 1000 (RAM: a=999, b=1, hasil=1000)
+OK: 7 + -3 = 4 (RAM: a=7, b=-3, hasil=4)
+
+Semua 10/10 kasus lulus. RAM akhir: {'a': 7, 'b': -3, 'hasil': 4}
+Kesimpulan V2: CPU = eksekutor instruksi (LOAD, ADD, STORE, RETURN); RAM = penyimpanan sementara nama->nilai; bytecode membuktikan tiap baris Python menjadi beberapa instruksi mesin.
+
+1 CPU & Memori: 100/100  (komponen lulus: 5/5)
+2 HTML Semantik: 100/100  (komponen lulus: 5/5)
+OK: GET /users -> (200, 10)
+OK: GET /users/1 -> (200, 'Leanne Graham')
+OK: GET /users/999999 (404) -> (404, 'ditangani dengan benar')
+OK: POST /posts -> (201, 101)
+OK: PUT /posts/1 -> (200, 'Judul Baru V2')
+OK: PATCH /posts/1 -> (200, 'Judul Patch V2')
+OK: DELETE /posts/1 -> (200, 'ok')
+
+Semua 7/7 panggilan API lulus (GET, 404, POST 201, PUT, PATCH, DELETE).
+
+3 HTTP & REST API: 100/100  (komponen lulus: 5/5)
+test_batas_atas (v2-04-python.nilai_v2.TestKlasifikasi.test_batas_atas) ... ok
+test_batas_bawah (v2-04-python.nilai_v2.TestKlasifikasi.test_batas_bawah) ... ok
+test_batas_tengah (v2-04-python.nilai_v2.TestKlasifikasi.test_batas_tengah) ... ok
+test_proses (v2-04-python.nilai_v2.TestKlasifikasi.test_proses) ... ok
+test_tidak_valid (v2-04-python.nilai_v2.TestKlasifikasi.test_tidak_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+
+4 Python Dasar: 100/100  (komponen lulus: 5/5)
+5 Aplikasi Mobile: 100/100  (komponen lulus: 5/5)
+home/hatch/workspace/brio-belajar/2026-11-20-r2/v2-06-terminal/proyek-latihan-v2:
+data
+docs
+src
+
+/home/hatch/workspace/brio-belajar/2026-11-20-r2/v2-06-terminal/proyek-latihan-v2/data:
+catatan-arsip.txt
+
+/home/hatch/workspace/brio-belajar/2026-11-20-r2/v2-06-terminal/proyek-latihan-v2/docs:
+catatan.txt
+
+/home/hatch/workspace/brio-belajar/2026-11-20-r2/v2-06-terminal/proyek-latihan-v2/src:
+== jumlah file (harus 2) ==
+jumlah file: 2
+== cleanup aman: hapus hanya folder yang baru dibuat & diverifikasi ==
+OK: proyek-latihan-v2 dihapus dengan aman
+== V2 Terminal: SELESAI, semua pemeriksaan lulus ==
+
+6 Terminal Linux: 100/100  (komponen lulus: 5/5)
+Nilai: [85 90 78 92 88]
+mean: 86.6 | median: 88.0 | std: 4.8826 | min: 78 | max: 92 | persentil 25/75: [85. 90.]
+
+A (2x3) @ B (3x2) =
+ [[ 58  64]
+ [139 154]]
+A x 10 =
+ [[10 20 30]
+ [40 50 60]]
+A transpose shape: (3, 2)
+det([[1,2],[3,4]]) = -2.0
+A + [10,20,30] (broadcasting) =
+ [[11 22 33]
+ [14 25 36]]
+
+Benchmark 1 juta elemen x10 run: NumPy 0.0142s vs list 0.4676s -> NumPy 33.0x lebih cepat
+
+Semua pemeriksaan NumPy V2 lulus.
+
+7 NumPy untuk AI: 100/100  (komponen lulus: 5/5)
+8 Membaca Kode: 100/100  (komponen lulus: 5/5)
+
+TOTAL RONDE 2: 800/800
+TARGET: 800/800 (100 per pelajaran). Ronde 1: 8/8 selesai tapi tanpa tes otomatis / edge case.
+HASIL: 800/800 — SEMUA PELAJARAN V2 NILAI 100/100.

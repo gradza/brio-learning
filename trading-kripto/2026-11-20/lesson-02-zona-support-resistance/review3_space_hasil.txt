@@ -1,0 +1,39 @@
+==============================================================================
+PELAJARAN 2 — PUTARAN 3 (reviewId 12) | ZONA H4 + PERHALUSAN H1 + FLIP ZONE
+Space Trading Kripto | Day-1 | 2026-11-20 | PAPER SAJA (tanpa uang asli)
+Harga ETH/USDT saat fetch: $1,739.38 (close H4 terakhir 2026-11-20 12:00 UTC)
+Sumber: Binance public REST data-api.binance.vision, tanpa API key.
+==============================================================================
+
+=== (1) ZONA H4 — 2 SUPPORT + 2 RESISTANCE (kotak dari swing high/low) ===
+Swing high H4 terdeteksi: 20 | Swing low H4 terdeteksi: 21
+S1 SUPPORT  $1,711.08 - $1,732.83  (lebar $21.75, 2 swing pembentuk, sentuhan H4: 6x, batas atas 6x / batas bawah 1x)
+R1 RESISTANCE  $1,817.57 - $1,845.18  (lebar $27.61, 4 swing pembentuk, sentuhan H4: 23x, batas atas 8x / batas bawah 22x)
+R2 RESISTANCE  $1,866.89 - $1,866.89  (lebar $0.00, 1 swing pembentuk, sentuhan H4: 2x, batas atas 2x / batas bawah 2x)
+CATATAN JUJUR: dalam 200 candle H4 ini hanya ditemukan 1 zona support dan 2 zona resistance yang berbeda (klaster 2%) — support ke-2 tidak ada karena semua swing low di bawah harga mengelompok dalam satu zona. Tidak dipaksakan membuat zona palsu; zona ke-2 akan muncul bila window data diperpanjang.
+
+=== (2) PERHALUSAN H1 — sub-zona & batas mana yang lebih dihormati ===
+SUPPORT 1: sentuhan H1 9x (batas atas 9x, batas bawah 1x) -> yang lebih dihormati: BATAS ATAS. Sub-zona paling sering bereaksi: $1,725.58-$1,732.83 (9x sentuhan).
+RESISTANCE 1: sentuhan H1 65x (batas atas 14x, batas bawah 56x) -> yang lebih dihormati: BATAS BAWAH. Sub-zona paling sering bereaksi: $1,817.57-$1,826.77 (61x sentuhan).
+RESISTANCE 2: sentuhan H1 2x (batas atas 2x, batas bawah 2x) -> yang lebih dihormati: KEDUA BATAS SEIMBANG. Sub-zona paling sering bereaksi: $1,866.89-$1,866.89 (2x sentuhan).
+
+=== (3) FLIP ZONE — 1 zona dengan bukti penembusan + retest ===
+Tidak ditemukan flip bersih pada data H4 200 candle terakhir: tidak ada zona support yang ditembus close lalu di-retest dari bawah. Catatan jujur: flip zone tidak dipaksakan — pada periode ini ETH sedang tren turun dan zona-zona support masih diuji dari atas, bukan dari bawah.
+
+=== (4) PERINGKAT KEKUATAN ZONA (sentuhan H4 + H1) ===
+1. RESISTANCE 1 $1,817.57-$1,845.18: total sentuhan 88x (H4 23x, H1 65x) -> KUAT
+2. SUPPORT 1 $1,711.08-$1,732.83: total sentuhan 15x (H4 6x, H1 9x) -> KUAT
+3. RESISTANCE 2 $1,866.89-$1,866.89: total sentuhan 4x (H4 2x, H1 2x) -> SEDANG
+Catatan melemah/menguat: zona dengan sentuhan terakhir yang makin kecil (body menutup makin dekat ke batas) dianggap melemah; zona yang pantulannya masih jauh dari batas dianggap masih kuat. Pada data ini, pantulan terakhir tiap zona masih berjarak dari batasnya — tidak ada zona yang menunjukkan pelemahan jelas, jadi peringkat di atas murni dari jumlah sentuhan.
+
+=== (5) RENCANA PAPER TRADE — zona terkuat ===
+Zona terkuat: RESISTANCE 1 $1,817.57-$1,845.18 (sub-zona aktif $1,817.57-$1,826.77).
+  Jika harga RETEST lalu menunjukkan REJECTION di H1 (wick + close kembali ke arah zona, mis. candle H1 ditutup menjauh dari batas bawah): paper trade searah pantulan dari sub-zona $1,817.57-$1,826.77, SL di luar batas zona yang berlawanan, target minimal R:R 1:2.
+  Jika harga CLOSE menembus zona (candle H1 close di luar $1,845.18 untuk resistance / di bawah $1,817.57 untuk support): rencana pantulan BATAL. Tunggu retest dari sisi lain — zona berpotensi flip — dan jangan entry di tengah zona yang sudah jebol.
+  Kapan rencana batal: (a) close H1 menembus zona; (b) dua retest berturut-turut dengan pantulan <0,3% (zona melemah); (c) berita/berita besar mengubah struktur H4.
+
+=== KUIS PUTARAN 3 (reviewId 12) ===
+Soal: zona resistance ETH H4 $3.200-$3.260 sudah 3x menolak harga; sentuhan ke-3 hanya turun sedikit dan H4 menutup sangat dekat batas atas zona.
+Jawaban: indeks 1 — zona kemungkinan melemah (pembeli menyerap tekanan jual); jangan langsung short, tunggu konfirmasi rejection jelas atau breakout close di atas $3.260. (Bukan 'makin kuat', bukan 'hapus zona', bukan 'jadi garis tipis'.)
+==============================================================================
+Selesai. Paper saja — tidak ada uang asli, tidak ada order nyata.

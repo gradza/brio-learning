@@ -1,0 +1,56 @@
+=== 1) GET /posts/1 dengan curl -i ===
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 200 OK
+Date: Fri, 20 Nov 2026 09:54:20 GMT
+Content-Type: application/json; charset=utf-8
+alt-svc: h3=":443"; ma=86400
+CF-RAY: a5d6929e3f322d52-SJC
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599999
+x-ratelimit-reset: 1790812826
+Age: 27904
+Accept-Ranges: bytes
+
+=== 2) POST /posts ===
+{
+  "title": "Belajar REST R3",
+  "body": "Membuat data baru",
+  "userId": 1,
+  "id": 101
+}
+HTTP:201
+
+=== 3) PUT /posts/1 ===
+{
+  "id": 1,
+  "title": "Judul PUT R3",
+  "body": "isi baru",
+  "userId": 1
+}
+HTTP:200
+
+=== 4) DELETE /posts/1 ===
+{}
+HTTP:200
+
+=== 5a) GET /posts/9999 (tidak ada) ===
+{}
+HTTP:404
+
+=== 5b) GET /post (salah eja) ===
+{}
+HTTP:404
+
+=== KESIMPULAN ===
+POST vs PUT: POST membuat resource baru (201), PUT mengganti seluruh resource yang sudah ada.
+200 = permintaan berhasil; 201 = resource berhasil dibuat; 404 = resource/endpoint tidak ditemukan.
+400 (kuis): permintaan klien bermasalah — misalnya JSON tidak valid atau field wajib hilang.

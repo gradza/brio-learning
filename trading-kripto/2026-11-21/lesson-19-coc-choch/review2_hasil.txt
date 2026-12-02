@@ -1,0 +1,71 @@
+ETH/USDT H4 — total 200 candle, 2026-10-19 03:00:00+07:00 s/d 2026-11-21 07:00:00+07:00 (WIB)
+Harga terakhir: 1609.23 USDT
+EMA20 terakhir: 1732.40 | harga DI BAWAH EMA20
+Jumlah swing: 60
+=== SWING 30 CANDLE TERAKHIR ===
+16 Nov 03:00  LH (HIGH)  1,842.85
+16 Nov 19:00  HH (HIGH)  1,866.89
+16 Nov 19:00  HL (LOW)  1,787.11
+17 Nov 11:00  LH (HIGH)  1,843.49
+17 Nov 19:00  LL (LOW)  1,751.39
+18 Nov 03:00  LH (HIGH)  1,836.00
+18 Nov 23:00  LL (LOW)  1,732.83
+19 Nov 19:00  LH (HIGH)  1,817.57
+20 Nov 23:00  LL (LOW)  1,581.47
+
+=== CHoCH BEARISH: penutupan di bawah HL terakhir setelah HH ===
+
+Uptrend: HL 2,297.44 (27 Oct 15:00) -> HH 2,387.50 (28 Oct 15:00)
+CHoCH: 30 Oct 03:00 close 2,253.13 MENEMBUS HL 2,297.44 (wick low 2,233.00) — penutupan, bukan wick saja
+  Retest: TIDAK ADA dalam 12 candle berikut — harga langsung menjauh ke bawah HL
+  Setelah CHoCH: LH 2,262.49 (30 Oct 19:00) | LL 2,174.08 (30 Oct 07:00) 
+    +1 (30 Oct 07:00): close 2,237.82
+    +2 (30 Oct 11:00): close 2,237.07
+    +3 (30 Oct 15:00): close 2,236.62
+    +4 (30 Oct 19:00): close 2,227.44
+    +5 (30 Oct 23:00): close 2,240.32
+    +6 (31 Oct 03:00): close 2,245.54
+
+Uptrend: HL 2,323.20 (28 Oct 19:00) -> HH 2,391.55 (29 Oct 03:00)
+CHoCH: 30 Oct 03:00 close 2,253.13 MENEMBUS HL 2,323.20 (wick low 2,233.00) — penutupan, bukan wick saja
+  Retest: TIDAK ADA dalam 12 candle berikut — harga langsung menjauh ke bawah HL
+  Setelah CHoCH: LH 2,262.49 (30 Oct 19:00) | LL 2,174.08 (30 Oct 07:00) 
+    +1 (30 Oct 07:00): close 2,237.82
+    +2 (30 Oct 11:00): close 2,237.07
+    +3 (30 Oct 15:00): close 2,236.62
+    +4 (30 Oct 19:00): close 2,227.44
+    +5 (30 Oct 23:00): close 2,240.32
+    +6 (31 Oct 03:00): close 2,245.54
+
+Uptrend: HL 2,247.84 (02 Nov 03:00) -> HH 2,317.84 (02 Nov 07:00)
+CHoCH: 06 Nov 03:00 close 2,238.01 MENEMBUS HL 2,247.84 (wick low 2,206.28) — penutupan, bukan wick saja
+  Retest pertama: 06 Nov 07:00 high 2,250.03, close 2,236.26 -> DITOLAK (close kembali di bawah HL)
+  Setelah CHoCH: LH 2,254.26 (07 Nov 03:00) | LL 2,060.00 (09 Nov 03:00) 
+    +1 (06 Nov 07:00): close 2,236.26
+    +2 (06 Nov 11:00): close 2,228.85
+    +3 (06 Nov 15:00): close 2,243.87
+    +4 (06 Nov 19:00): close 2,230.71
+    +5 (06 Nov 23:00): close 2,235.79
+    +6 (07 Nov 03:00): close 2,238.67
+
+Jumlah CHoCH bearish di seluruh data: 3
+
+=== KUIS PUTARAN 2 (pengganti — lihat catatan Space di bawah) ===
+Soal (dari materi L19): ETH H4, uptrend HL 2.247,84 (2 Nov) -> HH 2.317,84
+(2 Nov). 6 Nov 03:00 close 2.238,01 menembus HL. Retest 07:00 high 2.250,03
+menyentuh HL lalu close 2.236,26. Apakah ini CHoCH valid, dan apa konfirmasinya?
+Penalaran: CHoCH = penutupan di bawah HL terakhir melawan tren naik. Close
+2.238,01 < HL 2.247,84 = penutupan, bukan wick (wick low 2.206,28). Retest
+berikutnya DITOLAK (close kembali di bawah HL). Konfirmasi: terbentuk LH
+2.254,26 (7 Nov) dan LL 2.060,00 (9 Nov) — struktur berubah dari HH/HL menjadi
+LH/LL, harga tidak kembali naik ke atas HH 2.317,84. Jawaban: YA, CHoCH valid
+dan terkonfirmasi reversal; CHoCH sendiri hanya peringatan dini, LH+LL yang
+memastikannya. Contoh kedua yang sama polanya: 30 Okt 03:00 close 2.253,13
+menembus HL 2.297,44, tanpa retest, lalu LH 2.262,49 + LL 2.174,08.
+
+=== KESIMPULAN PUTARAN 2 (ETH/USDT H4) ===
+- 3 CHoCH bearish di seluruh data ETH H4 (dua di antaranya adalah penembusan
+  ganda atas HL berdekatan pada pergerakan 30 Okt yang sama — dihitung sebagai
+  satu peristiwa pasar, bukan dua reversal).
+- Contoh utama: 6 Nov 03:00 (di atas). Retest ditolak, LH+LL terbentuk.
+- Paper only. Semua angka dari review2_choch.py atas data/ethusdt_4h.json.

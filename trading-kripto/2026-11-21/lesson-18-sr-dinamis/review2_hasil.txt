@@ -1,0 +1,76 @@
+Data: BTC/USDT H4, 200 candle, 2026-10-18 20:00:00+00:00 s/d 2026-11-21 00:00:00+00:00
+Harga terakhir: 58307.00 USDT
+
+Total swing low: 30, swing high: 25
+Swing low (10 terakhir):
+  idx 129 | 2026-11-09 08:00 | low 73750.00
+  idx 137 | 2026-11-10 16:00 | low 72727.27
+  idx 142 | 2026-11-11 12:00 | low 73390.13
+  idx 152 | 2026-11-13 04:00 | low 67568.00
+  idx 163 | 2026-11-15 00:00 | low 62006.00
+  idx 172 | 2026-11-16 12:00 | low 63905.01
+  idx 178 | 2026-11-17 12:00 | low 63336.00
+  idx 186 | 2026-11-18 20:00 | low 62062.97
+  idx 193 | 2026-11-20 00:00 | low 61290.58
+  idx 197 | 2026-11-20 16:00 | low 57778.35
+
+=== TRENDLINE NAIK (A) — sentuhan terbanyak sebelum jebol ===
+Titik 1: idx 34 | 2026-10-24 12:00 | low 79220.74
+Titik 2: idx 43 | 2026-10-26 00:00 | low 79368.67
+Kemiringan: +16.44 USDT per candle H4
+Sentuhan garis bawah SEBELUM garis jebol: 13x (pantulan close 13x, hanya wick 0x)
+    -> idx 44 2026-10-26 04:00 low 79580.01 (garis 79385.11) close 80046.71 | pantulan close
+    -> idx 45 2026-10-26 08:00 low 79673.80 (garis 79401.54) close 80416.01 | pantulan close
+    -> idx 46 2026-10-26 12:00 low 79451.35 (garis 79417.98) close 80427.69 | pantulan close
+    -> idx 47 2026-10-26 16:00 low 79795.21 (garis 79434.42) close 80020.01 | pantulan close
+    -> idx 48 2026-10-26 20:00 low 79728.57 (garis 79450.85) close 80150.56 | pantulan close
+    -> idx 49 2026-10-27 00:00 low 79648.00 (garis 79467.29) close 79819.56 | pantulan close
+    -> idx 50 2026-10-27 04:00 low 79558.49 (garis 79483.73) close 79806.72 | pantulan close
+    -> idx 51 2026-10-27 08:00 low 79506.00 (garis 79500.16) close 79910.01 | pantulan close
+    -> idx 52 2026-10-27 12:00 low 79843.11 (garis 79516.60) close 80562.27 | pantulan close
+    -> idx 61 2026-10-29 00:00 low 79710.00 (garis 79664.53) close 79858.01 | pantulan close
+    -> idx 62 2026-10-29 04:00 low 79782.00 (garis 79680.97) close 79861.89 | pantulan close
+    -> idx 63 2026-10-29 08:00 low 79852.35 (garis 79697.40) close 80170.02 | pantulan close
+    -> idx 64 2026-10-29 12:00 low 79916.00 (garis 79713.84) close 81777.74 | pantulan close
+GARIS JEBOL (close pertama di bawah garis): idx 66 2026-10-29 20:00 close 77991.89 (garis 79746.71)
+
+=== TRENDLINE NAIK (B) — pasangan naik TERAKHIR (paling baru) ===
+Titik 1: idx 163 | 2026-11-15 00:00 | low 62006.00
+Titik 2: idx 186 | 2026-11-18 20:00 | low 62062.97
+Kemiringan: +2.48 USDT per candle H4
+Sentuhan garis bawah SEBELUM garis jebol: 1x (pantulan close 1x, hanya wick 0x)
+    -> idx 191 2026-11-19 16:00 low 62227.80 (garis 62075.35) close 62372.01 | pantulan close
+GARIS JEBOL (close pertama di bawah garis): idx 192 2026-11-19 20:00 close 61986.73 (garis 62077.83)
+
+=== CHANNEL (garis atas paralel, dari trendline A) ===
+Jangkar garis atas: swing high idx 46 | 2026-10-26 12:00 | high 80844.70
+Lebar channel (offset vertikal): 1426.72 USDT
+Sentuhan garis atas SETELAH jangkar, sebelum jebol: 4x (pantulan close 4x, hanya wick 0x)
+    -> idx 47 2026-10-26 16:00 high 80553.60 (garis 80861.14) close 80020.01 | pantulan close
+    -> idx 52 2026-10-27 12:00 high 80704.86 (garis 80943.32) close 80562.27 | pantulan close
+    -> idx 53 2026-10-27 16:00 high 80836.01 (garis 80959.76) close 80817.76 | pantulan close
+    -> idx 54 2026-10-27 20:00 high 81300.00 (garis 80976.19) close 80909.77 | pantulan close
+GARIS ATAS JEBOL (close pertama di atas garis): idx 55 2026-10-28 00:00 close 81145.11 (garis 80992.63)
+
+=== RENCANA JIKA HARGA MENUTUP DI LUAR GARIS BAWAH ===
+1. Penutupan H4 di bawah garis bawah = trendline naik GAGAL (wick saja belum cukup).
+2. Jangan langsung short: tunggu retest garis dari bawah — bila retest ditolak
+   (close tetap di bawah garis), garis berubah jadi resistance dinamis.
+3. Batalkan bias naik; acu ke support horizontal berikutnya di bawah
+   (zona S/R BTC dari pelajaran lain, bukan zona ETH L10).
+Paper only — tanpa order nyata, tanpa uang asli.
+
+=== KUIS PUTARAN 1 (verifikasi) ===
+Pertanyaan: Trendline uptrend yang valid umumnya ditarik dengan cara apa?
+Opsi 0: Menghubungkan dua atau lebih swing low yang makin tinggi
+Opsi 1: Menghubungkan harga penutupan acak tanpa pola
+Opsi 2: Hanya memakai satu titik harga
+Opsi 3: Menggambar garis horizontal saja
+Jawaban: indeks 0 — BENAR. Sesuai materi: trendline naik menghubungkan dua
+atau lebih swing low yang makin tinggi; makin banyak titik sentuh, makin diperhatikan.
+
+=== KESIMPULAN JUJUR PUTARAN 2 (BTC H4) ===
+- Trendline (A) 24-26 Okt: 13 sentuhan pantulan close sebelum jebol 29 Okt 20:00 UTC (close 77991.89 di bawah garis 79746.71). Channel atas: 4 sentuhan, jebol ke atas 28 Okt 00:00 (close 81145.11 di atas garis 80992.63) — pola sama seperti ETH: harga keluar channel ke atas, lalu garis bawah jebol sehari kemudian.
+- Trendline (B) TERAKHIR 15-18 Nov: hanya 1 sentuhan (19 Nov 16:00, pantulan close), lalu JEBOL 19 Nov 20:00 (close 61986.73 di bawah garis 62077.83). Harga terakhir 58307 — jauh di bawah garis.
+- Konsisten dengan ETH: trendline naik terakhir di kedua aset jebol pada 19-20 Nov, dan keduanya nyaris datar (kemiringan +16.44 dan +2.48 USDT per candle H4 vs harga ~60000-80000). Tidak ada trendline naik curam yang valid — pasar sedang dalam tren turun, dilaporkan apa adanya.
+- Paper only. Tidak ada order, tidak ada uang asli.

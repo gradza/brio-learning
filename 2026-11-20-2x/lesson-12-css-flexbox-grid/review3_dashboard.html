@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Proyek — Brio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; margin: 0; line-height: 1.5; }
+    .layout {
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "sidebar konten"
+        "footer footer";
+      grid-template-columns: 220px 1fr;
+      min-height: 100vh;
+    }
+    header { grid-area: header; background: #111827; color: #fff; padding: 1rem; }
+    aside { grid-area: sidebar; background: #f3f4f6; padding: 1rem; }
+    main { grid-area: konten; padding: 1rem; }
+    footer { grid-area: footer; background: #111827; color: #fff; padding: 1rem; }
+    .galeri { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .kartu { display: flex; justify-content: space-between; align-items: center; border: 1px solid #d1d5db; border-radius: 8px; padding: 1rem; }
+    .kartu h3 { margin: 0; }
+    .badge { background: #2563eb; color: #fff; border-radius: 999px; padding: .25rem .75rem; }
+    .unggulan { grid-column: span 2; background: #eff6ff; }
+    @media (max-width: 768px) {
+      .layout {
+        grid-template-areas:
+          "header"
+          "konten"
+          "sidebar"
+          "footer";
+        grid-template-columns: 1fr;
+      }
+      .galeri { grid-template-columns: 1fr; }
+      .unggulan { grid-column: span 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <header><h1>Dashboard Proyek</h1></header>
+    <aside>
+      <h2>Menu</h2>
+      <ul>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#tugas">Tugas</a></li>
+        <li><a href="#pengaturan">Pengaturan</a></li>
+      </ul>
+    </aside>
+    <main>
+      <h2>Proyek Aktif</h2>
+      <div class="galeri">
+        <article class="kartu unggulan">
+          <h3>Space Coder &amp; Programmer</h3>
+          <span class="badge">Aktif</span>
+        </article>
+        <article class="kartu">
+          <h3>Pemantau Semua Space</h3>
+          <span class="badge">Aktif</span>
+        </article>
+        <article class="kartu">
+          <h3>BelajarHarian</h3>
+          <span class="badge">Rencana</span>
+        </article>
+        <article class="kartu">
+          <h3>API Toko Buku</h3>
+          <span class="badge">Selesai</span>
+        </article>
+      </div>
+    </main>
+    <footer><p>&copy; 2026 Brio</p></footer>
+  </div>
+</body>
+</html>

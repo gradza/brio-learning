@@ -1,0 +1,224 @@
+==============================================================================
+L19 CoC/CHoCH (Change of Character) — PUTARAN 2 RESMI | 2026-11-21 | reviewId 20
+ETH/USDT H1, paper trading. Data: data/ethusdt_1h.json (klines publik Binance)
+Total 200 candle: 13 Nov 03:00 WIB s/d 21 Nov 10:00 WIB
+Harga terakhir (close): 1,609.23 USDT
+Definisi kerja: swing = pivot W=2; BoS = close di luar HH/LL (searah tren);
+CHoCH = close di luar LH/HL (melawan tren); wick saja bukan keduanya.
+==============================================================================
+
+--- 1. DOWNTREND (rangkaian swing terpanjang: high & low tidak-naik) ---
+Periode: 19 Nov 21:00 WIB s/d 21 Nov 04:00 WIB (11 swing)
+  19 Nov 21:00 WIB  HH  (HIGH)  1,817.57
+  20 Nov 00:00 WIB  LL  (LOW )  1,750.63
+  20 Nov 01:00 WIB  LH  (HIGH)  1,791.57
+  20 Nov 04:00 WIB  LL  (LOW )  1,736.28
+  20 Nov 08:00 WIB  LH  (HIGH)  1,770.55
+  20 Nov 08:00 WIB  LL  (LOW )  1,723.52
+  20 Nov 11:00 WIB  LL  (LOW )  1,717.82
+  20 Nov 17:00 WIB  LH  (HIGH)  1,763.33
+  20 Nov 21:00 WIB  LH  (HIGH)  1,759.63
+  21 Nov 02:00 WIB  LL  (LOW )  1,581.47
+  21 Nov 04:00 WIB  LH  (HIGH)  1,632.69
+Jumlah LH: 5 | jumlah LL: 5 (syarat minimal 2 LH dan 2 LL: TERPENUHI)
+Bacaan: LH menurun dan LL menurun = downtrend yang bersih dan terukur.
+
+--- 2. SEMUA PENEMBUSAN PENUTUPAN (first close) + WICK-ONLY, 200 CANDLE ---
+  13 Nov 17:00 WIB CHoCH BULLISH close 1,951.60 menembus LH 1,947.69 (13 Nov 14:00 WIB) margin +3.91
+  14 Nov 09:00 WIB CHoCH BEARISH close 1,912.27 menembus HL 1,915.43 (14 Nov 05:00 WIB) margin -3.16
+  14 Nov 16:00 WIB CHoCH BULLISH close 1,913.51 menembus LH 1,911.43 (14 Nov 13:00 WIB) margin +2.08
+  14 Nov 21:00 WIB CHoCH BEARISH close 1,853.91 menembus HL 1,889.50 (14 Nov 14:00 WIB) margin -35.59
+  15 Nov 03:00 WIB BoS   BEARISH close 1,783.80 menembus LL 1,811.29 (14 Nov 23:00 WIB) margin -27.49
+  16 Nov 06:00 WIB CHoCH BULLISH close 1,835.35 menembus LH 1,834.47 (16 Nov 03:00 WIB) margin +0.88
+  16 Nov 08:00 WIB CHoCH BEARISH close 1,805.59 menembus HL 1,814.00 (16 Nov 04:00 WIB) margin -8.41
+  16 Nov 16:00 WIB BoS   BEARISH close 1,798.04 menembus LL 1,803.63 (16 Nov 08:00 WIB) margin -5.59
+  16 Nov 21:00 WIB CHoCH BULLISH close 1,846.46 menembus LH 1,814.50 (16 Nov 18:00 WIB) margin +31.96
+  17 Nov 16:00 WIB CHoCH BEARISH close 1,812.16 menembus HL 1,816.06 (17 Nov 13:00 WIB) margin -3.90
+  17 Nov 22:00 WIB BoS   BEARISH close 1,785.45 menembus LL 1,785.81 (17 Nov 17:00 WIB) margin -0.36
+  18 Nov 04:00 WIB CHoCH BULLISH close 1,806.20 menembus LH 1,805.60 (18 Nov 01:00 WIB) margin +0.60
+  18 Nov 19:00 WIB CHoCH BEARISH close 1,795.34 menembus HL 1,796.83 (18 Nov 09:00 WIB) margin -1.49
+  19 Nov 10:00 WIB CHoCH BULLISH close 1,793.88 menembus LH 1,787.42 (19 Nov 00:00 WIB) margin +6.46
+  19 Nov 20:00 WIB BoS   BULLISH close 1,813.60 menembus HH 1,813.59 (19 Nov 17:00 WIB) margin +0.01
+  19 Nov 22:00 WIB BoS   BEARISH close 1,781.89 menembus LL 1,793.05 (19 Nov 19:00 WIB) margin -11.16
+  20 Nov 04:00 WIB BoS   BEARISH close 1,741.60 menembus LL 1,750.63 (20 Nov 00:00 WIB) margin -9.03
+  20 Nov 08:00 WIB BoS   BEARISH close 1,735.73 menembus LL 1,736.28 (20 Nov 04:00 WIB) margin -0.55
+  20 Nov 22:00 WIB BoS   BEARISH close 1,655.57 menembus LL 1,717.82 (20 Nov 11:00 WIB) margin -62.25
+Jumlah penembusan penutupan: 19 (BoS 8, CHoCH 11)
+  14 Nov 20:00 WIB WICK-DN ekstrem 1,882.97 menembus HL 1,889.50, close kembali 1,893.80
+  15 Nov 08:00 WIB WICK-DN ekstrem 1,711.08 menembus LL 1,729.16, close kembali 1,730.61
+  15 Nov 16:00 WIB WICK-UP ekstrem 1,845.18 menembus LH 1,834.41, close kembali 1,822.50
+  16 Nov 07:00 WIB WICK-DN ekstrem 1,806.67 menembus HL 1,814.00, close kembali 1,814.42
+  16 Nov 19:00 WIB WICK-DN ekstrem 1,787.11 menembus LL 1,791.41, close kembali 1,800.11
+  17 Nov 12:00 WIB WICK-UP ekstrem 1,843.49 menembus LH 1,838.59, close kembali 1,834.15
+  18 Nov 18:00 WIB WICK-DN ekstrem 1,795.48 menembus HL 1,796.83, close kembali 1,801.22
+  19 Nov 08:00 WIB WICK-UP ekstrem 1,790.36 menembus LH 1,787.42, close kembali 1,778.99
+  19 Nov 17:00 WIB WICK-UP ekstrem 1,813.59 menembus HH 1,811.44, close kembali 1,803.46
+  19 Nov 19:00 WIB WICK-DN ekstrem 1,793.05 menembus HL 1,798.00, close kembali 1,806.26
+  20 Nov 11:00 WIB WICK-DN ekstrem 1,717.82 menembus LL 1,723.52, close kembali 1,727.31
+Jumlah wick-only (bukan BoS/CHoCH): 11
+
+--- 3. CONTOH CHoCH (penutupan H1 di atas LH terakhir) ---
+  Candle CHoCH    : 19 Nov 10:00 WIB (indeks 151, di dalam jendela 50 candle terakhir)
+  Level ditembus  : LH 1,787.42 (swing 19 Nov 00:00 WIB)
+  Close penembus  : 1,793.88 (margin +6.46)
+  Jenis           : PENUTUPAN candle di atas LH (CHoCH VALID, bukan wick)
+  Downtrend yang dilawan (17 Nov 17:00 s/d 19 Nov 03:00):
+    17 Nov 17:00 WIB  LL   1,785.81
+    17 Nov 21:00 WIB  LH   1,833.08
+    17 Nov 22:00 WIB  LL   1,751.39
+    18 Nov 01:00 WIB  LH   1,805.60
+    18 Nov 06:00 WIB  HH   1,836.00
+    18 Nov 09:00 WIB  HL   1,796.83
+    18 Nov 14:00 WIB  LH   1,819.65
+    18 Nov 23:00 WIB  LL   1,732.83
+    19 Nov 00:00 WIB  LH   1,787.42
+    19 Nov 03:00 WIB  HL   1,748.51
+    LH menurun 1,833.08 -> 1,805.60 -> 1,819.65 -> 1,787.42; LL menurun
+    1,785.81 -> 1,751.39 -> 1,732.83. Catatan jujur: ada satu pantulan HH 1,836.00
+    (18 Nov 06:00) di tengah downtrend ini, tapi tidak diikuti struktur
+    naik — low berikutnya tetap LL 1,732.83, jadi tren turun utuh.
+  Bukti wick vs close: 19 Nov 08:00 high 1,790.36 sempat menembus LH
+  1,787.42 TAPI close 1,778.99 (wick-only, BUKAN CHoCH); baru 10:00
+  close 1,793.88 yang mengonfirmasi CHoCH.
+  RETEST level 1,787.42 (dari 11:00 19 Nov sampai invalidasi):
+    Low terendah pullback: 1,793.05 pada 19 Nov 19:00 WIB — level TIDAK PERNAH tersentuh;
+    harga menahan DI ATAS level (pullback dangkal), tidak pernah menguji
+    ulang 1,787.42 sebagai support sebelum struktur gagal.
+  INVALIDASI: 19 Nov 22:00 WIB close 1,781.89 < 1,787.42 — harga menutup kembali di bawah level CHoCH (CHoCH batal).
+  HH/HL BARU setelah CHoCH (sebelum invalidasi) — swing pivot:
+    19 Nov 14:00 WIB  HH   1,811.44
+    19 Nov 15:00 WIB  HL   1,798.00
+    19 Nov 17:00 WIB  HH   1,813.59
+    19 Nov 19:00 WIB  LL   1,793.05
+    19 Nov 21:00 WIB  HH   1,817.57
+    -> YA, terbentuk HH 1,811.44 (14:00) -> HL 1,798.00 (15:00) -> HH
+    1,813.59 (17:00) -> HH 1,817.57 (21:00): struktur naik sempat terbentuk.
+    Catatan: 19:00 sudah mencetak LL 1,793.05 (di bawah HL 1,798.00) —
+    struktur naik sudah retak sebelum invalidasi 22:00.
+    TAPI: close tertinggi setelah CHoCH hanya 1,813.60 (20:00) dan harga
+    gagal bertahan — 19 Nov 22:00 close 1,781.89 < LL 1,793.05, lalu
+    20 Nov 00:00 LL baru 1,750.63. Jadi CHoCH valid TIDAK sama dengan
+    reversal terkonfirmasi: HH/HL terbentuk, lalu GAGAL dan kembali
+    membuat LL baru. Inilah bedanya 'peringatan dini' vs 'konfirmasi'.
+
+  CHoCH PEMBANDING (lebih awal, juga valid, juga gagal):
+    16 Nov 21:00 WIB close 1,846.46 > LH 1,814.50 (margin +31.96)
+    5 candle berikut: max close 1,828.82, min close 1,820.00 — tidak lanjut naik;
+    HH 1,843.49 baru terbentuk 15 jam kemudian (17 Nov 12:00, itupun
+    dari wick; close-nya 1,834.15), lalu LL 1,785.81 (17 Nov 17:00).
+    Pola sama: CHoCH valid, struktur naik rapuh, downtrend kembali.
+  CHoCH PEMBANDING KEDUA (margin tipis — hati-hati): 18 Nov 04:00 close
+  1,806.20 > LH 1,805.60 (margin hanya +0.60). Retest 05:00 menahan
+  (close 1,814.52), HH 1,836.00 (06:00) + HL 1,796.83 (09:00) sempat
+  terbentuk, TAPI 18 Nov 23:00 close 1,749.30 < LL 1,751.39 lalu LL
+  1,732.83 — reversal gagal total. Margin tipis = CHoCH rapuh.
+
+--- 4. CONTOH BoS DI TREN YANG SAMA (penutupan di bawah LL terakhir) ---
+  Candle BoS      : 19 Nov 22:00 WIB (BoS bearish pertama setelah CHoCH — candle yang sekaligus menginvalidasi CHoCH)
+  Level ditembus  : LL 1,793.05 (swing 19 Nov 19:00 WIB)
+  Close penembus  : 1,781.89 (margin -11.16)
+  Jenis           : PENUTUPAN candle di bawah LL (BoS VALID, bukan wick)
+  RETEST level 1,793.05 — 5 candle berikut:
+    19 Nov 23:00 WIB  O 1,781.88 H 1,788.54 L 1,761.96 C 1,768.28
+    20 Nov 00:00 WIB  O 1,768.27 H 1,788.67 L 1,750.63 C 1,771.28
+    20 Nov 01:00 WIB  O 1,771.27 H 1,791.57 L 1,769.08 C 1,777.71
+    20 Nov 02:00 WIB  O 1,777.71 H 1,783.05 L 1,768.42 C 1,770.82
+    20 Nov 03:00 WIB  O 1,770.82 H 1,770.82 L 1,752.00 C 1,761.21
+    -> 0 dari 5 candle close KEMBALI DI ATAS level 1,793.05; high tertinggi 1,791.57 (20 Nov 01:00 WIB) masih DI BAWAH level. Retest bahkan tidak menyentuh level — harga
+       langsung lanjut turun: 00:00 LL baru 1,750.63. BoS ini bertahan.
+    BoS berikutnya di tren yang sama: 20 Nov 04:00 close 1,741.60 < LL
+    1,750.63 (margin -9.03) — retest 05:00 close 1,760.52 merebut kembali
+    level (BoS ini GAGAL); 08:00 close 1,735.73 < LL 1,736.28 (margin
+    -0.55, direbut lagi 09:00 close 1,749.80); akhirnya 22:00 close
+    1,655.57 < LL 1,717.82 (margin -62.25) — BoS yang bertahan, lanjut
+    ke LL 1,581.47 (21 Nov 02:00).
+  SETELAH BoS: HH/HL baru atau LL baru?
+    20 Nov 00:00 WIB  LL   1,750.63
+    20 Nov 01:00 WIB  LH   1,791.57
+    20 Nov 04:00 WIB  LL   1,736.28
+    20 Nov 08:00 WIB  LH   1,770.55
+    20 Nov 08:00 WIB  LL   1,723.52
+    20 Nov 11:00 WIB  LL   1,717.82
+    20 Nov 17:00 WIB  LH   1,763.33
+    20 Nov 21:00 WIB  LH   1,759.63
+    21 Nov 02:00 WIB  LL   1,581.47
+    21 Nov 04:00 WIB  LH   1,632.69
+    -> TIDAK ADA HH/HL baru yang bertahan; yang terbentuk justru LL
+    berurutan 1,750.63 -> 1,736.28 -> 1,723.52 -> 1,717.82 -> 1,581.47. BoS =
+    kelanjutan downtrend, kebalikan dari CHoCH yang menjanjikan reversal.
+
+  RINGKASAN PERBANDINGAN:
+    CHoCH 19 Nov 10:00 : close di atas LH 1,787.42 (melawan tren) ->
+      HH/HL sempat terbentuk (1,811.44 / 1,798.00 / 1,813.59 / 1,817.57)
+      -> GAGAL: invalidasi 22:00 close 1,781.89, LL baru 1,750.63.
+    BoS   19 Nov 22:00 : close di bawah LL 1,793.05 (searah tren) ->
+      retest tidak menyentuh level; LL baru 1,750.63 -> 1,736.28 ->
+      1,723.52 -> 1,717.82 -> 1,581.47. (BoS 04:00 sempat direbut, tapi
+      tren tetap turun — satu BoS gagal tidak membatalkan tren.)
+
+--- 5. SIMULASI RENCANA PAPER TRADE — SKENARIO CHoCH VALID SAJA (1%) ---
+  Skenario        : LONG pada CHoCH bullish valid 19 Nov 10:00
+  Level ditembus  : LH 1,787.42 (19 Nov 00:00) -> menjadi support
+  Entry           : LONG LIMIT di retest 1,787.42 — HANYA bila harga
+                    kembali menguji level itu dan menahan.
+  Stop loss       : 1,744.14 (di balik swing low terakhir HL 1,748.51
+                    19 Nov 03:00, buffer 0,25% = 4.37)
+                    Setup batal bila H1 close di bawah 1,748.51.
+  Target          : 1,873.98 (RR 1:2; risiko 43.28/ETH,
+                    reward 86.56/ETH)
+  Risiko          : 1% x $10,000 = $100 per trade
+  Ukuran posisi   : $100 / 43.28 = 2.3105 ETH
+  Nilai notional  : 2.3105 x 1,787.42 = $4,129.90 (< modal $10,000, tanpa leverage)
+  R:R             : 1 : 2,00 (risiko $100 untuk target +$200)
+  HASIL DI DATA (cek jujur):
+    Retest 1,787.42: low terendah pullback 1,793.05 (19 Nov 19:00 WIB) — level TIDAK PERNAH tersentuh.
+    -> ORDER TIDAK TERISI, TIDAK ADA TRADE, P/L paper $0. Rencana ini
+       hanya berlaku untuk skenario CHoCH valid; karena retest tidak
+       datang, disiplin berarti tidak entry.
+  SIMULASI SEANDAINYA (what-if): entry pasar di close CHoCH 1,793.88
+    Entry 1,793.88, SL 1,744.14 (risiko 49.74/ETH), size 2.0105 ETH, target 1,893.36 (RR 1:2).
+    High tertinggi setelah CHoCH: 1,817.57 -> target 1,893.36 TIDAK PERNAH tercapai.
+    SL pertama kena: 20 Nov 04:00 WIB (low 1,736.28 < SL 1,744.14) -> rugi penuh $100 (1% modal).
+    Pelajaran: CHoCH valid saja tidak cukup — tanpa retest yang menahan
+    dan tanpa HH/HL yang bertahan, reversal tidak terkonfirmasi. Entry
+    di close CHoCH (mengejar harga) pada contoh ini berakhir stop-out;
+    entry retest yang disiplin justru menyelamatkan modal (no trade).
+
+--- 6. KUIS RESMI PUTARAN 2 (L19) ---
+Soal: SOL/USDT H1 downtrend, LH terakhir $180 dan LL terakhir $165.
+Sebuah candle H1 menembus $180 dengan sumbu atas tetapi DITUTUP di $178,
+lalu candle berikutnya turun dan membuat LL baru di $160. Kesimpulan
+paling tepat tentang struktur tersebut?
+  [0] Terjadi CHoCH valid karena harga sempat menembus LH, jadi reversal
+      ke atas sudah terkonfirmasi.
+  [1] Terjadi BoS karena harga membuat LL baru, jadi tren naik dimulai.
+  [2] Belum terjadi CHoCH valid karena penembusan hanya wick dan tidak ada
+      penutupan di atas LH; LL baru justru mengonfirmasi kelanjutan
+      downtrend.
+  [3] Terjadi CHoCH dan BoS sekaligus karena harga bergerak volatil di
+      sekitar $180.
+JAWABAN: [2]
+Penalaran:
+  - Definisi CHoCH (materi L19): penutupan candle MELAWAN tren — di
+    downtrend, close H1 DI ATAS LH terakhir. Di soal, candle hanya
+    menyentuh $180 dengan SUMBU ATAS dan close $178, masih DI BAWAH LH.
+    Wick saja bukan penutupan, jadi BUKAN CHoCH — opsi [0] salah.
+  - Data latihan ini membuktikan pola yang sama: 19 Nov 08:00 high
+    1,790.36 menembus LH 1,787.42 tapi close 1,778.99 = wick-only, bukan
+    CHoCH; CHoCH baru sah dua jam kemudian saat close 1,793.88.
+  - LL baru $160 (di bawah LL lama $165) adalah penutupan/struktur
+    searah downtrend = BoS bearish, kelanjutan turun — BUKAN awal tren
+    naik. Opsi [1] salah arah total: LL baru mengonfirmasi tren turun,
+    bukan tren naik.
+  - Opsi [3] salah: CHoCH dan BoS tidak terjadi 'sekaligus' dari satu
+    wick; yang terjadi hanya wick gagal + LL baru = downtrend lanjut.
+  - Sikap tepat: tidak ada sinyal reversal; bias tetap bearish, jangan
+    long hanya karena harga 'sempat naik'. Tunggu close H1 di atas LH
+    ($180) untuk CHoCH, lalu konfirmasi HH/HL + retest sebelum bicara
+    reversal — persis seperti CHoCH 19 Nov 10:00 di latihan yang sempat
+    membentuk HH/HL tapi akhirnya gagal dan membuat LL baru.
+
+==============================================================================
+SELESAI — L19 Putaran 2 Resmi. File skrip: review2_space_choch.py
+Paper only: tidak ada uang asli, API key, order, atau wallet yang dipakai.
+==============================================================================

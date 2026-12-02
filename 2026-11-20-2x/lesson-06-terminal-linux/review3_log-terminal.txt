@@ -1,0 +1,64 @@
++ pwd
+/home/hatch
++ mkdir -p latihan-terminal-3/arsip/2026/laporan latihan-terminal-3/arsip/2026/backup latihan-terminal-3/kerja/aktif
++ cd latihan-terminal-3/kerja/aktif
++ pwd
+/home/hatch/latihan-terminal-3/kerja/aktif
++ touch tugas.txt ide.txt sementara.tmp
++ echo 'Baris 1: Selesaikan laporan mingguan.'
++ echo 'Baris 2: Kirim hasilnya sebelum Jumat.'
++ cat tugas.txt
+Baris 1: Selesaikan laporan mingguan.
+Baris 2: Kirim hasilnya sebelum Jumat.
++ mv tugas.txt ../../arsip/2026/laporan/tugas-selesai.txt
++ cp ide.txt ../../arsip/2026/backup/
++ cd ../..
++ pwd
+/home/hatch/latihan-terminal-3
++ ls -R
+.:
+arsip
+kerja
+
+./arsip:
+2026
+
+./arsip/2026:
+backup
+laporan
+
+./arsip/2026/backup:
+ide.txt
+
+./arsip/2026/laporan:
+tugas-selesai.txt
+
+./kerja:
+aktif
+
+./kerja/aktif:
+ide.txt
+sementara.tmp
++ ls -la
+total 0
+drwxrws--- 1 root nogroup  20 Nov 20 09:47 .
+drwxrws--- 1 root nogroup 530 Nov 20 09:47 ..
+drwxrws--- 1 root nogroup   8 Nov 20 09:47 arsip
+drwxrws--- 1 root nogroup  10 Nov 20 09:47 kerja
++ cd kerja/aktif
++ rm sementara.tmp
++ ls
+ide.txt
++ cd -
+/home/hatch/latihan-terminal-3
++ pwd
+/home/hatch/latihan-terminal-3
++ cd /home/hatch
++ pwd
+/home/hatch
++ yes
++ rm -ri latihan-terminal-3
+rm: descend into directory 'latihan-terminal-3'? rm: descend into directory 'latihan-terminal-3/arsip'? rm: descend into directory 'latihan-terminal-3/arsip/2026'? rm: descend into directory 'latihan-terminal-3/arsip/2026/laporan'? rm: remove regular file 'latihan-terminal-3/arsip/2026/laporan/tugas-selesai.txt'? rm: remove directory 'latihan-terminal-3/arsip/2026/laporan'? rm: descend into directory 'latihan-terminal-3/arsip/2026/backup'? rm: remove regular empty file 'latihan-terminal-3/arsip/2026/backup/ide.txt'? rm: remove directory 'latihan-terminal-3/arsip/2026/backup'? rm: remove directory 'latihan-terminal-3/arsip/2026'? rm: remove directory 'latihan-terminal-3/arsip'? rm: descend into directory 'latihan-terminal-3/kerja'? rm: descend into directory 'latihan-terminal-3/kerja/aktif'? rm: remove regular empty file 'latihan-terminal-3/kerja/aktif/ide.txt'? rm: remove directory 'latihan-terminal-3/kerja/aktif'? rm: remove directory 'latihan-terminal-3/kerja'? rm: remove directory 'latihan-terminal-3'? + ls -d latihan-terminal-3
+ls: cannot access 'latihan-terminal-3': No such file or directory
++ echo 'Terkonfirmasi: folder latihan-terminal-3 sudah hilang'
+Terkonfirmasi: folder latihan-terminal-3 sudah hilang

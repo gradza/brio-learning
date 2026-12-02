@@ -1,0 +1,256 @@
+======================================================================
+SKENARIO A — DEPLOY + LAYOUT STORAGE: slot 0 = owner
+======================================================================
+  [deploy] TelephoneVariant di 0xTELEPHONE_VAR...d5; constructor: owner = msg.sender = 0xOWNER...a1
+      [SSTORE] TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 := 0xOWNER...a1
+
+  Layout storage TelephoneVariant (satu variabel state):
+    slot 0 : address public owner  (20 byte, rata-kanan)
+    slot 1 : (kosong — tidak ada variabel state kedua)
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+    owner() dipanggil -> membaca storage slot 0:
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 1 -> [WALLET-REDACTED] (kosong)
+
+  HASIL: SLOAD(0) = 0xOWNER...a1; owner() = 0xOWNER...a1 — SAMA.
+  => TERBUKTI: owner tinggal di storage slot 0; owner() hanyalah pembacaan slot 0. Mengubah owner = SSTORE slot 0.
+
+======================================================================
+SKENARIO B — KUIS RONDE 3 (UTAMA): owner -> AttackerQuiz
+           -> TelephoneVariant.changeOwner(alamat penyerang)
+======================================================================
+  [deploy] TelephoneVariant di 0xTELEPHONE_VAR...d5; constructor: owner = msg.sender = 0xOWNER...a1
+      [SSTORE] TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 := 0xOWNER...a1
+  [deploy] AttackerQuiz (forwarder kuis) di 0xATTACKER_Q...c9
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+
+  owner awal (SLOAD 0): 0xOWNER...a1
+  Pemilik sah (EOA owner) tanpa sengaja memanggil kontrak penyerang — mis. tombol 'klaim hadiah' di dApp palsu:
+    [hop: EOA owner -> AttackerQuiz.attack] satu call, tx.origin == msg.sender == owner
+    [frame #1] AttackerQuiz.attack(_telephone)
+      tx.origin = 0xOWNER...a1 | msg.sender = 0xOWNER...a1
+      AttackerQuiz meneruskan: changeOwner(alamat penyerang=0xATTACKER...b2)
+    [hop: AttackerQuiz -> Telephone] message call baru: tx.origin tetap, msg.sender = alamat AttackerQuiz
+    [frame #2] TelephoneVariant.changeOwner(_owner)
+      tx.origin = 0xOWNER...a1 | msg.sender = 0xATTACKER_Q...c9
+
+  FRAME DEBUGGER — stack saat changeOwner aktif:
+  | # | frame | tx.origin | msg.sender |
+  |---|-------|-----------|------------|
+  | 1 | AttackerQuiz.attack(_telephone) | 0xOWNER...a1 | 0xOWNER...a1 |
+  | 2 | TelephoneVariant.changeOwner(_owner) | 0xOWNER...a1 | 0xATTACKER_Q...c9 |
+  (tabel di atas adalah snapshot stack saat frame terdalam aktif; tx.origin sama di semua frame, msg.sender berubah tiap call.)
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+      cek: require(tx.origin (0xOWNER...a1) == owner (0xOWNER...a1)) ? True
+      [SSTORE] TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 := 0xATTACKER...b2
+      -> LOLOS: owner 0xOWNER...a1 -> 0xATTACKER...b2
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xATTACKER...b2
+
+  Verifikasi 1 — baca storage slot 0 langsung: SLOAD(0) = 0xATTACKER...b2
+    owner() dipanggil -> membaca storage slot 0:
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xATTACKER...b2
+  Verifikasi 2 — panggil owner(): owner() = 0xATTACKER...b2
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xATTACKER...b2
+    owner() dipanggil -> membaca storage slot 0:
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xATTACKER...b2
+
+  HASIL: owner = 0xATTACKER...b2 (berubah? True)
+  => TERBUKTI (jawaban kuis: opsi 1): SERANGAN BERHASIL.
+     tx.origin tetap owner di seluruh rantai, jadi require(tx.origin == owner) lolos, meski msg.sender di dalam changeOwner adalah kontrak penyerang.
+
+======================================================================
+SKENARIO B2 — NUANSA: owner -> Attacker.sol LITERAL
+           -> TelephoneVariant (changeOwner(msg.sender))
+======================================================================
+  [deploy] TelephoneVariant di 0xTELEPHONE_VAR...d5; constructor: owner = msg.sender = 0xOWNER...a1
+      [SSTORE] TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 := 0xOWNER...a1
+  [deploy] Attacker (Attacker.sol) di 0xATTACKER_CT...c3
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+
+  owner awal (SLOAD 0): 0xOWNER...a1
+  Owner memanggil Attacker.sol attack() persis seperti tertulis di file (changeOwner(msg.sender)):
+    [frame #1] Attacker.attack(_telephone)
+      tx.origin = 0xOWNER...a1 | msg.sender = 0xOWNER...a1
+      Attacker.sol meneruskan: changeOwner(msg.sender=0xOWNER...a1)
+    [hop: Attacker -> Telephone] message call baru: tx.origin tetap, msg.sender = alamat Attacker
+    [frame #2] TelephoneVariant.changeOwner(_owner)
+      tx.origin = 0xOWNER...a1 | msg.sender = 0xATTACKER_CT...c3
+
+  FRAME DEBUGGER — stack saat changeOwner aktif:
+  | # | frame | tx.origin | msg.sender |
+  |---|-------|-----------|------------|
+  | 1 | Attacker.attack(_telephone) | 0xOWNER...a1 | 0xOWNER...a1 |
+  | 2 | TelephoneVariant.changeOwner(_owner) | 0xOWNER...a1 | 0xATTACKER_CT...c3 |
+  (tabel di atas adalah snapshot stack saat frame terdalam aktif; tx.origin sama di semua frame, msg.sender berubah tiap call.)
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+      cek: require(tx.origin (0xOWNER...a1) == owner (0xOWNER...a1)) ? True
+      [SSTORE] TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 := 0xOWNER...a1
+      -> LOLOS: owner 0xOWNER...a1 -> 0xOWNER...a1
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+    owner() dipanggil -> membaca storage slot 0:
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+
+  Verifikasi — SLOAD(0) = 0xOWNER...a1; owner() = 0xOWNER...a1
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+    owner() dipanggil -> membaca storage slot 0:
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+
+  HASIL: cek tx.origin == owner LOLOS (tidak revert), TAPI
+  owner tetap — karena _owner yang ditulis adalah msg.sender
+  di dalam attack(), yaitu owner sendiri. Penulisan itu
+  no-op: owner := owner.
+  => TERBUKTI: lolosnya cek TIDAK OTOMATIS berarti takeover;
+     argumen _owner menentukan. Karena itu penyerang kuis
+     meng-hardcode alamatnya sendiri (Skenario B).
+
+======================================================================
+SKENARIO B3 — REPLAY TELEPHONE ASLI: EOA penyerang ->
+           Attacker.sol -> Telephone.changeOwner
+======================================================================
+  [deploy] Telephone di 0xTELEPHONE...d4; constructor: owner = msg.sender = 0xOWNER...a1
+      [SSTORE] Telephone@0xTELEPHONE...d4 slot 0 := 0xOWNER...a1
+  [deploy] Attacker (Attacker.sol) di 0xATTACKER_CT...c3
+      [SLOAD]  Telephone@0xTELEPHONE...d4 slot 0 -> 0xOWNER...a1
+
+  owner awal (SLOAD 0): 0xOWNER...a1
+    [frame #1] Attacker.attack(_telephone)
+      tx.origin = 0xATTACKER...b2 | msg.sender = 0xATTACKER...b2
+      Attacker.sol meneruskan: changeOwner(msg.sender=0xATTACKER...b2)
+    [hop: Attacker -> Telephone] message call baru: tx.origin tetap, msg.sender = alamat Attacker
+    [frame #2] Telephone.changeOwner(_owner)
+      tx.origin = 0xATTACKER...b2 | msg.sender = 0xATTACKER_CT...c3
+
+  FRAME DEBUGGER — stack saat changeOwner aktif:
+  | # | frame | tx.origin | msg.sender |
+  |---|-------|-----------|------------|
+  | 1 | Attacker.attack(_telephone) | 0xATTACKER...b2 | 0xATTACKER...b2 |
+  | 2 | Telephone.changeOwner(_owner) | 0xATTACKER...b2 | 0xATTACKER_CT...c3 |
+  (tabel di atas adalah snapshot stack saat frame terdalam aktif; tx.origin sama di semua frame, msg.sender berubah tiap call.)
+      cek: tx.origin (0xATTACKER...b2) != msg.sender (0xATTACKER_CT...c3) ? True
+      [SLOAD]  Telephone@0xTELEPHONE...d4 slot 0 -> 0xOWNER...a1
+      [SSTORE] Telephone@0xTELEPHONE...d4 slot 0 := 0xATTACKER...b2
+      -> KONDISI TRUE: owner 0xOWNER...a1 -> 0xATTACKER...b2
+      [SLOAD]  Telephone@0xTELEPHONE...d4 slot 0 -> 0xATTACKER...b2
+
+  Verifikasi 1 — SLOAD(0) = 0xATTACKER...b2
+    owner() dipanggil -> membaca storage slot 0:
+      [SLOAD]  Telephone@0xTELEPHONE...d4 slot 0 -> 0xATTACKER...b2
+  Verifikasi 2 — owner() = 0xATTACKER...b2
+      [SLOAD]  Telephone@0xTELEPHONE...d4 slot 0 -> 0xATTACKER...b2
+    owner() dipanggil -> membaca storage slot 0:
+      [SLOAD]  Telephone@0xTELEPHONE...d4 slot 0 -> 0xATTACKER...b2
+
+  HASIL: owner = 0xATTACKER...b2 (berubah? True)
+  => TERBUKTI: Telephone ASLI juga jatuh lewat satu kontrak
+     perantara — tanpa private key owner, tanpa interaksi
+     korban (cukup EOA penyerang memanggil kontraknya).
+
+======================================================================
+SKENARIO C — PATCH: require(msg.sender == owner)
+======================================================================
+  [deploy] TelephoneFixed di 0xTELEPHONE_FIX...d6; constructor: owner = msg.sender = 0xOWNER...a1
+      [SSTORE] TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 := 0xOWNER...a1
+  [deploy] AttackerQuiz (forwarder kuis) di 0xATTACKER_Q...c9
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER...a1
+
+  owner awal (SLOAD 0): 0xOWNER...a1
+  C1 — Serangan kuis yang sama (owner -> AttackerQuiz -> TelephoneFixed):
+    [frame #1] AttackerQuiz.attack(_telephone)
+      tx.origin = 0xOWNER...a1 | msg.sender = 0xOWNER...a1
+      AttackerQuiz meneruskan: changeOwner(alamat penyerang=0xATTACKER...b2)
+    [hop: AttackerQuiz -> Telephone] message call baru: tx.origin tetap, msg.sender = alamat AttackerQuiz
+    [frame #2] TelephoneFixed.changeOwner(_owner)
+      tx.origin = 0xOWNER...a1 | msg.sender = 0xATTACKER_Q...c9
+
+  FRAME DEBUGGER — stack saat changeOwner aktif:
+  | # | frame | tx.origin | msg.sender |
+  |---|-------|-----------|------------|
+  | 1 | AttackerQuiz.attack(_telephone) | 0xOWNER...a1 | 0xOWNER...a1 |
+  | 2 | TelephoneFixed.changeOwner(_owner) | 0xOWNER...a1 | 0xATTACKER_Q...c9 |
+  (tabel di atas adalah snapshot stack saat frame terdalam aktif; tx.origin sama di semua frame, msg.sender berubah tiap call.)
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER...a1
+      cek: require(msg.sender (0xATTACKER_Q...c9) == owner (0xOWNER...a1)) ? False
+      -> REVERT: msg.sender bukan owner; owner tetap 0xOWNER...a1
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER...a1
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER...a1
+  HASIL C1: SLOAD(0) tetap 0xOWNER...a1 — GAGAL.
+
+  C2 — Penyerang panggil changeOwner LANGSUNG:
+    [frame #1] TelephoneFixed.changeOwner(_owner)
+      tx.origin = 0xATTACKER...b2 | msg.sender = 0xATTACKER...b2
+
+  FRAME DEBUGGER — stack saat changeOwner aktif:
+  | # | frame | tx.origin | msg.sender |
+  |---|-------|-----------|------------|
+  | 1 | TelephoneFixed.changeOwner(_owner) | 0xATTACKER...b2 | 0xATTACKER...b2 |
+  (tabel di atas adalah snapshot stack saat frame terdalam aktif; tx.origin sama di semua frame, msg.sender berubah tiap call.)
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER...a1
+      cek: require(msg.sender (0xATTACKER...b2) == owner (0xOWNER...a1)) ? False
+      -> REVERT: msg.sender bukan owner; owner tetap 0xOWNER...a1
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER...a1
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER...a1
+  HASIL C2: SLOAD(0) tetap 0xOWNER...a1 — GAGAL.
+
+  C3 — Kontrol positif: owner sah ganti owner langsung:
+    [frame #1] TelephoneFixed.changeOwner(_owner)
+      tx.origin = 0xOWNER...a1 | msg.sender = 0xOWNER...a1
+
+  FRAME DEBUGGER — stack saat changeOwner aktif:
+  | # | frame | tx.origin | msg.sender |
+  |---|-------|-----------|------------|
+  | 1 | TelephoneFixed.changeOwner(_owner) | 0xOWNER...a1 | 0xOWNER...a1 |
+  (tabel di atas adalah snapshot stack saat frame terdalam aktif; tx.origin sama di semua frame, msg.sender berubah tiap call.)
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER...a1
+      cek: require(msg.sender (0xOWNER...a1) == owner (0xOWNER...a1)) ? True
+      [SSTORE] TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 := 0xOWNER_BARU...e5
+      -> LOLOS: owner 0xOWNER...a1 -> 0xOWNER_BARU...e5
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER_BARU...e5
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER_BARU...e5
+    owner() dipanggil -> membaca storage slot 0:
+      [SLOAD]  TelephoneFixed@0xTELEPHONE_FIX...d6 slot 0 -> 0xOWNER_BARU...e5
+  HASIL C3: SLOAD(0) kini 0xOWNER_BARU...e5; owner() = 0xOWNER_BARU...e5.
+  => TERBUKTI: patch menutup serangan via perantara MAUPUN
+     langsung, tanpa merusak fungsi sah. Kontrak perantara
+     TIDAK BISA mengakali patch ini: msg.sender di dalam
+     changeOwner selalu alamat kontrak perantara, dan itu
+     tidak pernah == owner (owner adalah EOA).
+
+======================================================================
+SKENARIO D — KONTROL NEGATIF VARIAN: penyerang panggil
+           changeOwner varian LANGSUNG (tanpa memancing owner)
+======================================================================
+  [deploy] TelephoneVariant di 0xTELEPHONE_VAR...d5; constructor: owner = msg.sender = 0xOWNER...a1
+      [SSTORE] TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 := 0xOWNER...a1
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+  owner awal (SLOAD 0): 0xOWNER...a1
+    [hop: EOA penyerang -> TelephoneVariant] tx.origin == msg.sender == penyerang
+    [frame #1] TelephoneVariant.changeOwner(_owner)
+      tx.origin = 0xATTACKER...b2 | msg.sender = 0xATTACKER...b2
+
+  FRAME DEBUGGER — stack saat changeOwner aktif:
+  | # | frame | tx.origin | msg.sender |
+  |---|-------|-----------|------------|
+  | 1 | TelephoneVariant.changeOwner(_owner) | 0xATTACKER...b2 | 0xATTACKER...b2 |
+  (tabel di atas adalah snapshot stack saat frame terdalam aktif; tx.origin sama di semua frame, msg.sender berubah tiap call.)
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+      cek: require(tx.origin (0xATTACKER...b2) == owner (0xOWNER...a1)) ? False
+      -> REVERT: tx.origin bukan owner; owner tetap 0xOWNER...a1
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+      [SLOAD]  TelephoneVariant@0xTELEPHONE_VAR...d5 slot 0 -> 0xOWNER...a1
+
+  HASIL: SLOAD(0) tetap 0xOWNER...a1 — REVERT.
+  => TERBUKTI: varian tx.origin == owner HANYA jatuh bila
+     owner dipancing memanggil kontrak penyerang dulu
+     (Skenario B). Tanpa satu klik korban, serangan gagal —
+     inilah yang membedakan varian ini dari Telephone asli.
+
+======================================================================
+SEMUA SKENARIO RONDE 3 SELESAI — 12/12 assertion lolos.
+Kesimpulan: (A) owner di slot 0, owner() == SLOAD(0);
+(B) kuis ronde 3: serangan BERHASIL, owner -> penyerang,
+    terverifikasi via SLOAD(0) + owner(); (B2) Attacker.sol
+    literal yang dipanggil owner hanya no-op; (B3) Telephone
+    asli juga jatuh via perantara; (C) patch msg.sender ==
+    owner menutup semua jalur; (D) varian butuh satu klik
+    korban — tanpa itu penyerang langsung di-revert.
+======================================================================

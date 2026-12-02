@@ -1,0 +1,21 @@
+GET /posts?userId=1 -> 200, 10 post (semua userId=1)
+GET /posts -> 200, 100 post (tanpa filter = semua pengguna)
+POST /posts -> 201, id baru=101, title='Belajar REST'
+PUT /posts/1 -> 200, title='Judul PUT R2'
+DELETE /posts/1 -> 200
+GET /posts/9999 -> 404 (404: post itu tidak ada)
+GET /users/999 -> 404 (404: user itu tidak ada)
+
+=== TABEL method | URL | status | kesimpulan ===
+('GET', '/posts?userId=1', 200, "[{'userId': 1, 'id': 1, 'title': 'sunt aut facere repellat provident occaecati excepturi optio repre")
+('GET', '/posts', 200, "[{'userId': 1, 'id': 1, 'title': 'sunt aut facere repellat provident occaecati excepturi optio repre")
+('POST', '/posts', 201, "{'title': 'Belajar REST', 'body': 'Mencoba membuat data baru', 'userId': 1, 'id': 101}")
+('PUT', '/posts/1', 200, "{'id': 1, 'title': 'Judul PUT R2', 'body': 'isi penuh', 'userId': 1}")
+('DELETE', '/posts/1', 200, '{}')
+('GET', '/posts/9999', 404, 'error: Not Found')
+('GET', '/users/999', 404, 'error: Not Found')
+
+Kesimpulan: GET mengambil data tanpa mengubah server; POST membuat data baru (201);
+PUT mengganti seluruh data; DELETE menghapus data; 200 = berhasil, 201 = berhasil dibuat,
+404 = resource tidak ditemukan dan harus ditangani, bukan crash.
+KUIS: POST berhasil membuat resource -> 201 Created (indeks 1).

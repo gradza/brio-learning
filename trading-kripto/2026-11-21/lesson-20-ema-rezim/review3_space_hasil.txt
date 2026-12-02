@@ -1,0 +1,114 @@
+Data H1: ETH/USDT, 200 candle, 2026-11-12 20:00 UTC s/d 2026-11-21 03:00 UTC
+Close pertama: 2016.63 | Close terakhir: 1609.23 | perubahan -20.20%
+Bobot seed EMA200 H1 setelah 200 candle: 0.135 (EMA200 baru 'matang' setelah ~200 candle; di sini EMA200 = nilai candle terakhir saja)
+
+--- Posisi akhir H1 (candle terakhir) ---
+  Harga 1609.23 vs EMA9 1626.42 (-1.06%) | EMA21 1659.78 (-3.05%)
+  Harga 1609.23 vs EMA50 1709.87 (-5.89%) | EMA200* 1816.50 (-11.41%)
+  EMA50 1709.87 vs EMA200* 1816.50: EMA50 DI BAWAH EMA200
+  Susunan: EMA9 1626.42 < EMA21 1659.78 < EMA50 1709.87 < EMA200* 1816.50
+  REZIM AKHIR H1 (definisi latihan): BEARISH
+
+--- Rezim historis (proksi terukur: harga vs EMA50 + slope EMA50 10 candle) ---
+  candle 50-100: harga di atas EMA50 1/50 candle | slope EMA50 -4.38% -> bias BEARISH
+  candle 100-150: harga di atas EMA50 8/50 candle | slope EMA50 -1.89% -> bias BEARISH
+  candle 150-200: harga di atas EMA50 11/50 candle | slope EMA50 -4.73% -> bias BEARISH
+
+--- Persilangan EMA 9/21 H1: total 10 ---
+  2026-11-15 22:00 UTC | GOLDEN (9 ke atas 21) | close 1827.34 | EMA9 1820.66 EMA21 1819.82 EMA50 1851.25
+  2026-11-16 01:00 UTC | DEATH (9 ke bawah 21) | close 1805.59 | EMA9 1818.53 EMA21 1819.25 EMA50 1847.50
+  2026-11-16 02:00 UTC | GOLDEN (9 ke atas 21) | close 1825.47 | EMA9 1819.92 EMA21 1819.82 EMA50 1846.63
+  2026-11-16 05:00 UTC | DEATH (9 ke bawah 21) | close 1813.41 | EMA9 1819.42 EMA21 1819.74 EMA50 1843.59
+  2026-11-16 15:00 UTC | GOLDEN (9 ke atas 21) | close 1820.00 | EMA9 1816.44 EMA21 1816.20 EMA50 1833.59
+  2026-11-17 10:00 UTC | DEATH (9 ke bawah 21) | close 1788.93 | EMA9 1816.52 EMA21 1819.70 EMA50 1827.25
+  2026-11-18 07:00 UTC | GOLDEN (9 ke atas 21) | close 1817.24 | EMA9 1809.86 EMA21 1809.55 EMA50 1815.87
+  2026-11-18 11:00 UTC | DEATH (9 ke bawah 21) | close 1801.22 | EMA9 1808.37 EMA21 1809.05 EMA50 1814.74
+  2026-11-19 05:00 UTC | GOLDEN (9 ke atas 21) | close 1800.11 | EMA9 1785.37 EMA21 1784.35 EMA50 1795.18
+  2026-11-19 16:00 UTC | DEATH (9 ke bawah 21) | close 1768.28 | EMA9 1792.55 EMA21 1792.81 EMA50 1796.55
+
+=== 4 PERSILANGAN EMA 9/21 TERAKHIR (detail + simulasi paper 10 candle) ===
+
+2026-11-18 07:00 UTC | GOLDEN (9 ke atas 21)
+  Harga 1817.24 di atas EMA50 (EMA50 1815.87) | EMA200* belum ada (baru di candle terakhir)
+  Rezim (proksi harga vs EMA50 + slope): NETRAL -> REZIM NETRAL
+  Paper trade searah cross, risiko hipotetis 0,5%/trade, 10 candle berikut:
+    Return searah cross: -2.68% | adverse excursion maks: +3.74% | WHIPSAW (EMA9/21 berbalik <10 candle)
+    -> GAGAL (berbalik/melawan)
+
+2026-11-18 11:00 UTC | DEATH (9 ke bawah 21)
+  Harga 1801.22 di bawah EMA50 (EMA50 1814.74) | EMA200* belum ada (baru di candle terakhir)
+  Rezim (proksi harga vs EMA50 + slope): BEARISH -> SEARAH REZIM
+  Paper trade searah cross, risiko hipotetis 0,5%/trade, 10 candle berikut:
+    Return searah cross: +2.02% | adverse excursion maks: -0.33% | tidak berbalik dalam 10 candle
+    -> MENANG (lanjut searah)
+
+2026-11-19 05:00 UTC | GOLDEN (9 ke atas 21)
+  Harga 1800.11 di atas EMA50 (EMA50 1795.18) | EMA200* belum ada (baru di candle terakhir)
+  Rezim (proksi harga vs EMA50 + slope): NETRAL -> REZIM NETRAL
+  Paper trade searah cross, risiko hipotetis 0,5%/trade, 10 candle berikut:
+    Return searah cross: -1.01% | adverse excursion maks: +1.01% | tidak berbalik dalam 10 candle
+    -> GAGAL (berbalik/melawan)
+
+2026-11-19 16:00 UTC | DEATH (9 ke bawah 21)
+  Harga 1768.28 di bawah EMA50 (EMA50 1796.55) | EMA200* belum ada (baru di candle terakhir)
+  Rezim (proksi harga vs EMA50 + slope): NETRAL -> REZIM NETRAL
+  Paper trade searah cross, risiko hipotetis 0,5%/trade, 10 candle berikut:
+    Return searah cross: +1.05% | adverse excursion maks: +0.53% | tidak berbalik dalam 10 candle
+    -> MENANG (lanjut searah)
+
+--- Statistik SEMUA persilangan EMA 9/21 (hasil 10 candle berikut) ---
+  SEARAH: 4 cross | menang 1/4 (25%) | whipsaw 2/4 (50%)
+  MELAWAN: 3 cross | menang 1/3 (33%) | whipsaw 2/3 (67%)
+  NETRAL: 3 cross | menang 1/3 (33%) | whipsaw 1/3 (33%)
+
+=== CEK D1 (konfirmasi rezim) ===
+Data D1: ETH/USDT, 120 candle, 2026-07-25 s/d 2026-11-21
+Close pertama 1874.89 | terakhir 1609.07 (-14.18%)
+BATAS JUJUR: hanya 120 candle < 200 -> EMA200 D1 adalah APROKSIMASI.
+  Bobot seed (close pertama) pada EMA200 setelah 120 candle: 0.30 (~30%) — garis ini masih ~30% mencerminkan harga awal,
+  bukan rezim murni. Dipakai hanya sebagai konfirmasi kasar, bukan penentu.
+  (Catatan: EMA200 D1* 2162.72 | EMA50 D1 2157.28 | harga 1609.07
+  Harga D1 DI BAWAH EMA200* (-25.60%) | EMA50 DI BAWAH EMA200*
+  -> Konfirmasi D1: TIDAK mendukung bullish penuh — hati-hati
+  (Catatan: EMA9/21 D1: EMA9 1779.08 vs EMA21 1955.67 -> death (9<21))
+
+=== KESIMPULAN (satu paragraf — JUJUR TERHADAP DATA) ===
+Prinsipnya: EMA 9/21 boleh diikuti hanya saat persilangannya searah rezim
+EMA 50/200 — harga dan EMA 50 berada di sisi yang sama dengan EMA 200 dan
+EMA 50 miring searah — karena cross cepat tanpa dukungan rezim hanyalah
+noise momentum; tetapi data ETH H1 ini TIDAK membuktikan prinsip itu secara
+kuat: dari hanya 10 persilangan, yang searah rezim menang 1/4 (25%,
+whipsaw 50%) vs yang melawan 1/3 (33%, whipsaw 67%) — sampel terlalu kecil
+dan selisihnya tidak meyakinkan, dan rezim selama periode ini praktis
+bearish terus (harga jatuh -20,2%, EMA 50 di bawah EMA 200 di akhir, D1
+juga bearish dengan harga -25,6% di bawah EMA 200*), sehingga yang teramati
+jelas hanyalah: dua golden cross di rezim netral (18 Nov 07:00 dan 19 Nov
+05:00) sama-sama GAGAL (-2,68% dan -1,01% dalam 10 candle), sementara death
+cross searah rezim 18 Nov 11:00 menang +2,02% tanpa whipsaw. Jadi: ikuti
+EMA 9/21 hanya searah rezim, abaikan saat rezim netral/sideways atau EMA 50
+mendatar dan berdekatan dengan EMA 200, dan ingat batas data ini — EMA 200
+H1 baru ada di candle terakhir (200 candle) sehingga rezim saat cross
+dinilai lewat proksi EMA 50, dan EMA 200 D1 hanya aproksimasi (120 candle,
+bobot seed ~30%). Paper only: simulasi historis, bukan janji profit.
+
+=== KUIS RESMI (reviewId 41) ===
+Q: ETH H1, harga di atas EMA200 & EMA50 di atas EMA200, tapi EMA9 baru
+   memotong ke bawah EMA21; D1 harga juga masih di atas EMA200.
+   Interpretasi & langkah paling tepat untuk trader tren pendek?
+JAWABAN: [1]
+PENALARAN: Rezim ditentukan EMA 50/200 (lambat, struktural), sedangkan
+EMA 9/21 (cepat) hanya mengukur momentum jangka pendek. Harga di atas
+EMA 200 di H1 dan D1 + EMA 50 di atas EMA 200 = rezim bullish di dua
+timeframe; satu death cross 9/21 di dalamnya adalah koreksi/kelemahan
+momentum jangka pendek, bukan reversal jangka panjang. Data ETH H1 di
+atas memberi petunjuk searah (cross melawan rezim whipsaw 2/3 vs searah
+2/4; dua golden cross di rezim netral sama-sama gagal), tapi sampelnya
+hanya 10 cross sehingga ini petunjuk lemah, bukan bukti — jawaban tetap
+berdiri di atas prinsip rezim, bukan di atas statistik kecil itu. Opsi 0
+salah karena reversal tidak bisa dipastikan dari satu cross cepat; opsi 2
+salah karena EMA 9/21 tidak lebih akurat dari EMA 50/200, hanya lebih
+cepat (dan lebih berisik); opsi 3 salah karena membeli agresif tanpa
+menunggu EMA 9/21 pulih berarti entry melawan momentum pendek yang
+sedang melemah. Langkah tepat: tunggu konfirmasi, jangan melawan EMA 200,
+hanya pertimbangkan long saat EMA 9 kembali memotong ke atas EMA 21.
+-> opsi [1].

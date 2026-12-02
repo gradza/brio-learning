@@ -1,0 +1,94 @@
+L10 S/R HORIZONTAL — PUTARAN 2 RESMI (reviewId 25)
+Data: SOL/USDT H1, 200 candle, 2026-11-12 20:00 s/d 2026-11-21 03:00 UTC
+Harga terakhir (close candle terakhir): 67.87 USDT
+Harga tertinggi periode: 82.38 | terendah: 67.15
+Konteks: harga jatuh dari 81.32 (awal) ke 67.87 (akhir) — tren turun dominan.
+
+Total swing high: 26 | swing low: 29 (window +-2 candle)
+=== 1) 4 SWING HIGH TERAKHIR -> ZONA RESISTANCE ===
+  idx 166 | 2026-11-19 18:00 | high 74.69 close 74.08 | zona 73.58 - 74.69 (lebar 1.11)
+      diuji 1x | wick saja 1x | close di dalam zona 0x | close-break ke atas 0x
+  idx 173 | 2026-11-20 01:00 | high 73.56 close 72.11 | zona 72.11 - 73.56 (lebar 1.45)
+      diuji 9x | wick saja 2x | close di dalam zona 7x | close-break ke atas 0x
+  idx 190 | 2026-11-20 18:00 | high 69.77 close 68.88 | zona 68.22 - 69.77 (lebar 1.55)
+      diuji 8x | wick saja 2x | close di dalam zona 6x | close-break ke atas 0x
+  idx 195 | 2026-11-20 23:00 | high 69.64 close 68.88 | zona 68.88 - 69.64 (lebar 0.76)
+      diuji 2x | wick saja 2x | close di dalam zona 0x | close-break ke atas 0x
+
+=== 2) 4 SWING LOW TERAKHIR -> ZONA SUPPORT ===
+  idx 174 | 2026-11-20 02:00 | low 71.59 close 72.99 | zona 71.59 - 72.99 (lebar 1.40)
+      diuji 10x | wick saja 0x | close di dalam zona 8x | close-break ke bawah 1x | CLOSE-BREAK PERTAMA idx 184 2026-11-20 12:00 close 71.12
+      retest-ditolak setelah break (flip S->R): ['186 2026-11-20 14:00']
+  idx 177 | 2026-11-20 05:00 | low 71.89 close 72.70 | zona 71.89 - 72.91 (lebar 1.02)
+      diuji 5x | wick saja 0x | close di dalam zona 4x | close-break ke bawah 1x | CLOSE-BREAK PERTAMA idx 183 2026-11-20 11:00 close 71.80
+  idx 188 | 2026-11-20 16:00 | low 67.80 close 69.51 | zona 67.80 - 69.51 (lebar 1.71)
+      diuji 10x | wick saja 0x | close di dalam zona 9x | close-break ke bawah 1x | CLOSE-BREAK PERTAMA idx 192 2026-11-20 20:00 close 67.52
+  idx 193 | 2026-11-20 21:00 | low 67.15 close 69.08 | zona 67.15 - 69.35 (lebar 2.20)
+      diuji 5x | wick saja 0x | close di dalam zona 5x | close-break ke bawah 0x
+
+=== 3) ZONA YANG BERUBAH PERAN (FLIP) ===
+Pada 8 zona terakhir: ADA 1 flip
+Pencarian di semua 55 swing dalam 200 candle: 31 zona flip ditemukan.
+  Support -> Resistance: zona 77.92-80.22 (swing idx 7, 2026-11-13 03:00) | jebol close idx 26 (2026-11-13 22:00 close 77.67), lalu retest ditolak 1x (contoh idx 28 2026-11-14 00:00, close 77.70)
+  Support -> Resistance: zona 74.85-76.00 (swing idx 32, 2026-11-14 04:00) | jebol close idx 42 (2026-11-14 14:00 close 74.09), lalu retest ditolak 10x (contoh idx 125 2026-11-18 01:00, close 74.21)
+  Support -> Resistance: zona 74.98-75.72 (swing idx 35, 2026-11-14 07:00) | jebol close idx 42 (2026-11-14 14:00 close 74.09), lalu retest ditolak 11x (contoh idx 124 2026-11-18 00:00, close 74.97)
+  Support -> Resistance: zona 71.93-73.89 (swing idx 44, 2026-11-14 16:00) | jebol close idx 48 (2026-11-14 20:00 close 70.53), lalu retest ditolak 15x (contoh idx 55 2026-11-15 03:00, close 71.37)
+  Support -> Resistance: zona 68.60-70.28 (swing idx 50, 2026-11-14 22:00) | jebol close idx 53 (2026-11-15 01:00 close 67.86), lalu retest ditolak 3x (contoh idx 187 2026-11-20 15:00, close 68.36)
+  Support -> Resistance: zona 69.50-71.11 (swing idx 59, 2026-11-15 07:00) | jebol close idx 187 (2026-11-20 15:00 close 68.36), lalu retest ditolak 4x (contoh idx 189 2026-11-20 17:00, close 69.28)
+
+=== 4) RENCANA PAPER TRADING (risiko simulasi 0,5% = 50 USDT per rencana, akun paper 10000 USDT) ===
+  (a) RETEST ZONA FLIP (short simulasi pada retest resistance hasil flip S->R):
+      Zona flip: support 71.59-72.99 (swing idx 174 2026-11-20 02:00) jebol close idx 184, retest ditolak idx 186 (2026-11-20 14:00, high 71.73 close 71.07).
+      (Zona flip dari 8 zona terakhir.)
+      Entry short simulasi : 71.59 (tepi bawah zona, saat retest ditolak + candle H1 tutup di bawah zona)
+      Stop-loss            : 73.21 (di luar zona, di atas batas atas 72.99 + buffer 0,3%)
+      Target               : 68.35 (rasio risk:reward 1:2, risiko 1.62 USDT per SOL)
+      Ukuran posisi paper  : 30.88 SOL (risiko 50 USDT / 1.62)
+      R:R                  : 1:2.0
+      Pembatalan           : BATAL bila candle H1 DITUTUP kembali di atas 72.99 (batas atas zona) — asumsi flip gagal.
+  (b) PANTULAN DI ZONA UTUH (long simulasi pada support yang belum close-break):
+      Zona utuh: support 67.15-69.35 (swing idx 193 2026-11-20 21:00) | diuji 5x, wick saja 0x, close-break 0x — BELUM ditembus.
+      Entry long simulasi  : 69.35 (tepi atas zona, SETELAH candle H1 yang menyentuh zona menutup kembali di atas zona)
+      Stop-loss            : 66.95 (di luar zona, di bawah batas bawah 67.15 - buffer 0,3%)
+      Target               : 74.15 (rasio risk:reward 1:2, risiko 2.40 USDT per SOL)
+      Ukuran posisi paper  : 20.82 SOL (risiko 50 USDT / 2.40)
+      R:R                  : 1:2.0
+      Pembatalan           : BATAL bila candle H1 DITUTUP di bawah 67.15 (batas bawah zona) — support gagal, asumsi pantulan batal.
+
+=== 5) KESIMPULAN: ZONA TERKUAT & TERLEMAH ===
+  skor +11 | RESISTANCE 72.11-73.56 (idx 173 2026-11-20 01:00) | diuji 9x, wick 2x, close-break 0x
+  skor +10 | RESISTANCE 68.22-69.77 (idx 190 2026-11-20 18:00) | diuji 8x, wick 2x, close-break 0x
+  skor +5 | SUPPORT 71.59-72.99 (idx 174 2026-11-20 02:00) | diuji 10x, wick 0x, close-break 1x | FLIP
+  skor +5 | SUPPORT 67.80-69.51 (idx 188 2026-11-20 16:00) | diuji 10x, wick 0x, close-break 1x
+  skor +5 | SUPPORT 67.15-69.35 (idx 193 2026-11-20 21:00) | diuji 5x, wick 0x, close-break 0x
+  skor +4 | RESISTANCE 68.88-69.64 (idx 195 2026-11-20 23:00) | diuji 2x, wick 2x, close-break 0x
+  skor +2 | RESISTANCE 73.58-74.69 (idx 166 2026-11-19 18:00) | diuji 1x, wick 1x, close-break 0x
+  skor +0 | SUPPORT 71.89-72.91 (idx 177 2026-11-20 05:00) | diuji 5x, wick 0x, close-break 1x
+  Zona PALING KUAT: RESISTANCE 72.11-73.56 (idx 173) — diuji 9x tanpa satu pun close-break (semua penembusan hanya wick / close di dalam zona), jadi zona masih dihormati pasar.
+  Zona PALING LEMAH: SUPPORT 71.89-72.91 (idx 177) — jebol close (close-break idx 183) setelah hanya 0x penolakan wick — zona hampir tidak menahan harga.
+  Catatan jujur: harga terakhir 67.87 berada DI BAWAH semua zona support lama yang sudah jebol close — pasar sedang tren turun; zona-zona lama itu kini kandidat resistance, bukan support.
+
+Paper only. Tidak ada order, tidak ada uang asli, tidak ada API key.
+
+=== KUIS RESMI PUTARAN 2 (reviewId 25) ===
+Soal: Di chart BTC/USDT H1, harga turun menembus zona support $65.000-$64.200, tetapi
+candle H1 ditutup kembali di atas $65.000 dan candle berikutnya membentuk higher low.
+Apa interpretasi paling tepat tentang zona tersebut?
+[0] Support telah berubah menjadi resistance, sehingga zona itu kini harus dipakai untuk short.
+[1] Penembusan hanya berupa wick/false break; support masih dianggap valid sampai ada penutupan candle di bawah zona.
+[2] Zona support harus dihapus karena sekali ditembus wick, zona itu tidak lagi berguna.
+[3] Harga dipastikan akan langsung naik ke resistance berikutnya tanpa menguji ulang zona $65.000.
+JAWABAN: indeks 1
+PENALARAN:
+- Yang menembus zona hanyalah WICK (harga sempat di bawah $64.200 intraday), tetapi candle H1
+  MENUTUP kembali di atas $65.000 — tidak ada penutupan candle di bawah zona.
+- Menurut materi S/R: zona baru dinyatakan gagal bila ada PENUTUPAN candle di luar zona;
+  wick saja = false break / likuiditas, bukan pembalikan peran.
+- Candle berikutnya membentuk higher low = pembeli masih mempertahankan area itu; ini justru
+  memperkuat bahwa support masih valid, bukan melemahkannya.
+- Opsi 0 salah: flip S->R butuh close di bawah zona dulu, belum terjadi.
+  Opsi 2 salah: satu wick tidak menghapus zona; zona yang sering diuji wick tapi menahan justru teruji.
+  Opsi 3 salah: 'dipastikan langsung naik tanpa retest' adalah kepastian yang tidak bisa
+  disimpulkan dari satu false break; retest masih sangat mungkin terjadi.
+- Konsisten dengan data SOL H1 di atas: banyak zona support yang hanya ditembus wick lalu menahan,
+  dan baru dinyatakan jebol ketika ada close-break (lihat kolom close-break pada tiap zona).

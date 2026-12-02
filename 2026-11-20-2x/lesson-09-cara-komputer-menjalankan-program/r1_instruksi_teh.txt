@@ -1,0 +1,35 @@
+Latihan Putaran 1 — Pelajaran 9: Cara Komputer Menjalankan Program
+================================================================
+Tugas: tulis 5 langkah instruksi yang SANGAT rinci untuk membuat secangkir
+teh, seolah-olah diberikan kepada komputer yang tidak bisa menebak-nebak.
+Setiap langkah harus lengkap, berurutan, dan tanpa asumsi tersirat — seperti
+instruksi yang dijalankan CPU lewat siklus fetch-decode-execute.
+
+Langkah 1:
+  Ambil 1 (satu) buah cangkir keramik kosong yang bersih dari rak paling atas
+  di sebelah kanan wastafel, lalu letakkan cangkir tersebut tepat di tengah
+  meja dapur dengan bagian pegangan menghadap ke arah kanan.
+
+Langkah 2:
+  Ambil 1 (satu) kantong teh celup dari kotak teh di laci kedua, sobek ujung
+  atas kemasannya, keluarkan kantong tehnya, dan masukkan kantong teh ke
+  dalam cangkir sehingga benang dan label kertasnya menggantung di luar
+  dinding cangkir.
+
+Langkah 3:
+  Isi ketel listrik dengan air keran sebanyak 250 mililiter (sampai garis
+  penanda 250 ml di dalam ketel), tutup ketel, tekan tombol daya hingga
+  lampu indikator menyala, dan tunggu sampai ketel mati otomatis dan lampu
+  indikator padam — itu tandanya air sudah mendidih pada 100 derajat Celsius.
+
+Langkah 4:
+  Tuangkan air mendidih dari ketel ke dalam cangkir secara perlahan sampai
+  permukaan air berada 1 sentimeter di bawah bibir cangkir, lalu diamkan
+  selama tepat 3 menit tanpa mengaduk agar teh larut, dan setelah 3 menit
+  angkat kantong teh dengan memegang benangnya lalu buang ke tempat sampah.
+
+Langkah 5:
+  Ambil 1 (satu) sendok teh gula pasir dari toples gula, tuangkan gula ke
+  dalam cangkir, aduk dengan sendok sebanyak 10 kali putaran searah jarum
+  jam, angkat sendok, lalu letakkan cangkir di atas tatakan di meja — teh
+  siap diminum.

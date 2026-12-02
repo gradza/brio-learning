@@ -1,0 +1,77 @@
+Data: SOL/USDT H4, 200 candle, 2026-10-18 20:00:00+00:00 s/d 2026-11-21 00:00:00+00:00
+Harga terakhir: 67.86 USDT
+
+=== 3 SWING HIGH TERAKHIR (Resistance) ===
+  idx 172 | 2026-11-16 12:00 UTC | high 72.92 | close 70.79
+  idx 180 | 2026-11-17 20:00 UTC | high 75.78 | close 75.19
+  idx 190 | 2026-11-19 12:00 UTC | high 75.65 | close 73.57
+=== 3 SWING LOW TERAKHIR (Support) ===
+  idx 178 | 2026-11-17 12:00 UTC | low 71.07 | close 72.47
+  idx 185 | 2026-11-18 16:00 UTC | low 72.22 | close 73.12
+  idx 193 | 2026-11-20 00:00 UTC | low 71.59 | close 72.90
+
+=== ZONA (+/- 0.35%) DAN PENGUJIAN (SOL H4) ===
+RESISTANCE swing high idx 172 (2026-11-16 12:00): zona 72.66 - 73.18
+  Diuji 21x | wick saja: 5 | close di atas zona: 12
+    -> CLOSE BREAK idx 177 2026-11-17 08:00 close 73.50
+    -> CLOSE BREAK idx 180 2026-11-17 20:00 close 75.19
+    -> CLOSE BREAK idx 181 2026-11-18 00:00 close 74.80
+    -> CLOSE BREAK idx 182 2026-11-18 04:00 close 75.19
+    -> CLOSE BREAK idx 183 2026-11-18 08:00 close 74.45
+    -> CLOSE BREAK idx 184 2026-11-18 12:00 close 73.49
+    -> CLOSE BREAK idx 186 2026-11-18 20:00 close 73.64
+    -> CLOSE BREAK idx 187 2026-11-19 00:00 close 74.24
+    -> CLOSE BREAK idx 188 2026-11-19 04:00 close 74.94
+    -> CLOSE BREAK idx 189 2026-11-19 08:00 close 74.85
+    -> CLOSE BREAK idx 190 2026-11-19 12:00 close 73.57
+    -> CLOSE BREAK idx 191 2026-11-19 16:00 close 73.58
+RESISTANCE swing high idx 180 (2026-11-17 20:00): zona 75.51 - 76.05
+  Diuji 2x | wick saja: 0 | close di atas zona: 0
+RESISTANCE swing high idx 190 (2026-11-19 12:00): zona 75.39 - 75.91
+  Diuji 0x | wick saja: 0 | close di atas zona: 0
+SUPPORT swing low idx 178 (2026-11-17 12:00): zona 70.82 - 71.32
+  Diuji 4x | wick saja: 0 | close di bawah zona: 4
+    -> CLOSE BREAK idx 196 2026-11-20 12:00 close 68.36
+    -> CLOSE BREAK idx 197 2026-11-20 16:00 close 68.22
+    -> CLOSE BREAK idx 198 2026-11-20 20:00 close 68.88
+    -> CLOSE BREAK idx 199 2026-11-21 00:00 close 67.86
+SUPPORT swing low idx 185 (2026-11-18 16:00): zona 71.97 - 72.47
+  Diuji 9x | wick saja: 2 | close di bawah zona: 5
+    -> CLOSE BREAK idx 195 2026-11-20 08:00 close 71.80
+    -> CLOSE BREAK idx 196 2026-11-20 12:00 close 68.36
+    -> CLOSE BREAK idx 197 2026-11-20 16:00 close 68.22
+    -> CLOSE BREAK idx 198 2026-11-20 20:00 close 68.88
+    -> CLOSE BREAK idx 199 2026-11-21 00:00 close 67.86
+SUPPORT swing low idx 193 (2026-11-20 00:00): zona 71.34 - 71.84
+  Diuji 5x | wick saja: 0 | close di bawah zona: 4
+    -> CLOSE BREAK idx 196 2026-11-20 12:00 close 68.36
+    -> CLOSE BREAK idx 197 2026-11-20 16:00 close 68.22
+    -> CLOSE BREAK idx 198 2026-11-20 20:00 close 68.88
+    -> CLOSE BREAK idx 199 2026-11-21 00:00 close 67.86
+
+=== UJI FLIP (support yang ditembus close -> jadi resistance?) ===
+Support idx 178 (71.07) ditembus close pertama idx 196 (2026-11-20 12:00, close 68.36).
+  Retest dari bawah yang DITOLAK (high masuk zona tapi close di dalam/di bawah): 0x -> belum ada retest penolakan
+  Candle yang close KEMBALI di atas zona (flip gagal / zona direbut): 0x
+Support idx 185 (72.22) ditembus close pertama idx 195 (2026-11-20 08:00, close 71.80).
+  Retest dari bawah yang DITOLAK (high masuk zona tapi close di dalam/di bawah): 0x -> belum ada retest penolakan
+  Candle yang close KEMBALI di atas zona (flip gagal / zona direbut): 0x
+Support idx 193 (71.59) ditembus close pertama idx 196 (2026-11-20 12:00, close 68.36).
+  Retest dari bawah yang DITOLAK (high masuk zona tapi close di dalam/di bawah): 0x -> belum ada retest penolakan
+  Candle yang close KEMBALI di atas zona (flip gagal / zona direbut): 0x
+
+=== KUIS LATIHAN (data nyata SOL H4) ===
+Support terakhir SOL H4: zona 71.34-71.84 (swing low 2026-11-20 00:00, low 71.59).
+Diuji 5x, wick-break 0x, close-break 4x.
+Pertanyaan: apakah support terakhir ini masih utuh, dan apa yang membatalkannya?
+Jawaban (dihitung dari data): SUDAH GAGAL — batal bila ada candle H4 yang close di bawah 71.34.
+
+=== INVALIDASI ===
+Asumsi support batal bila candle H4 MENUTUP di bawah batas bawah zona.
+Setelah close-break, zona lama diuji sebagai resistance pada retest.
+
+=== KESIMPULAN JUJUR PUTARAN 3 (SOL H4) ===
+- SOL ikut jatuh seperti ETH: ketiga support terakhir (70.82-71.32, 71.97-72.47, 71.34-71.84) semuanya ditembus dengan penutupan H4 pada 2026-11-20 (08:00-12:00 UTC). Harga terakhir 67.86, di bawah semua support.
+- UJI FLIP: TIDAK ADA flip yang terkonfirmasi — setelah penembusan, harga langsung menjauh ke bawah dan belum ada satu pun candle yang retest zona dari bawah (0x retest ditolak, 0x close kembali di atas zona). Jadi zona-zona itu BARU kandidat resistance, belum terbukti sebagai resistance. Dilaporkan apa adanya, tidak dipaksakan.
+- Resistance 72.66-73.18 justru menarik: diuji 21x, 5x wick-break, lalu ditembus close 12x pada 17-19 Nov — contoh zona resistance yang akhirnya jebol dan (secara teori) jadi support, tapi harga kemudian jatuh menembus semuanya lagi.
+- Paper only. Tidak ada order, tidak ada uang asli.

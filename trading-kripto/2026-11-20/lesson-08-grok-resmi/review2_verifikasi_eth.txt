@@ -1,0 +1,111 @@
+# Pelajaran 8 — Putaran 2: Verifikasi Checklist ETH/USDT terhadap Data Nyata
+Space: Trading Kripto · 2026-11-20 · Data diambil 19:44 WIB (12:44 UTC)
+Sumber: Binance public REST API (data-api.binance.vision) — klines D1 (30),
+H1 (48), M15 (96). Harga spot saat verifikasi: ETH/USDT ≈ 1.740 USDT.
+CATATAN JUJUR: Grok tidak diakses langsung; verifikasi memakai data chart
+nyata, bukan jawaban AI.
+
+## Data nyata yang dipakai
+
+- D1 (30 hari, 22 Okt–20 Nov 2026): open 2.473,77 → close terakhir
+  1.739,91 = −27,17%. High 30 hari 2.482,49; low 30 hari 1.711,08.
+  ATR(14) harian 102,81 (5,91% dari harga — lebih volatil dari BTC yang
+  4,26%). Close 10 hari lalu 2.053,21 → 1.739,91 = −15,26% dalam 10 hari.
+- High harian 7 hari terakhir: 1.936 → 1.845 → 1.867 → 1.843 → 1.827 →
+  1.818 → 1.771 (lower highs, kecuali satu pantulan kecil 1.845→1.867).
+  Low harian 7 hari terakhir: 1.729 → 1.711 → 1.787 → 1.751 → 1.733 →
+  1.736 → 1.718.
+- H1 (48 jam): open 1.795,33 → 1.739,91 = −2,82%. High periode 1.817,57;
+  low periode 1.717,82. ATR(14) H1 19,63 (1,13%).
+- M15 (24 jam): open 1.798,20 → 1.740,02 = −3,67%. ATR(14) M15 8,97
+  (0,52%). Candle 12:00 UTC 20 Nov: jatuh 1.749,01 → 1.727,53 lalu
+  memantul sebagian — sama seperti BTC, pantulan tanpa higher high.
+
+## Verifikasi tiap poin checklist
+
+### A. Bias HTF (D1)
+- A1. Tren D1? **BENAR — BEARISH.** Lower highs dan lower lows yang
+  konsisten selama 7 hari terakhir.
+- A2. Pergerakan 30 hari −27,17%, 10 hari terakhir −15,26%: **BENAR —
+  searah turun dan belum melemah.**
+- A3. ETH vs BTC: **BENAR — ETH LEBIH LEMAH.** Dalam 30 hari yang sama
+  BTC −24,39%, ETH −27,17%; ATR harian ETH 5,91% vs BTC 4,26%. ETH jatuh
+  lebih dalam DAN lebih bergejolak. Pelajaran putaran 2: kalau mau short,
+  pair yang lebih lemah (ETH) memberi pergerakan lebih besar — tapi juga
+  risiko lebih besar; kalau mau long, BTC yang relatif lebih kuat adalah
+  pilihan yang lebih defensif. (Ini observasi, bukan rekomendasi entry.)
+
+### B. Zona MTF (H1)
+- B1. Support terdekat 1.711–1.718: **BENAR.** Low 30 hari 1.711,08 dan
+  low 20 Nov 1.717,82.
+- B2. Resistance terdekat 1.817–1.827: **BENAR.** High 19 Nov 1.817,57
+  dan high 18 Nov 1.826,58.
+- B3. Posisi harga: **BENAR — harga 1.740 persis DI ATAS support
+  (hanya ~22–29 di atas zona), jauh dari resistance (~77–87 di atas).**
+  Sama seperti BTC: harga menempel di support.
+
+### C. Timing LTF (M15)
+- C1. Struktur pembalikan? **BENAR — TIDAK ADA.** M15 24 jam −3,67%,
+  tidak ada HH/HL naik.
+- C2. Candle konfirmasi? **BENAR — TIDAK ADA.** Pantulan dari 1.727,53
+  ke 1.742,42 bukan konfirmasi; close M15 berikutnya kembali melemah
+  ke 1.740,02.
+
+### D. Stop-loss
+- D1/D2. SL long di bawah support 1.711: jarak entry 1.740 → SL 1.711
+  hanya 29 (1,67%). Dibanding ATR H1 19,63, jarak itu ~1,5× ATR H1 —
+  masih bisa diterima di timeframe H1. **TAPI dibanding ATR D1 102,81,
+  jarak 29 hanya 0,28× ATR harian — terlalu ketat untuk posisi yang
+  dipegang berhari-hari.** Koreksi dari putaran 1: penilaian "SL terlalu
+  ketat" harus menyebut timeframe-nya. SL 29 masuk akal untuk trade
+  intraday H1, tidak masuk akal untuk swing D1. Dan karena bias HTF
+  bearish, long intraday di sini tetap melawan tren — timing boleh,
+  arah tidak.
+
+### E. Ukuran posisi (1% rule)
+- E1. Modal paper contoh 10.000 USDT → risiko 1% = 100 USDT: **BENAR
+  sebagai hitungan; modal sebenarnya tetap keputusan manusia, bukan AI.**
+- E2. Skenario short breakdown: entry 1.710 (di bawah low 1.711 setelah
+  konfirmasi close H1), SL 1.772 (di atas high 20 Nov 1.770,55 + buffer),
+  risiko 62; ukuran = 100 ÷ 62 = 1,61 ETH (≈ 2.806 USDT notional).
+  **BENAR sebagai rumus.**
+
+### F. Risk : Reward
+- F1. R:R 1:2 pada skenario short breakdown: TP = 1.710 − 2×62 = 1.586.
+  **BENAR sebagai hitungan.**
+- F2. Apakah TP 1.586 di zona yang masuk akal? **TIDAK BISA DIJAWAB AI
+  dari data ini.** Tidak ada support teruji di 1.586 dalam 30 hari data
+  (di bawah low 30 hari 1.711). Sama seperti BTC di putaran 1: target 2R
+  adalah angka hitung, bukan zona historis. Tambahan putaran 2: karena
+  ATR harian ETH 5,91%, pergerakan 2R (124 poin = 7,3%) setara ~1,2× ATR
+  harian — masih dalam jangkauan pergerakan wajar satu hari, jadi tidak
+  mustahil; tapi "masuk akal secara statistik" bukan "ada pembeli di
+  sana". Dua hal yang berbeda.
+
+### G. Keputusan akhir
+- G1. Semua poin searah? **TIDAK.** Sama seperti BTC: long melawan tren
+  HTF; short belum terkonfirmasi karena support 1.711–1.718 masih
+  bertahan.
+- G2. **KEPUTUSAN: TIDAK ENTRY (NO TRADE).** Menunggu: (a) close H1 di
+  bawah 1.711 untuk skenario short breakdown, atau (b) struktur HH/HL
+  naik di H1 + reclaim 1.817 untuk skenario long.
+
+## Yang berbeda dari putaran 1 (BTC) — pelajaran putaran 2
+1. ETH lebih lemah dan lebih volatil dari BTC (30 hari −27,17% vs
+   −24,39%; ATR 5,91% vs 4,26%). Pair yang berbeda = karakter yang
+   berbeda; checklist yang sama menghasilkan angka dan nuansa yang
+   berbeda — inilah gunanya mengulang dengan pair lain, bukan sekadar
+   menyalin jawaban BTC.
+2. Penilaian SL harus menyebut timeframe: SL 29 di ETH masuk akal di H1
+   tapi tidak di D1. Putaran 1 (BTC) menilai SL 330 "terlalu ketat"
+   secara mutlak; putaran 2 mengoreksi cara menilai itu.
+3. Korelasi: BTC dan ETH jatuh bersamaan (−3,5% dan −3,2% dalam 24 jam).
+   AI bisa menghitung korelasi arahnya, tapi tidak bisa menjawab apakah
+   keduanya jatuh karena alasan yang sama — itu butuh konteks berita/
+   makro di luar chart.
+
+## Kuis putaran 2
+Kuis BARU putaran 2 dibuat oleh generateReviewRound di Space (saya tidak
+bisa memanggil aksi Space dari subagent ini — lihat laporan akhir).
+Latihan di atas dikerjakan sesuai pola variasi yang diminta tugas
+(pair berbeda: ETH/USDT).

@@ -1,0 +1,4 @@
+Nama siswa ke-1: Nilai ujian A: Nama siswa ke-2: Nilai ujian B: Nama siswa ke-3: Nilai ujian C: Nama siswa ke-4: Nilai ujian D: Nama siswa ke-5: Nilai ujian E: Rata-rata kelas: 68.0
+Siswa lulus: 3
+Siswa belum lulus: 2
+Kategori kelas: Kelas Baik

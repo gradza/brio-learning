@@ -1,0 +1,28 @@
+ Strategy using process_only_new_candles: True
+2026-11-21 03:41:57,340 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_types: {'entry': 'limit', 'exit': 'limit', 'stoploss': 'market', 'stoploss_on_exchange': False}
+2026-11-21 03:41:57,341 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_time_in_force: {'entry': 'GTC', 'exit': 'GTC'}
+2026-11-21 03:41:57,341 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_currency: USDT
+2026-11-21 03:41:57,341 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_amount: 100
+2026-11-21 03:41:57,341 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using startup_candle_count: 30
+2026-11-21 03:41:57,342 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using unfilledtimeout: {'entry': 10, 'exit': 10, 'unit': 'minutes'}
+2026-11-21 03:41:57,342 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_exit_signal: True
+2026-11-21 03:41:57,342 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_only: False
+2026-11-21 03:41:57,342 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_roi_if_entry_signal: False
+2026-11-21 03:41:57,343 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_offset: 0.0
+2026-11-21 03:41:57,343 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using disable_dataframe_checks: False
+2026-11-21 03:41:57,343 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_buying_expired_candle_after: 0
+2026-11-21 03:41:57,344 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using position_adjustment_enable: False
+2026-11-21 03:41:57,344 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_entry_position_adjustment: -1
+2026-11-21 03:41:57,344 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_open_trades: 1
+2026-11-21 03:41:57,344 - freqtrade.configuration.config_validation - INFO - Validating configuration ...
+2026-11-21 03:41:57,449 - freqtrade.wallets - INFO - Wallets synced.
+2026-11-21 03:41:57,501 - freqtrade.resolvers.iresolver - INFO - Using resolved pairlist StaticPairList from 
+'/home/hatch/.venv-ft/lib/python3.12/site-packages/freqtrade/plugins/pairlist/StaticPairList.py'...
+2026-11-21 03:41:57,502 - freqtrade.freqtradebot - INFO - Starting initial pairlist refresh
+2026-11-21 03:41:57,508 - freqtrade.plugins.pairlistmanager - INFO - Whitelist with 1 pairs: ['BTC/USDT']
+2026-11-21 03:41:57,509 - freqtrade.freqtradebot - INFO - Initial Pairlist refresh took 0.01s
+2026-11-21 03:41:57,510 - freqtrade.plugins.protectionmanager - INFO - No protection Handlers defined.
+2026-11-21 03:41:57,511 - freqtrade.rpc.rpc_manager - INFO - Sending rpc message: {'type': status, 'status': 'stopped'}
+2026-11-21 03:41:57,511 - freqtrade.worker - INFO - Changing state to: STOPPED
+2026-11-21 03:42:02,512 - freqtrade.worker - INFO - Bot heartbeat. PID=5778, version='2026.10', state='STOPPED'
+TIMEOUT 75 dtk: bot masih berjalan saat dihentikan (diharapkan — mode trade jalan terus).

@@ -1,0 +1,97 @@
+Data: SOL/USDT M15, 200 candle, 2026-11-19 01:30 UTC s/d 2026-11-21 03:15 UTC
+Close pertama: 73.45 | Close terakhir: 67.83 | Tertinggi: 75.65 | Terendah: 67.15
+Perubahan close awal->akhir: -7.65%
+
+Nilai akhir (candle terakhir): SMA10 68.65 | EMA10 68.54 | SMA50 68.79 | EMA50 69.19 | Close 67.83
+Close vs SMA50: -1.39% | vs EMA50: -1.97%
+
+=== 3 MOMEN PERGERAKAN TAJAM (gerakan 3-candle terbesar, tidak tumpang tindih) ===
+
+2026-11-19 15:00 UTC -> 2026-11-19 15:45 UTC | PENURUNAN CEPAT -1.87% dalam 3 candle (close 74.97 -> 73.57)
+  Titik balik harga: candle #54 (2026-11-19 15:00 UTC)
+  Lag berbelok MA10 : SMA10 = 1 candle | EMA10 = 1 candle -> EMA lebih cepat 0 candle
+  Lag berbelok MA50 : SMA50 = 4 candle | EMA50 = 2 candle
+  Sinyal palsu 12 candle setelah momen: harga memotong EMA10 3x vs SMA10 1x
+
+2026-11-20 14:45 UTC -> 2026-11-20 15:30 UTC | PENURUNAN CEPAT -3.91% dalam 3 candle (close 71.07 -> 68.29)
+  Titik balik harga: candle #149 (2026-11-20 14:45 UTC)
+  Lag berbelok MA10 : SMA10 = 1 candle | EMA10 = 1 candle -> EMA lebih cepat 0 candle
+  Lag berbelok MA50 : SMA50 = 1 candle | EMA50 = 1 candle
+  Sinyal palsu 12 candle setelah momen: harga memotong EMA10 1x vs SMA10 7x
+
+2026-11-20 21:00 UTC -> 2026-11-20 21:45 UTC | LONJAKAN NAIK +2.48% dalam 3 candle (close 67.41 -> 69.08)
+  Titik balik harga: candle #174 (2026-11-20 21:00 UTC)
+  Lag berbelok MA10 : SMA10 = 2 candle | EMA10 = 2 candle -> EMA lebih cepat 0 candle
+  Lag berbelok MA50 : SMA50 = None candle | EMA50 = None candle
+  Sinyal palsu 12 candle setelah momen: harga memotong EMA10 3x vs SMA10 1x
+
+=== 3 MOMEN SIDEWAYS (jendela 16 candle dengan range tersempit) ===
+
+2026-11-19 20:30 UTC -> 2026-11-20 00:15 UTC | range 1.86% | drift close +0.04% | SMA50 slope -0.65%
+  Harga memotong EMA10 2x vs SMA10 2x dalam 16 candle (EMA50 0x vs SMA50 0x)
+  -> EMA10 menghasilkan 0 sinyal palsu LEBIH BANYAK dari SMA10 di jendela ini
+
+2026-11-20 05:30 UTC -> 2026-11-20 09:15 UTC | range 1.13% | drift close -0.36% | SMA50 slope -0.46%
+  Harga memotong EMA10 5x vs SMA10 6x dalam 16 candle (EMA50 2x vs SMA50 4x)
+  -> EMA10 menghasilkan -1 sinyal palsu LEBIH BANYAK dari SMA10 di jendela ini
+
+2026-11-20 21:45 UTC -> 2026-11-21 01:30 UTC | range 1.49% | drift close -0.23% | SMA50 slope -1.15%
+  Harga memotong EMA10 5x vs SMA10 1x dalam 16 candle (EMA50 0x vs SMA50 0x)
+  -> EMA10 menghasilkan 4 sinyal palsu LEBIH BANYAK dari SMA10 di jendela ini
+
+Total whipsaw sideways (3 jendela, 48 candle): EMA10 = 12x | SMA10 = 9x -> EMA 3x lebih banyak
+
+=== STATISTIK KESELURUHAN (200 candle) ===
+  Harga memotong EMA10: 31x (dari candle ke-50)
+  Harga memotong SMA10: 33x (dari candle ke-50)
+  Harga memotong EMA50: 7x (dari candle ke-50)
+  Harga memotong SMA50: 9x (dari candle ke-50)
+  Persilangan EMA10: 31 total, 14 berbalik dalam 5 candle (45% sinyal palsu)
+  Persilangan SMA10: 33 total, 15 berbalik dalam 5 candle (45% sinyal palsu)
+
+=== ATURAN PRIBADI: KAPAN EMA, KAPAN SMA (dari data SOL M15 di atas — JUJUR) ===
+HASIL PENGUKURAN (bukan klaim buku teks):
+- Kecepatan berbelok MA10 setelah titik balik: SMA10 dan EMA10 SAMA
+  (1-2 candle di ketiga momen tajam). Keunggulan kecepatan EMA baru terlihat
+  di MA50: momen 1 EMA50 berbelok 2 candle vs SMA50 4 candle.
+- Whipsaw: efek "EMA lebih banyak sinyal palsu" HANYA TERLIHAT LEMAH di data
+  ini. Sideways: EMA10 12x vs SMA10 9x. Keseluruhan 200 candle: EMA10
+  dipotong harga 31x vs SMA10 33x, dan tingkat sinyal palsu (berbalik dalam
+  5 candle) SAMA: 45% vs 45%. Bahkan setelah penurunan tajam momen 2, SMA10
+  dipotong 7x vs EMA10 1x — SMA yang lambat tertinggal di atas harga lalu
+  dipotong berulang oleh pantulan. Jadi di dataset ini SMA pun bisa whipsaw.
+ATURAN (prinsip + bukti di atas):
+1. EMA (10/50) untuk ENTRY CEPAT: hanya saat ada gerakan tajam + tren jelas
+   (harga di satu sisi MA50 dan MA50 miring searah). Keunggulan EMA yang
+   terukur di sini ada di MA50, bukan MA10 — jadi pakai EMA50 sebagai
+   pemicu cepat, bukan EMA10 semata.
+2. SMA (10/50) untuk KONFIRMASI TREN: tunggu SMA ikut berbelok / harga
+   bertahan di satu sisi SMA50. Tapi ingat temuan momen 2: SMA yang
+   tertinggal juga bisa dipotong berulang — konfirmasi SMA bukan jaminan
+   bebas whipsaw.
+3. SIDEWAYS = JANGAN ENTRY DARI POTONGAN MA APA PUN. Di 3 jendela sideways
+   harga memotong EMA10 12x dan SMA10 9x — keduanya berisik. Tunggu breakout
+   + konfirmasi SMA, atau pindah ke timeframe lebih besar.
+4. Ringkas: EMA = pelatuk yang sedikit lebih cepat (terutama periode
+   panjang), SMA = konfirmasi yang sama berisiknya di sideways. Keduanya
+   butuh filter rezim (MA50) — tanpa itu, keduanya mesin whipsaw di M15.
+   Paper only: semua angka dari data historis, bukan rekomendasi trading
+   dan bukan janji profit.
+
+=== KUIS RESMI (reviewId 39) ===
+Q: ETH/USDT M15 sideways, harga berulang kali memotong EMA 20 ke atas-bawah
+   dalam satu jam, SMA 20 hampir datar. Keputusan paling tepat?
+JAWABAN: [1]
+PENALARAN: EMA 20 responsif karena memberi bobot lebih besar pada harga
+terbaru, jadi di pasar sideways ia ikut naik-turun mengikuti setiap ayunan
+kecil harga dan menghasilkan potongan palsu berulang — efek ini terlihat
+lemah tapi searah pada data SOL M15 di atas: di jendela sideways harga
+memotong EMA10 12x vs SMA10 9x, dan tingkat sinyal palsu keduanya sama
+(45% berbalik dalam 5 candle), jadi klaim buku teks tidak boleh
+dibesar-besarkan. Yang justru mengonfirmasi 'tidak ada tren' adalah SMA 20
+yang hampir datar: tidak ada arah yang bisa diikuti. Entry di tiap
+potongan EMA (opsi 0) berarti membeli puncak ayunan dan menjual lembahnya,
+plus leverage (opsi 3) hanya memperbesar kerugian whipsaw. SMA 200
+(opsi 2) terlalu lambat untuk scalping M15 dan tidak menyelesaikan
+masalah sinyal palsu. Jadi: abaikan sinyal potong EMA di sideways, tunggu
+tren jelas atau konfirmasi dari SMA dan timeframe lebih besar. -> opsi [1].

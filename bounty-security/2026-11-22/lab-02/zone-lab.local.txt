@@ -1,0 +1,31 @@
+# zone-lab.local.txt — ZONA DNS LOKAL (SIMULASI, otoritatif untuk lab ini)
+#
+# Karena resolver sistem VM tidak bisa dipercaya (menjawab SEMUA nama dengan
+# IP sintetis 198.18.93.x — bukti ronde 1) dan /etc/hosts read-only, file ini
+# adalah "kebenaran DNS" lab lokal. Resolver lab (triangulasi_lab_local.py)
+# membaca file ini — BUKAN getaddrinfo/dig sistem — untuk menjawab A, CNAME,
+# dan NXDOMAIN atas tiap nama lab.local. Format: <nama> <TIPE> <nilai>.
+# Satu-satunya "jaringan luar" yang disentuh lab ini adalah crt.sh (CT log
+# publik) untuk example.com; tidak ada query DNS/HTTP ke server mana pun
+# untuk lab.local.
+#
+# 8 subdomain lab (6-8 sesuai brief; dipilih 8):
+#   Aktif (A 127.0.0.1) ......... www, api, dev, blog, internal-db (5)
+#   Dangling (CNAME mati) ....... cdn-dangling (1)
+#   Hanya jejak sertifikat ...... staging-old, legacy-x7q9 (2) — tanpa record
+www.lab.local          A      127.0.0.1
+api.lab.local          A      127.0.0.1
+dev.lab.local          A      127.0.0.1
+blog.lab.local         A      127.0.0.1
+internal-db.lab.local  A      127.0.0.1
+cdn-dangling.lab.local CNAME  brio-lab-deleted-9f3a2.github.io.
+# Target CNAME di atas adalah layanan GitHub Pages yang SUDAH DIHAPUS
+# (simulasi: nama situs fiktif yang tidak pernah dibuat / sudah dihapus).
+# Di dunia nyata, CNAME yang menunjuk ke layanan yang sudah dihapus dan
+# masih bisa diklaim orang lain = pola subdomain takeover. Di lab ini
+# targetnya TIDAK PERNAH di-resolve ke internet — status "target mati"
+# dinyatakan sebagai asumsi simulasi, bukan hasil pengecekan langsung.
+# Nama-nama berikut SENGAJA TIDAK PUNYA RECORD (NXDOMAIN):
+#   staging-old.lab.local, legacy-x7q9.lab.local
+# Kontrol wildcard (nama yang pasti tidak ada — harus NXDOMAIN):
+#   tidak-ada-xyz123.lab.local, aaaabbbbcccc1234.lab.local

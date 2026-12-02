@@ -1,0 +1,67 @@
+Data: BTC/USDT H4, 200 candle, 2026-10-18 20:00:00+00:00 s/d 2026-11-21 00:00:00+00:00 (UTC)
+Close pertama: 82116.00 | Close terakhir: 58307.00 | Tertinggi: 84540.01 | Terendah: 58307.00
+
+--- Nilai akhir (candle terakhir) ---
+SMA 20 : 62346.38
+EMA 20 : 61851.65
+SMA 200: 75085.96  (hanya tersedia di candle terakhir: data cuma 200 candle)
+EMA 200: 72862.98
+posisi campuran
+
+--- 5 momen harga memotong SMA 20 / EMA 20 ---
+  2026-10-22 04:00 UTC | close 82239.46 | memotong SMA20 ke BAWAH
+  2026-10-27 12:00 UTC | close 80562.27 | memotong SMA20 ke ATAS
+  2026-10-27 12:00 UTC | close 80562.27 | memotong EMA20 ke ATAS
+  2026-10-28 12:00 UTC | close 80553.13 | memotong EMA20 ke BAWAH
+  2026-10-28 16:00 UTC | close 81585.39 | memotong EMA20 ke ATAS
+  2026-10-29 00:00 UTC | close 79858.01 | memotong SMA20 ke BAWAH
+  2026-10-29 00:00 UTC | close 79858.01 | memotong EMA20 ke BAWAH
+  2026-10-29 12:00 UTC | close 81777.74 | memotong SMA20 ke ATAS
+  2026-10-29 12:00 UTC | close 81777.74 | memotong EMA20 ke ATAS
+  2026-10-29 20:00 UTC | close 77991.89 | memotong SMA20 ke BAWAH
+  2026-10-29 20:00 UTC | close 77991.89 | memotong EMA20 ke BAWAH
+  2026-11-01 20:00 UTC | close 78354.00 | memotong SMA20 ke ATAS
+Total persilangan terdeteksi (SMA20+EMA20): 27
+
+--- Kecepatan reaksi: berapa candle MA ikut berbalik setelah harga berbalik ---
+  SMA20: lag per titik balik = [19, 1, 10, 3, 2, 2, 1, 8] | rata-rata 5.8 candle
+  EMA20: lag per titik balik = [18, 1, 9, 2, 3, 2, 1, 6] | rata-rata 5.2 candle
+Kesimpulan: EMA 20 berbalik arah lebih cepat (lag rata-rata lebih kecil) daripada SMA 20 — sesuai teori bobot harga terbaru.
+
+--- Harga vs EMA 200 (rezim) & konteks tiap persilangan ---
+Persilangan harga vs EMA 200: 9 kali
+  2026-10-19 12:00 UTC | close 81942.44 | ke BAWAH
+  2026-10-20 00:00 UTC | close 82138.42 | ke ATAS
+  2026-10-20 04:00 UTC | close 81567.39 | ke BAWAH
+  2026-10-20 12:00 UTC | close 82617.68 | ke ATAS
+  2026-10-22 08:00 UTC | close 81750.01 | ke BAWAH
+  2026-10-29 12:00 UTC | close 81777.74 | ke ATAS
+  2026-10-29 16:00 UTC | close 80848.64 | ke BAWAH
+  2026-11-05 00:00 UTC | close 80543.11 | ke ATAS
+  2026-11-05 04:00 UTC | close 80358.95 | ke BAWAH
+
+Konteks 5 persilangan pertama (SMA20/EMA20): tren jelas atau sideways?
+  2026-10-22 04:00 UTC | SMA20 ke BAWAH | slope EMA20 5-candle +0.51% | deviasi harga-EMA20 -0.78% | TREN JELAS (EMA20 miring curam, harga jauh dari EMA20)
+  2026-10-27 12:00 UTC | SMA20 ke ATAS | slope EMA20 5-candle -0.29% | deviasi harga-EMA20 +0.17% | SIDEWAYS/CHOPPY (EMA20 datar, harga rapat di EMA20)
+  2026-10-28 12:00 UTC | EMA20 ke BAWAH | slope EMA20 5-candle +0.26% | deviasi harga-EMA20 -0.15% | SIDEWAYS/CHOPPY (EMA20 datar, harga rapat di EMA20)
+  2026-10-28 16:00 UTC | EMA20 ke ATAS | slope EMA20 5-candle +0.32% | deviasi harga-EMA20 +1.02% | SIDEWAYS/CHOPPY (EMA20 datar, harga rapat di EMA20)
+  2026-10-29 00:00 UTC | SMA20 ke BAWAH | slope EMA20 5-candle +0.13% | deviasi harga-EMA20 -1.07% | SIDEWAYS/CHOPPY (EMA20 datar, harga rapat di EMA20)
+
+--- Ringkasan ---
+- EMA 20 bereaksi lebih cepat dari SMA 20 (lag rata-rata lebih kecil).
+- Total persilangan harga vs SMA20/EMA20: 27 dalam 200 candle H4 -> persilangan sering terjadi; sebagian besar saat EMA20 datar (sideways/choppy),
+  sesuai batas materi: MA bekerja buruk di ranging, crossover selalu terlambat.
+- Harga vs EMA 200 hanya bersilangan 9 kali: garis panjang jauh lebih stabil.
+- Keterbatasan data: hanya 200 candle H4, jadi SMA 200 baru terdefinisi di candle terakhir; EMA 200 dipakai sebagai garis 200-periode sepanjang periode (seed close pertama).
+
+Catatan jujur tambahan:
+- 4 dari 5 persilangan harga vs EMA 200 di 19-20 Okt terjadi saat EMA 200 masih
+  pemanasan (seed = close pertama); nilainya belum stabil, jadi jangan dibaca
+  sebagai sinyal rezim. Persilangan EMA 200 yang lebih dapat dipercaya: 29 Okt
+  (ke atas lalu ke bawah dalam 4 jam = whipsaw) dan 5 Nov (ke atas lalu ke bawah).
+- Data: harga jatuh dari ~82.116 ke 58.307 selama periode (-29%); di akhir
+  periode close berada DI BAWAH SMA 20, EMA 20, SMA 200, dan EMA 200.
+- Kuis R1: indeks 0 — "EMA memberi bobot lebih besar pada harga terbaru
+  sehingga lebih cepat merespons". Cocok dengan quizAnswer 0 di lessons JSON
+  dan dengan hasil hitung: lag rata-rata EMA 20 = 5,2 candle vs SMA 20 = 5,8.
+  Jawaban BENAR.

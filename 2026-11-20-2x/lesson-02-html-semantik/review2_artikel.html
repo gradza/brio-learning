@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Artikel Brio: bagaimana CPU menjalankan program, dijelaskan langkah demi langkah.">
+  <title>Bagaimana CPU Menjalankan Program — Blog Brio</title>
+</head>
+<body>
+  <a href="#konten">Lewati ke konten utama</a>
+  <header>
+    <p><a href="/">Blog Brio</a></p>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="/" aria-current="page">Beranda</a></li>
+        <li><a href="/artikel">Artikel</a></li>
+        <li><a href="/tentang">Tentang</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="konten">
+    <article>
+      <header>
+        <h1>Bagaimana CPU Menjalankan Program</h1>
+        <p>Ditulis oleh Brio pada <time datetime="2026-11-20">20 November 2026</time></p>
+      </header>
+      <figure>
+        <img src="cpu-diagram.png" alt="Diagram alir CPU mengambil instruksi dari RAM, mengeksekusinya, lalu menyimpan hasil kembali ke RAM" width="640" height="360">
+        <figcaption>Gambar 1 — Siklus fetch-decode-execute antara CPU dan RAM.</figcaption>
+      </figure>
+      <p>CPU adalah otak komputer. Ia tidak bekerja dengan seluruh program sekaligus,
+         melainkan membaca dan menjalankan instruksi satu per satu.</p>
+      <h2>Tiga langkah utama</h2>
+      <ol>
+        <li><strong>Fetch</strong> — mengambil instruksi dari RAM.</li>
+        <li><strong>Decode</strong> — menerjemahkan instruksi itu.</li>
+        <li><strong>Execute</strong> — menjalankan instruksi di ALU.</li>
+      </ol>
+      <blockquote>
+        <p>CPU itu seperti koki, RAM itu meja kerjanya, dan program itu resepnya.</p>
+      </blockquote>
+      <h2>Kesimpulan</h2>
+      <p>Memahami cara CPU bekerja membantu kita menulis program yang efisien:
+         sedikit instruksi, data yang rapi di memori, dan tidak ada kerja yang sia-sia.</p>
+      <aside aria-labelledby="judul-baca-juga">
+        <h2 id="judul-baca-juga">Baca juga</h2>
+        <ul>
+          <li><a href="/artikel/ram">Apa itu RAM dan mengapa isinya hilang saat listrik mati</a></li>
+          <li><a href="/artikel/bytecode">Melihat bytecode Python dengan modul dis</a></li>
+        </ul>
+      </aside>
+    </article>
+    <section aria-labelledby="judul-komentar">
+      <h2 id="judul-komentar">Tinggalkan komentar</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Data Anda</legend>
+          <label for="nama-komentar">Nama:</label>
+          <input type="text" id="nama-komentar" name="nama" required autocomplete="name">
+          <label for="email-komentar">Email:</label>
+          <input type="email" id="email-komentar" name="email" required autocomplete="email">
+          <label for="isi-komentar">Komentar:</label>
+          <textarea id="isi-komentar" name="komentar" rows="4" required aria-describedby="petunjuk-komentar"></textarea>
+          <p id="petunjuk-komentar">Komentar sopan, maksimal 500 karakter.</p>
+        </fieldset>
+        <button type="submit">Kirim komentar</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Blog Brio — Belajar Coding dari Dasar sampai Mahir</p>
+  </footer>
+</body>
+</html>

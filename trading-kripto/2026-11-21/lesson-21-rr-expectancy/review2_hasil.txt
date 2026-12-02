@@ -1,0 +1,121 @@
+==============================================================================
+L21 PUTARAN 2 — R:R 1:2 & EXPECTANCY di ETH (variasi baru; R1 memakai BTC)
+Periode data : 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (200 candle H1)
+Aturan: long, entry=close, stop=low terendah 5 candle sebelumnya,
+target=entry+2x risiko (R:R 1:2), horizon 48 candle.
+==============================================================================
+
+Trade  1 | entry candle #8 13 Nov 04:00 UTC
+  Entry $1,925.50 | Stop $1,917.01 | Risiko $8.49 | Target $1,942.48 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #9)
+
+Trade  2 | entry candle #16 13 Nov 12:00 UTC
+  Entry $1,959.44 | Stop $1,927.97 | Risiko $31.47 | Target $2,022.38 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #19)
+
+Trade  3 | entry candle #24 13 Nov 20:00 UTC
+  Entry $1,948.50 | Stop $1,912.00 | Risiko $36.50 | Target $2,021.50 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #30)
+
+Trade  4 | entry candle #32 14 Nov 04:00 UTC
+  Entry $1,899.44 | Stop $1,878.00 | Risiko $21.44 | Target $1,942.32 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #42)
+
+Trade  5 | entry candle #40 14 Nov 12:00 UTC
+  Entry $1,900.06 | Stop $1,889.50 | Risiko $10.56 | Target $1,921.18 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #41)
+
+Trade  6 | entry candle #49 14 Nov 21:00 UTC
+  Entry $1,773.75 | Stop $1,772.00 | Risiko $1.75 | Target $1,777.25 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #50)
+
+Trade  7 | entry candle #56 15 Nov 04:00 UTC
+  Entry $1,813.11 | Stop $1,711.08 | Risiko $102.03 | Target $2,017.17 | R:R 1:2
+  Hasil: WIN* +0.21R (candle #104) — tidak kena stop/target dalam horizon -> R mark-to-market
+
+Trade  8 | entry candle #64 15 Nov 12:00 UTC
+  Entry $1,835.93 | Stop $1,773.13 | Risiko $62.80 | Target $1,961.53 | R:R 1:2
+  Hasil: LOSS* -0.20R (candle #112) — tidak kena stop/target dalam horizon -> R mark-to-market
+
+Trade  9 | entry candle #72 15 Nov 20:00 UTC
+  Entry $1,826.17 | Stop $1,800.49 | Risiko $25.68 | Target $1,877.53 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #85)
+
+Trade 10 | entry candle #80 16 Nov 04:00 UTC
+  Entry $1,818.67 | Stop $1,803.63 | Risiko $15.04 | Target $1,848.75 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #85)
+
+Trade 11 | entry candle #88 16 Nov 12:00 UTC
+  Entry $1,800.11 | Stop $1,791.41 | Risiko $8.70 | Target $1,817.51 | R:R 1:2
+  Hasil: WIN +2.00R (candle #90)
+
+Trade 12 | entry candle #96 16 Nov 20:00 UTC
+  Entry $1,821.06 | Stop $1,802.26 | Risiko $18.80 | Target $1,858.66 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #110)
+
+Trade 13 | entry candle #104 17 Nov 04:00 UTC
+  Entry $1,835.01 | Stop $1,810.73 | Risiko $24.28 | Target $1,883.57 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #109)
+
+Trade 14 | entry candle #112 17 Nov 12:00 UTC
+  Entry $1,823.48 | Stop $1,785.81 | Risiko $37.67 | Target $1,898.82 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #115)
+
+Trade 15 | entry candle #120 17 Nov 20:00 UTC
+  Entry $1,800.72 | Stop $1,751.39 | Risiko $49.33 | Target $1,899.38 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #140)
+
+Trade 16 | entry candle #128 18 Nov 04:00 UTC
+  Entry $1,804.24 | Stop $1,796.83 | Risiko $7.41 | Target $1,819.06 | R:R 1:2
+  Hasil: WIN +2.00R (candle #129)
+
+Trade 17 | entry candle #137 18 Nov 13:00 UTC
+  Entry $1,790.37 | Stop $1,789.06 | Risiko $1.31 | Target $1,792.99 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #138) — stop & target kena di candle yang sama -> dihitung LOSS (konservatif)
+
+Trade 18 | entry candle #144 18 Nov 20:00 UTC
+  Entry $1,754.22 | Stop $1,732.83 | Risiko $21.39 | Target $1,797.00 | R:R 1:2
+  Hasil: WIN +2.00R (candle #152)
+
+Trade 19 | entry candle #152 19 Nov 04:00 UTC
+  Entry $1,800.60 | Stop $1,757.68 | Risiko $42.92 | Target $1,886.44 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #165)
+
+Trade 20 | entry candle #160 19 Nov 12:00 UTC
+  Entry $1,806.26 | Stop $1,798.00 | Risiko $8.26 | Target $1,822.78 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #162)
+
+==============================================================================
+RINGKASAN 20 TRADE PAPER (ETH H1, R:R 1:2, horizon 48 candle)
+==============================================================================
+  Total trade          : 20
+  Win                  : 4  | Loss: 16
+  Terselesaikan (kena stop/target): 18 | Mark-to-market (horizon habis): 2
+  Win rate             : 20.0%  (breakeven R:R 1:2 = 33,3%)
+  Rata-rata win        : 1.55R
+  Rata-rata loss       : 0.95R
+  Total                : -8.98R dari 20 trade
+  EXPECTANCY           : (0.20 x 1.55) - (0.80 x 0.95) = -0.4492R per trade
+
+==============================================================================
+KESIMPULAN JUJUR (sesuai batas materi):
+==============================================================================
+  - Sama seperti putaran 1: HANYA 20 trade, SATU aset (ETH), SATU timeframe
+    (H1), SATU periode 9 hari yang mayoritas downtrend — expectancy ini
+    TIDAK BISA dipercaya sebagai gambaran strategi jangka panjang.
+  - Materi mensyaratkan minimal 30-50 trade paper sebelum menilai strategi;
+    20 trade di bawah ambang itu. Fee & slippage belum dihitung.
+  - Nilai latihan ini: menghitung R:R dan expectancy dengan benar dari
+    level nyata, dan melihat sendiri bahwa long melawan downtrend dengan
+    R:R 1:2 tetap butuh win rate > 33,3% untuk impas.
+
+KUIS LATIHAN (data nyata, penalaran dari materi):
+  Soal: dari 20 trade ETH di atas, bila win rate 25% dengan rata-rata win
+  2R dan rata-rata loss 1R, berapa expectancy?
+  Hitung: (0,25 x 2) - (0,75 x 1) = 0,50 - 0,75 = -0,25R per trade.
+  Penalaran: win rate 25% di bawah breakeven 33,3% untuk R:R 1:2, jadi
+  expectancy negatif — strategi seperti itu merugi dalam jangka panjang
+  meski tiap win-nya 2R. Win rate saja tidak cukup; kombinasinya yang penting.
+==============================================================================
+Semua angka di atas dihitung skrip dari data nyata; bukan karangan.
+Paper trading saja — tanpa uang asli, tanpa API key, tanpa order.

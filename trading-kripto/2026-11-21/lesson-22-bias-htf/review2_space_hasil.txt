@@ -1,0 +1,124 @@
+========================================================================
+L22 PUTARAN 2 RESMI (reviewId 23) — MENENTUKAN BIAS HTF
+BNB / XRP / AVAX — H4 utama, D1 konfirmasi, M15 eksekusi. Paper trading.
+========================================================================
+
+=== BNB/USDT — BIAS: BEARISH ===
+  4h  (UTAMA      ) | 200 candle, terakhir 2026-11-21 07:00 WIB
+      close 521.19 | EMA 200 662.67 (DI BAWAH, -21.35%)
+      swing high: 599.42 (2026-11-18 03:00 WIB) -> 594.00 (2026-11-19 19:00 WIB) = LH
+      swing low : 580.78 (2026-11-17 19:00 WIB) -> 575.37 (2026-11-19 03:00 WIB) = LL
+      (1) dua swing terakhir: LH + LL (downtrend)  |  (2) harga vs EMA 200: DI BAWAH
+  1d  (KONFIRMASI ) | 120 candle, terakhir 2026-11-21 07:00 WIB
+      close 521.19 | EMA 200 656.15 (DI BAWAH, -20.57%)  [EMA 200 APROKSIMASI: hanya 120 candle < 200, seed close pertama]
+      swing high: 762.20 (2026-10-28 07:00 WIB) -> 723.42 (2026-11-04 07:00 WIB) = LH
+      swing low : 680.74 (2026-11-04 07:00 WIB) -> 566.00 (2026-11-15 07:00 WIB) = LL
+      (1) dua swing terakhir: LH + LL (downtrend)  |  (2) harga vs EMA 200: DI BAWAH
+  (3) BIAS: BEARISH — struktur TURUN + harga DI BAWAH EMA 200 di H4 DAN D1 (keduanya searah ke bawah).
+  M15 (eksekusi): close 520.97 | EMA 200 563.12 (DI BAWAH) | struktur: HH + HL (uptrend)
+      swing high terakhir 542.13 (2026-11-21 08:15 WIB), swing low terakhir 531.45 (2026-11-21 03:30 WIB)
+
+  (4a) SETUP SEARAH BIAS — SHORT M15 (paper):
+       Alasan: bias HTF BEARISH; M15 sudah di bawah EMA 200 dan close terakhir
+       menembus/menguji ke bawah setelah pullback — short mengikuti arah H4/D1.
+       Entry 520.97 | SL 542.13 (swing high M15 terakhir) | TP 489.23 (1,5R)
+       Jarak SL 21.16 (4.06%) | R:R 1 : 1,50
+       Risiko Rp50,000 = $3.0303 (kurs asumsi Rp16,500/USDT)
+       Ukuran: $3.0303 / 21.16 = 0.1432 BNB (notional $74.61)
+       Verifikasi: 0.1432 x 21.16 = $3.0303 = risiko. COCOK.
+       PEMBATALAN BIAS (bullish): penutupan H4 di atas LH terakhir (594.00) DAN di atas EMA 200 H4 (662.67) — jika keduanya terjadi, bias BEARISH batal, tutup rencana short.
+  (4b) SETUP DITOLAK — LONG M15 (menarik tapi melawan bias): M15 membentuk
+       HH + HL (high 541.40 -> 542.13, low 530.00 -> 531.45) — tampak seperti uptrend kecil
+       yang mengundang buy. DITOLAK: H4 dan D1 BEARISH (LH+LL, di bawah EMA 200);
+       long M15 itu buy ke dalam pullback downtrend HTF. Alasan penolakan: melawan bias HTF.
+
+=== XRP/USDT — BIAS: NETRAL ===
+  4h  (UTAMA      ) | 200 candle, terakhir 2026-11-21 07:00 WIB
+      close 0.8811 | EMA 200 1.1267 (DI BAWAH, -21.80%)
+      swing high: 1.0078 (2026-11-18 15:00 WIB) -> 0.9978 (2026-11-19 19:00 WIB) = LH
+      swing low : 0.9456 (2026-11-17 19:00 WIB) -> 0.9548 (2026-11-19 07:00 WIB) = HL
+      (1) dua swing terakhir: campuran (H turun, L naik)  |  (2) harga vs EMA 200: DI BAWAH
+  1d  (KONFIRMASI ) | 120 candle, terakhir 2026-11-21 07:00 WIB
+      close 0.8806 | EMA 200 1.2097 (DI BAWAH, -27.21%)  [EMA 200 APROKSIMASI: hanya 120 candle < 200, seed close pertama]
+      swing high: 1.3414 (2026-11-04 07:00 WIB) -> 1.0078 (2026-11-18 07:00 WIB) = LH
+      swing low : 1.2002 (2026-10-30 07:00 WIB) -> 0.8930 (2026-11-14 07:00 WIB) = LL
+      (1) dua swing terakhir: LH + LL (downtrend)  |  (2) harga vs EMA 200: DI BAWAH
+  (3) BIAS: NETRAL — TIDAK memenuhi syarat ketat: ada TF yang struktur/EMA-nya bertentangan, jadi bias NETRAL — tidak ada trade searah bias.
+  M15 (eksekusi): close 0.8801 | EMA 200 0.9407 (DI BAWAH) | struktur: LH + LL (downtrend)
+      swing high terakhir 0.9126 (2026-11-21 09:15 WIB), swing low terakhir 0.9051 (2026-11-21 08:30 WIB)
+
+  (4a) SETUP SEARAH BIAS: TIDAK ADA — bias NETRAL, jadi tidak ada rencana paper trade searah bias untuk XRP. Menunggu di luar pasar adalah keputusan yang benar menurut aturan bias HTF.
+  (4b) SETUP DITOLAK — LONG M15 (menarik tapi melawan bias): M15 sempat membuat
+       triple-low 0.8842 (03:30-04:00 WIB) lalu rally ke 0.9180 (+3.8%) — tampak seperti pembalikan / double-bottom yang mengundang buy.
+       DITOLAK: bias NETRAL (H4 campuran, bukan bullish terkonfirmasi) dan harga
+       masih DI BAWAH EMA 200 di H4 (1.1267) maupun D1 (1.2097); rally M15 itu pantulan dalam pasar yang belum bullish,
+       dan M15 terakhir justru kembali LH+LL. Alasan penolakan: tidak ada bias
+       bullish HTF yang membenarkan long.
+
+=== AVAX/USDT — BIAS: BEARISH ===
+  4h  (UTAMA      ) | 200 candle, terakhir 2026-11-21 07:00 WIB
+      close 6.2030 | EMA 200 8.2338 (DI BAWAH, -24.66%)
+      swing high: 7.3180 (2026-11-18 03:00 WIB) -> 7.1780 (2026-11-19 19:00 WIB) = LH
+      swing low : 6.9570 (2026-11-17 19:00 WIB) -> 6.8460 (2026-11-18 23:00 WIB) = LL
+      (1) dua swing terakhir: LH + LL (downtrend)  |  (2) harga vs EMA 200: DI BAWAH
+  1d  (KONFIRMASI ) | 120 candle, terakhir 2026-11-21 07:00 WIB
+      close 6.2000 | EMA 200 7.9774 (DI BAWAH, -22.28%)  [EMA 200 APROKSIMASI: hanya 120 candle < 200, seed close pertama]
+      swing high: 9.1600 (2026-11-04 07:00 WIB) -> 9.0140 (2026-11-09 07:00 WIB) = LH
+      swing low : 7.7730 (2026-11-08 07:00 WIB) -> 6.7430 (2026-11-15 07:00 WIB) = LL
+      (1) dua swing terakhir: LH + LL (downtrend)  |  (2) harga vs EMA 200: DI BAWAH
+  (3) BIAS: BEARISH — struktur TURUN + harga DI BAWAH EMA 200 di H4 DAN D1 (keduanya searah ke bawah).
+  M15 (eksekusi): close 6.1960 | EMA 200 6.7791 (DI BAWAH) | struktur: LH + LL (downtrend)
+      swing high terakhir 6.5480 (2026-11-21 08:15 WIB), swing low terakhir 6.4770 (2026-11-21 08:30 WIB)
+
+  (4a) SETUP SEARAH BIAS — SHORT M15 (paper):
+       Alasan: bias HTF BEARISH; M15 sudah di bawah EMA 200 dan close terakhir
+       menembus/menguji ke bawah setelah pullback — short mengikuti arah H4/D1.
+       Entry 6.1960 | SL 6.5480 (swing high M15 terakhir) | TP 5.6680 (1,5R)
+       Jarak SL 0.3520 (5.68%) | R:R 1 : 1,50
+       Risiko Rp50,000 = $3.0303 (kurs asumsi Rp16,500/USDT)
+       Ukuran: $3.0303 / 0.3520 = 8.6088 AVAX (notional $53.34)
+       Verifikasi: 8.6088 x 0.3520 = $3.0303 = risiko. COCOK.
+       PEMBATALAN BIAS (bullish): penutupan H4 di atas LH terakhir (7.1780) DAN di atas EMA 200 H4 (8.2338) — jika keduanya terjadi, bias BEARISH batal, tutup rencana short.
+  (4b) SETUP DITOLAK — LONG M15 (menarik tapi melawan bias): M15 sempat rally
+       dari swing low 6.3980 (03:30 WIB) ke swing high 6.6190 (06:00 WIB)
+       (+3.5%) — pantulan naik yang tampak seperti pembalikan untuk buy.
+       DITOLAK: H4 dan D1 BEARISH (LH+LL, harga 6.2030 jauh di bawah EMA 200
+       H4 8.2338); M15 terakhir sudah kembali LH+LL, jadi pantulan itu
+       gagal. Alasan penolakan: melawan bias HTF.
+
+========================================================================
+TABEL RINGKASAN 3 ASET
+========================================================================
+  Aset   | Bias     | Struktur H4 / D1         | Harga vs EMA 200       | Kondisi pengubah bias
+  --------------------------------------------------------------------
+  BNB    | BEARISH  | TURUN/TURUN              | H4 BAWAH / D1 BAWAH    | Close H4 di atas LH 594.00 DAN di atas EMA200 H4 662.67 -> bias batal (netral/bullish jika D1 ikut).
+  XRP    | NETRAL   | CAMPURAN/TURUN           | H4 BAWAH / D1 BAWAH    | H4 membentuk HH+HL DAN close H4 di atas EMA200 H4 1.1267 serta D1 ikut HH+HL di atas EMA200 D1 -> baru bullish.
+  AVAX   | BEARISH  | TURUN/TURUN              | H4 BAWAH / D1 BAWAH    | Close H4 di atas LH 7.1780 DAN di atas EMA200 H4 8.2338 -> bias batal (netral/bullish jika D1 ikut).
+
+  Catatan: 'Harga vs EMA 200' di atas memakai EMA 200 D1 APROKSIMASI (120 candle).
+  Kurs & risiko: modal simulasi Rp10.000.000, risiko 0,5% = Rp50.000 per trade,
+  kurs asumsi simulasi 1 USDT = Rp16.500 (bukan kurs pasar terverifikasi).
+
+KUIS RESMI (reviewId 23) — PENALARAN TERTULIS
+------------------------------------------------------------------------
+  Soal: BTC di D1 membuat HH dan HL dan harga berada di atas EMA 200. Namun di H4,
+  BTC baru saja membuat LH dan LL dan harga ditutup di bawah EMA 200 H4. Di M15
+  kemudian muncul setup long yang sangat rapi. Tindakan paling tepat berdasarkan
+  aturan bias HTF?
+  Opsi 0: Ambil long di M15 karena D1 masih bullish dan setup-nya rapi
+  Opsi 1: Ambil short di M15 karena H4 sudah bearish
+  Opsi 2: Tunggu di luar pasar / anggap netral sampai H4 kembali selaras dengan D1,
+          jangan ambil long itu
+  Opsi 3: Ambil long dengan ukuran lebih besar untuk mengejar ketertinggalan tren D1
+  PENALARAN: Aturan L22 — bullish HANYA jika struktur dan EMA 200 searah ke atas di
+  KEDUA timeframe (H4 dan D1). Di sini D1 bullish tetapi H4 bearish (LH+LL + close
+  di bawah EMA 200 H4): keduanya bertentangan, jadi bias = NETRAL, bukan bullish.
+  Setup M15 yang rapi tidak membatalkan konflik HTF — M15 adalah TF eksekusi, bukan
+  penentu bias. Opsi 0 salah karena memakai D1 saja dan mengabaikan H4. Opsi 1 salah
+  karena short juga melawan D1 yang masih bullish — H4 bearish saja belum cukup untuk
+  bias bearish penuh. Opsi 3 salah karena memperbesar ukuran justru saat bias tidak
+  jelas adalah kebalikan dari manajemen risiko.
+  => JAWABAN: indeks 2
+
+Paper trading saja — tanpa uang asli, tanpa API key, tanpa order, tanpa wallet.
+Semua angka dihitung skrip ini dari data nyata; bukan karangan.

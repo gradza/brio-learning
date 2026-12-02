@@ -1,0 +1,54 @@
+# Pelajaran 7 — Putaran 3: Hasil simulasi paper trade SOL/USDT
+Space: Trading Kripto · 2026-11-20 · ~19:47 WIB (12:47 UTC)
+File simulasi: review3_simulasi_paper.py · Checklist keamanan:
+review3_checklist_bot.md
+
+## Data nyata (Binance public REST, data-api.binance.vision)
+- SOL/USDT last: 71,13 USDT (saat simulasi dijalankan; beberapa menit
+  sebelumnya 71,17 — harga bergerak, dicatat apa adanya)
+- Klines D1 30 candle (22 Okt–20 Nov 2026): open candle pertama 106,97 →
+  close terakhir 71,13 = −33,48% (open-to-close). Close-to-close
+  −31,37% (103,65 → 71,13). Keduanya benar; bedanya open vs close candle
+  pertama — saya catat keduanya supaya tidak ada angka yang disembunyikan.
+- High 30 hari 107,50 | Low 30 hari 67,41
+- ATR(14) D1: 4,37 USDT (6,14% dari harga) — SOL paling volatil dari
+  ketiga pair yang dipakai di pelajaran 7–8 (BTC 4,26%, ETH 5,91%).
+- High 7 hari terakhir: 78,50 → 73,28 → 72,92 → 75,78 → 75,66 → 75,65 →
+  73,56 (cenderung menurun). Low 7 hari: 68,60 → 67,41 → 69,93 → 71,07 →
+  72,22 → 72,10 → 70,87. Close 7 hari: 70,28 → 72,77 → 71,58 → 75,19 →
+  73,64 → 73,15 → 71,16.
+- Kesimpulan struktur: downtrend seperti BTC dan ETH, dengan support
+  67,41–68,60 dan resistance 73,56–75,78.
+
+## Rencana paper trade (short breakdown — BELUM dieksekusi)
+- Trigger : close H1 di bawah 67,41 (low 30 hari)
+- Entry   : 67,30 | Stop-loss: 73,66 (di atas high 20 Nov 73,56)
+- Risiko  : 6,36 USDT per SOL = 1,46× ATR harian (4,37) — masuk akal,
+  lebih besar dari 1× ATR sehingga tidak kena noise harian biasa.
+- Target  : 54,58 (R:R tepat 1:2)
+- Modal paper: 10.000 USDT | risiko 1% = 100 USDT
+- Ukuran  : 100 ÷ 6,36 = 15,72 SOL (notional ±1.058 USDT)
+- Status  : MENUNGGU trigger. Harga sekarang 71,13 masih DI ATAS support
+  67,41 — rencana ini belum jalan, dan tidak boleh dijalankan bot
+  kecuali trigger terkonfirmasi + mode DRY-RUN/paper aktif.
+
+## Yang dipelajari dari putaran 3
+1. Pair ketiga (SOL) mengonfirmasi pola yang sama: di hari ini, BTC, ETH,
+   dan SOL semuanya downtrend dan semuanya menempel di support 30 hari.
+   Bot yang hanya melihat satu pair akan mengira ini sinyal khusus SOL;
+   melihat tiga pair menunjukkan ini pergerakan pasar yang luas.
+2. Volatilitas berbeda antar-pair (ATR SOL 6,14% vs BTC 4,26%) berarti
+   ukuran posisi 1% menghasilkan notional yang berbeda-beda — kalkulator
+   di review3_simulasi_paper.py menghitungnya dari data live, bukan dari
+   angka hafalan.
+3. Checklist keamanan (review3_checklist_bot.md) adalah hasil utama
+   putaran ini: API key tanpa withdrawal, dry-run dulu, kill-switch,
+   max daily loss 2%, dan larangan live tanpa persetujuan Melatix.
+   Bot yang baik lebih sering menunggu daripada trading — simulasi ini
+   berakhir dengan "MENUNGGU", dan itu jawaban yang benar.
+
+## Kuis putaran 3
+Kuis BARU putaran 3 dibuat oleh generateReviewRound di Space (saya tidak
+bisa memanggil aksi Space dari subagent ini — lihat laporan akhir).
+Latihan di atas dikerjakan sesuai pola variasi yang diminta tugas
+(pair ketiga + simulasi paper trade + checklist keamanan bot).

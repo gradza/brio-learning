@@ -1,0 +1,60 @@
+========================================================================
+L13 PUTARAN 3 — UKURAN POSISI di SOL (variasi baru; R1 BTC, R2 ETH)
+Periode data : 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (200 candle H1)
+Harga entry referensi (close candle terakhir SOL): $67.87
+Rumus: Ukuran Posisi (SOL) = (Akun x %Risiko) / Jarak Stop
+========================================================================
+
+Skenario 1: Akun $500 | Risiko 1.5% = $7.50 | Jarak stop $5
+  Ukuran posisi = $7.50 / $5 = 1.500000 SOL
+  Nilai notional = 1.500000 SOL x $67.87 = $101.81 (20.36% dari akun)
+  Stop loss (long) = $62.87
+
+Skenario 2: Akun $500 | Risiko 1.5% = $7.50 | Jarak stop $10
+  Ukuran posisi = $7.50 / $10 = 0.750000 SOL
+  Nilai notional = 0.750000 SOL x $67.87 = $50.90 (10.18% dari akun)
+  Stop loss (long) = $57.87
+
+Skenario 3: Akun $500 | Risiko 1.5% = $7.50 | Jarak stop $20
+  Ukuran posisi = $7.50 / $20 = 0.375000 SOL
+  Nilai notional = 0.375000 SOL x $67.87 = $25.45 (5.09% dari akun)
+  Stop loss (long) = $47.87
+
+Skenario 4: Akun $2,500 | Risiko 1.5% = $37.50 | Jarak stop $10
+  Ukuran posisi = $37.50 / $10 = 3.750000 SOL
+  Nilai notional = 3.750000 SOL x $67.87 = $254.51 (10.18% dari akun)
+  Stop loss (long) = $57.87
+
+Skenario 5: Akun $2,500 | Risiko 1.0% = $25.00 | Jarak stop $10
+  Ukuran posisi = $25.00 / $10 = 2.500000 SOL
+  Nilai notional = 2.500000 SOL x $67.87 = $169.68 (6.79% dari akun)
+  Stop loss (long) = $57.87
+
+========================================================================
+PERBANDINGAN: JARAK STOP DIPERLEBAR (skenario 1 -> 2 -> 3)
+========================================================================
+  Stop $  5: ukuran 1.500000 SOL (notional $101.81) | risiko tetap $7.50
+  Stop $ 10: ukuran 0.750000 SOL (notional $50.90) | risiko tetap $7.50
+  Stop $ 20: ukuran 0.375000 SOL (notional $25.45) | risiko tetap $7.50
+  Stop $5 -> $20 (4x): ukuran 1.500000 -> 0.375000 SOL = mengecil 4,0x. Risiko dolar TETAP $7,50.
+  Verifikasi: 1.5000 SOL x $5 = $7.50, 0.7500 SOL x $10 = $7.50, 0.3750 SOL x $20 = $7.50 -> semua = risiko $7,50. COCOK.
+
+  Skenario 2 vs 4: akun $500 -> $2.500: ukuran 0.750000 -> 3.750000 SOL (5x).
+  Skenario 4 vs 5: risiko 1,5% -> 1%: ukuran 3.750000 -> 2.500000 SOL (2/3x).
+
+  Pelajaran lintas 3 putaran (BTC/ETH/SOL): rumus sama, yang berubah hanya
+  skala harga & jarak stop. Aset murah (SOL $67.87) butuh stop dalam $ yang
+  jauh lebih kecil untuk ukuran posisi yang wajar — stop $20 di SOL = 29.5%
+  dari harga, sedangkan $2.000 di BTC = 3,4% dari harga. Jarak stop harus
+  masuk akal secara teknikal (di bawah swing low), bukan asal angka bulat.
+
+KUIS LATIHAN (data nyata, penalaran dari materi):
+  Soal: Akun $500, risiko 1,5% ($7,50), entry SOL di harga close terakhir
+  $67.87, stop $10 di bawah entry. Berapa ukuran posisi?
+  Hitung: $7,50 / $10 = 0,75 SOL -> jawaban 0,75 SOL (skenario 2 di atas).
+  Penalaran: tentukan risiko dolar dulu, lalu bagi jarak stop. Jangan
+  tentukan ukuran posisi dulu baru pasang stop sembarangan — urutan itu
+  yang dibalik adalah kesalahan yang diperingatkan materi.
+========================================================================
+Semua angka dihitung skrip dari data nyata; bukan karangan.
+Paper trading saja — tanpa uang asli, tanpa API key, tanpa order.

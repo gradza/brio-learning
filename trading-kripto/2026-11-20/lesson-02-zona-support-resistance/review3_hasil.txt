@@ -1,0 +1,28 @@
+Harga acuan: $61,573.61 (close D1 2026-11-20, candle berjalan)
+Data: D1 200 candle (2026-05-05 s.d. 2026-11-20), ayunan window-2, klaster 2%
+
+=== 3 ZONA SUPPORT TERDEKAT HARGA (D1-200) ===
+1. $60,755.00 – $61,824.97 (lebar $1,069.97)
+   Swing pembentuk: 3 (2026-06-10, 2026-07-06, 2026-07-13)
+   Sentuhan D1-200: 11x; terakhir 2026-11-20; pantulan n/a (sentuhan terakhir di candle berjalan) -> LEMAH
+2. $58,687.43 – $59,574.39 (lebar $886.96)
+   Swing pembentuk: 1 (2026-06-05)
+   Sentuhan D1-200: 5x; terakhir 2026-06-29; pantulan naik 4.52% -> KUAT
+3. $57,800.19 – $58,115.01 (lebar $314.82)
+   Swing pembentuk: 2 (2026-07-01, 2026-06-25)
+   Sentuhan D1-200: 2x; terakhir 2026-07-01; pantulan naik 9.25% -> KUAT
+
+=== 3 ZONA RESISTANCE TERDEKAT HARGA (D1-200) ===
+1. $64,234.68 – $65,474.46 (lebar $1,239.78)
+   Swing pembentuk: 5 (2026-06-07, 2026-07-10, 2026-07-06, 2026-07-31, 2026-08-09)
+   Sentuhan D1-200: 36x; terakhir 2026-11-18; pantulan turun 5.27% -> KUAT
+2. $65,600.00 – $65,744.60 (lebar $144.60)
+   Swing pembentuk: 3 (2026-07-15, 2026-06-22, 2026-07-27)
+   Sentuhan D1-200: 4x; terakhir 2026-11-16; pantulan turun 5.65% -> KUAT
+3. $66,956.15 – $67,292.15 (lebar $336.00)
+   Swing pembentuk: 2 (2026-07-21, 2026-06-15)
+   Sentuhan D1-200: 3x; terakhir 2026-07-21; pantulan turun 4.21% -> KUAT
+
+UJI FLIP — support terdekat $60,755.00–$61,824.97: dalam 30 D1 terakhir, 0x candle TUTUP di bawah zona (jebol) dan 2x candle menyentuh zona dari dalam. Kesimpulan: zona masih diuji — pantulan vs jebol belum diputuskan.
+ZONA TERPENTING (D1-200): RESISTANCE $64,234.68 – $65,474.46 (36x sentuhan).
+Bandingkan putaran 1: zona support terdekat putaran 1 ($61.290–$62.063, H4) tetap muncul di sini sebagai bagian dari zona D1-200 yang lebih lebar — konsistensi antar timeframe memperkuat keyakinan pada zona itu.

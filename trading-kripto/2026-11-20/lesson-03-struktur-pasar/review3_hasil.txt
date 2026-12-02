@@ -1,0 +1,27 @@
+PELAJARAN 3 — PUTARAN 3 (REVIEW): STRUKTUR PASAR ETHUSDT D1
+Sumber: Binance public klines (https://data-api.binance.vision/api/v3/klines), ETHUSDT 1d
+Rentang: 2026-09-22 s/d 2026-11-20 (60 candle, candle terakhir masih berjalan)
+Metode: fractal 1-candle; label HH/LH dan HL/LL vs swing sejenis sebelumnya.
+
+5 SWING HIGH TERAKHIR:
+  2026-10-21  high 2,526.62 USDT  -> HH
+  2026-10-28  high 2,391.55 USDT  -> LH
+  2026-11-02  high 2,317.84 USDT  -> LH
+  2026-11-04  high 2,450.00 USDT  -> HH
+  2026-11-16  high 1,866.89 USDT  -> LH
+5 SWING LOW TERAKHIR:
+  2026-11-05  low 2,206.28 USDT  -> LL
+  2026-11-08  low 2,060.00 USDT  -> LL
+  2026-11-10  low 2,006.00 USDT  -> LL
+  2026-11-15  low 1,711.08 USDT  -> LL
+  2026-11-18  low 1,732.83 USDT  -> HL
+
+KESIMPULAN:
+Harga bergerak dari 2,753.63 ke 1,740.83 (-36.78%) dalam 60 candle D1. Dari 5 swing high terakhir, 2 HH (3 LH); dari 5 swing low terakhir, 1 HL (4 LL).
+Struktur ETH D1: DOWNTREND — LL dan LH mendominasi, sama seperti BTC di putaran 1 dan 2. Konfirmasi lintas aset: penurunan ini pasar kripto secara luas, bukan masalah spesifik BTC.
+Level kunci: LH terakhir di 1,866.89 USDT (swing high 2026-11-16). Close D1 di atas level itu = struktur rusak dan kesimpulan berubah; selama belum terjadi, pantulan ETH adalah LH potensial.
+
+BANDINGKAN DENGAN PUTARAN 1 & 2 (BTCUSDT):
+R1 BTC D1: -28,54%, 5/5 LL, 3/5 LH -> downtrend, invalidasi 81.196,01. R2 BTC H4: -23,04%, 4/5 LL, 5/5 LH -> downtrend, invalidasi 62.341,94. R3 ETH D1 ini menguji apakah struktur yang sama berlaku di aset lain. Pelajaran: HH/HL/LH/LL adalah bahasa universal struktur pasar — cara bacanya sama di BTC, ETH, atau aset apa pun; yang berbeda hanya level dan kecepatannya.
+KUIS REVIEW 3: dijawab dari isi soal yang dikembalikan generateReviewRound (tidak dapat dibaca subagent ini — lihat laporan).
+Catatan: paper/chart demo saja — bukan sinyal trading, bukan uang asli.

@@ -1,0 +1,40 @@
+12 CANDLE H4 TERAKHIR BTC/USDT (Binance, data-api.binance.vision)
+Waktu (UTC)            Open      High       Low     Close     Body   UpWick   LoWick    Range
+2026-11-18 16:00   63122.53  63537.89  62279.36  62747.22   375.31   415.36   467.86  1258.53
+2026-11-18 20:00   62747.22  63300.00  62062.97  63068.22   321.00   231.78   684.25  1237.03
+2026-11-19 00:00   63068.21  63299.99  62388.72  63205.64   137.43    94.35   679.49   911.27
+2026-11-19 04:00   63205.65  63879.00  63204.00  63737.63   531.98   141.37     1.65   675.00
+2026-11-19 08:00   63737.62  64080.80  63565.52  63947.59   209.97   133.21   172.10   515.28
+2026-11-19 12:00   63947.59  64080.00  62780.07  63103.30   844.29   132.41   323.23  1299.93
+2026-11-19 16:00   63103.30  63408.62  62227.80  62372.01   731.29   305.32   144.21  1180.82
+2026-11-19 20:00   62372.01  62467.25  61428.26  61986.73   385.28    95.24   558.47  1038.99
+2026-11-20 00:00   61986.73  62639.52  61290.58  62156.32   169.59   483.20   696.15  1348.94
+2026-11-20 04:00   62156.32  62156.32  61389.05  61858.96   297.36     0.00   469.91   767.27
+2026-11-20 08:00   61858.95  62341.94  61552.00  61808.00    50.95   482.99   256.00   789.94
+2026-11-20 12:00   61808.00  61844.72  61230.00  61616.18   191.82    36.72   386.18   614.72
+
+Body rata-rata H4 : 353.86
+Range rata-rata H4: 969.81
+
+2 BODY TERPANJANG (H4):
+- 2026-11-19 12:00: body $844.29 (Bearish), range $1299.93 — pergerakan 4-jam yang sangat menentukan arah sesi itu.
+- 2026-11-19 16:00: body $731.29 (Bearish), range $1180.82 — pergerakan 4-jam yang sangat menentukan arah sesi itu.
+2 WICK TERPANJANG (H4):
+- 2026-11-20 00:00: total wick $1179.35 (atas $483.20, bawah $696.15) — harga sempat menyapu jauh lalu kembali, likuiditas di kedua sisi tersapu.
+- 2026-11-18 20:00: total wick $916.03 (atas $231.78, bawah $684.25) — harga sempat menyapu jauh lalu kembali, likuiditas di kedua sisi tersapu.
+
+KLASIFIKASI TIPE (sudut baru putaran 2):
+- 2026-11-18 16:00: Candle normal
+- 2026-11-18 20:00: Candle normal
+- 2026-11-19 00:00: Candle normal
+- 2026-11-19 04:00: Candle normal
+- 2026-11-19 08:00: Candle normal
+- 2026-11-19 12:00: Candle normal
+- 2026-11-19 16:00: Candle normal
+- 2026-11-19 20:00: Candle normal
+- 2026-11-20 00:00: Candle normal
+- 2026-11-20 04:00: Candle normal
+- 2026-11-20 08:00: Doji (body <10% range — keraguan)
+- 2026-11-20 12:00: Hammer-ish (lower wick >2x body — potensi pantulan)
+
+KUIS LATIHAN (data nyata): candle H4 2026-11-19 12:00 open $63947.59, close $63103.30, high $64080.00, low $62780.07 -> body $844.29, range $1299.93.

@@ -1,0 +1,136 @@
+Data SOL/USDT M30: 200 candle, 2026-11-17 00:00:00+00:00 s.d. 2026-11-21 03:30:00+00:00 (UTC)
+Data SOL/USDT H1 : 200 candle, 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (UTC)
+Close terakhir M30: $66.46 | H1: $67.87
+
+=== LANGKAH 1 — TREN UTAMA DI H1 ===
+H1 50 candle terakhir: $73.18 -> $67.87 (-7.26%)
+Swing high H1: ['$75.33', '$75.65', '$74.69', '$73.56', '$69.77', '$69.64']
+Swing low  H1: ['$74.27', '$74.12', '$72.67', '$72.10', '$71.59', '$71.89', '$67.80', '$67.15']
+Swing high pertama $75.33 -> terakhir $69.64 (turun = lower high) | Swing low pertama $74.27 -> terakhir $67.15 (turun = lower low)
+TREN UTAMA H1: TURUN (downtrend) — lower high + lower low di H1, H1 -7,26% dalam 50 candle terakhir.
+
+=== LANGKAH 2 — 30 CANDLE M30 TERAKHIR (klasifikasi open-close + label vs tren H1) ===
+ 1. 2026-11-20 13:00 UTC | O $71.12 H $71.20 L $70.70 C $70.78 | bearish  | body $ 0.34 | sumbu atas $ 0.08 bawah $ 0.08 | SEARAH tren H1 (turun)
+ 2. 2026-11-20 13:30 UTC | O $70.78 H $71.51 L $70.56 C $71.36 | bullish  | body $ 0.58 | sumbu atas $ 0.15 bawah $ 0.22 | MELAWAN tren H1 (turun)
+ 3. 2026-11-20 14:00 UTC | O $71.35 H $71.73 L $71.25 C $71.61 | bullish  | body $ 0.26 | sumbu atas $ 0.12 bawah $ 0.10 | MELAWAN tren H1 (turun)
+ 4. 2026-11-20 14:30 UTC | O $71.60 H $71.63 L $70.47 C $71.07 | bearish  | body $ 0.53 | sumbu atas $ 0.03 bawah $ 0.60 | SEARAH tren H1 (turun)
+ 5. 2026-11-20 15:00 UTC | O $71.07 H $71.20 L $68.50 C $69.13 | bearish  | body $ 1.94 | sumbu atas $ 0.13 bawah $ 0.63 | SEARAH tren H1 (turun)
+ 6. 2026-11-20 15:30 UTC | O $69.13 H $69.17 L $67.91 C $68.36 | bearish  | body $ 0.77 | sumbu atas $ 0.04 bawah $ 0.45 | SEARAH tren H1 (turun)
+ 7. 2026-11-20 16:00 UTC | O $68.36 H $69.41 L $67.80 C $68.80 | bullish  | body $ 0.44 | sumbu atas $ 0.61 bawah $ 0.56 | MELAWAN tren H1 (turun)
+ 8. 2026-11-20 16:30 UTC | O $68.79 H $69.58 L $68.70 C $69.51 | bullish  | body $ 0.72 | sumbu atas $ 0.07 bawah $ 0.09 | MELAWAN tren H1 (turun)
+ 9. 2026-11-20 17:00 UTC | O $69.50 H $69.51 L $68.81 C $69.11 | bearish  | body $ 0.39 | sumbu atas $ 0.01 bawah $ 0.30 | SEARAH tren H1 (turun)
+10. 2026-11-20 17:30 UTC | O $69.12 H $69.33 L $68.74 C $69.28 | bullish  | body $ 0.16 | sumbu atas $ 0.05 bawah $ 0.38 | MELAWAN tren H1 (turun)
+11. 2026-11-20 18:00 UTC | O $69.28 H $69.77 L $68.92 C $69.34 | bullish  | body $ 0.06 | sumbu atas $ 0.43 bawah $ 0.36 | MELAWAN tren H1 (turun)
+12. 2026-11-20 18:30 UTC | O $69.35 H $69.43 L $68.45 C $68.88 | bearish  | body $ 0.47 | sumbu atas $ 0.08 bawah $ 0.43 | SEARAH tren H1 (turun)
+13. 2026-11-20 19:00 UTC | O $68.87 H $68.92 L $67.46 C $68.01 | bearish  | body $ 0.86 | sumbu atas $ 0.05 bawah $ 0.55 | SEARAH tren H1 (turun)
+14. 2026-11-20 19:30 UTC | O $68.00 H $68.64 L $67.72 C $68.22 | bullish  | body $ 0.22 | sumbu atas $ 0.42 bawah $ 0.28 | MELAWAN tren H1 (turun)
+15. 2026-11-20 20:00 UTC | O $68.21 H $68.58 L $68.02 C $68.44 | bullish  | body $ 0.23 | sumbu atas $ 0.14 bawah $ 0.19 | MELAWAN tren H1 (turun)
+16. 2026-11-20 20:30 UTC | O $68.44 H $68.48 L $67.17 C $67.52 | bearish  | body $ 0.92 | sumbu atas $ 0.04 bawah $ 0.35 | SEARAH tren H1 (turun)
+17. 2026-11-20 21:00 UTC | O $67.51 H $68.00 L $67.15 C $67.96 | bullish  | body $ 0.45 | sumbu atas $ 0.04 bawah $ 0.36 | MELAWAN tren H1 (turun)
+18. 2026-11-20 21:30 UTC | O $67.96 H $69.10 L $67.86 C $69.08 | bullish  | body $ 1.12 | sumbu atas $ 0.02 bawah $ 0.10 | MELAWAN tren H1 (turun)
+19. 2026-11-20 22:00 UTC | O $69.08 H $69.34 L $68.88 C $69.19 | bullish  | body $ 0.11 | sumbu atas $ 0.15 bawah $ 0.20 | MELAWAN tren H1 (turun)
+20. 2026-11-20 22:30 UTC | O $69.18 H $69.50 L $68.91 C $69.35 | bullish  | body $ 0.17 | sumbu atas $ 0.15 bawah $ 0.27 | MELAWAN tren H1 (turun)
+21. 2026-11-20 23:00 UTC | O $69.35 H $69.64 L $69.20 C $69.28 | bearish  | body $ 0.07 | sumbu atas $ 0.29 bawah $ 0.08 | SEARAH tren H1 (turun)
+22. 2026-11-20 23:30 UTC | O $69.29 H $69.40 L $68.84 C $68.88 | bearish  | body $ 0.41 | sumbu atas $ 0.11 bawah $ 0.04 | SEARAH tren H1 (turun)
+23. 2026-11-21 00:00 UTC | O $68.87 H $69.05 L $68.78 C $69.05 | bullish  | body $ 0.18 | sumbu atas $ 0.00 bawah $ 0.09 | MELAWAN tren H1 (turun)
+24. 2026-11-21 00:30 UTC | O $69.04 H $69.16 L $68.95 C $68.99 | bearish  | body $ 0.05 | sumbu atas $ 0.12 bawah $ 0.04 | SEARAH tren H1 (turun)
+25. 2026-11-21 01:00 UTC | O $68.99 H $69.20 L $68.71 C $68.81 | bearish  | body $ 0.18 | sumbu atas $ 0.21 bawah $ 0.10 | SEARAH tren H1 (turun)
+26. 2026-11-21 01:30 UTC | O $68.81 H $68.95 L $68.61 C $68.84 | bullish  | body $ 0.03 | sumbu atas $ 0.11 bawah $ 0.20 | MELAWAN tren H1 (turun)
+27. 2026-11-21 02:00 UTC | O $68.84 H $68.97 L $68.70 C $68.87 | bullish  | body $ 0.03 | sumbu atas $ 0.10 bawah $ 0.14 | MELAWAN tren H1 (turun)
+28. 2026-11-21 02:30 UTC | O $68.86 H $68.86 L $68.42 C $68.57 | bearish  | body $ 0.29 | sumbu atas $ 0.00 bawah $ 0.15 | SEARAH tren H1 (turun)
+29. 2026-11-21 03:00 UTC | O $68.57 H $68.58 L $67.74 C $67.90 | bearish  | body $ 0.67 | sumbu atas $ 0.01 bawah $ 0.16 | SEARAH tren H1 (turun)
+30. 2026-11-21 03:30 UTC | O $67.90 H $67.90 L $65.94 C $66.46 | bearish  | body $ 1.44 | sumbu atas $ 0.00 bawah $ 0.52 | SEARAH tren H1 (turun)
+
+Hitungan 30 candle: {'bearish': 15, 'bullish': 15} | searah tren: 15 | melawan tren: 15 | rata-rata body $0.47
+
+=== LANGKAH 3 — 6 CANDLE MELAWAN TREN UTAMA (bullish, karena tren H1 TURUN) ===
+Aturan: pembalikan terkonfirmasi jika close candle+1 NAIK vs close candle melawan tren;
+kembali searah tren utama jika close candle+1 TURUN kembali.
+
+Candle bullish dalam 30 terakhir: 15 — diambil 6 pertama yang punya candle penerus.
+
+1. 2026-11-20 13:30 UTC — bullish, body $0.58 (BESAR, rata-rata body 10 candle sebelumnya $0.27), sumbu atas $0.15 bawah $0.22, close $71.36
+   Candle+1 2026-11-20 14:00 UTC: bullish, close $71.61 (vs close candle ini $71.36: +0.25)
+   -> KONFIRMASI PEMBALIKAN (candle+1 lanjut naik)
+
+2. 2026-11-20 14:00 UTC — bullish, body $0.26 (sedang, rata-rata body 10 candle sebelumnya $0.31), sumbu atas $0.12 bawah $0.10, close $71.61
+   Candle+1 2026-11-20 14:30 UTC: bearish, close $71.07 (vs close candle ini $71.61: -0.54)
+   -> KEMBALI SEARAH TREN UTAMA (candle+1 turun kembali)
+
+3. 2026-11-20 16:00 UTC — bullish, body $0.44 (sedang, rata-rata body 10 candle sebelumnya $0.57), sumbu atas $0.61 bawah $0.56, close $68.80
+   Candle+1 2026-11-20 16:30 UTC: bullish, close $69.51 (vs close candle ini $68.80: +0.71)
+   -> KONFIRMASI PEMBALIKAN (candle+1 lanjut naik)
+
+4. 2026-11-20 16:30 UTC — bullish, body $0.72 (BESAR, rata-rata body 10 candle sebelumnya $0.59), sumbu atas $0.07 bawah $0.09, close $69.51
+   Candle+1 2026-11-20 17:00 UTC: bearish, close $69.11 (vs close candle ini $69.51: -0.40)
+   -> KEMBALI SEARAH TREN UTAMA (candle+1 turun kembali)
+
+5. 2026-11-20 17:30 UTC — bullish, body $0.16 (kecil, rata-rata body 10 candle sebelumnya $0.61), sumbu atas $0.05 bawah $0.38, close $69.28
+   Candle+1 2026-11-20 18:00 UTC: bullish, close $69.34 (vs close candle ini $69.28: +0.06)
+   -> KONFIRMASI PEMBALIKAN (candle+1 lanjut naik)
+
+6. 2026-11-20 18:00 UTC — bullish, body $0.06 (kecil, rata-rata body 10 candle sebelumnya $0.61), sumbu atas $0.43 bawah $0.36, close $69.34
+   Candle+1 2026-11-20 18:30 UTC: bearish, close $68.88 (vs close candle ini $69.34: -0.46)
+   -> KEMBALI SEARAH TREN UTAMA (candle+1 turun kembali)
+
+Rekap 6 candle melawan tren: 3 dikonfirmasi pembalikan oleh candle+1, 3 kembali searah tren utama.
+
+=== LANGKAH 4 — 2 RENCANA PAPER TRADE HIPOTETIS (HANYA searah tren H1 = SHORT) ===
+Akun hipotetis $10.000 -> risiko $50 per ide (0,5%). TIDAK ada posisi uang asli dibuka.
+Syarat entry kedua rencana: HANYA setelah ada candle konfirmasi (close M30 searah rencana).
+
+CATATAN: tidak ada swing low di bawah close terakhir $66.46 (low baru) — S1 = low terendah 50 candle terakhir $65.94; S2 tidak ada, target rencana B diproyeksikan measured move (R1-S1) di bawah S1.
+
+Level acuan (swing M30): resistance terdekat R1 $69.20, R2 $69.58; support terdekat S1 $65.94, S2 $62.68; harga terakhir $66.46
+
+A — SHORT pantulan resistance (searah tren turun)
+  Entry : Short di dekat R1 $69.20 HANYA setelah candle M30 bearish penolakan (close di bawah open, sumbu atas panjang) di area resistance
+  Entry $69.20 | Stop $69.55 | Target $65.94
+  Risiko/unit $0.35 -> ukuran 144.51 SOL (risiko $50 = 0,5% akun hipotetis) | R:R 1:9.42
+  Alasan (konteks tren): Tren H1 TURUN (LH/LL + H1 -7,26% / 50 candle); pantulan hijau ke resistance adalah tempat penjual kembali masuk — 3 dari 6 candle melawan tren di langkah 3 kembali searah tren setelah satu candle, jadi long melawan tren tidak diambil; short di resistance mengikuti arah dominan.
+  Pembatalan: Batal jika close M30 menembus di atas $69.55 (stop) atau muncul higher high baru di H1.
+
+B — SHORT breakdown jika support jebol (searah tren turun)
+  Entry : Short HANYA setelah close M30 menembus di bawah S1 $65.94 (breakdown terkonfirmasi close, bukan menebak sebelum jebol)
+  Entry $65.94 | Stop $66.27 | Target $62.68
+  Risiko/unit $0.33 -> ukuran 151.65 SOL (risiko $50 = 0,5% akun hipotetis) | R:R 1:9.89
+  Alasan (konteks tren): Penembusan support = struktur lower low berlanjut; entry setelah konfirmasi close membuat ide ini tetap searah tren H1 dan tidak mengantisipasi pembalikan dari satu candle hijau.
+  Pembatalan: Batal jika harga kembali naik dan close M30 di atas $66.27 (stop) — false breakdown.
+
+=== KESIMPULAN (3 kalimat) ===
+Candle yang melawan tren layak diwaspadai ketika bodynya besar dibanding rata-rata 10 candle sebelumnya, muncul tepat di support/resistance penting, dan candle berikutnya mengonfirmasi dengan penutupan searahnya.
+Sebaliknya, candle melawan tren sebaiknya diabaikan ketika bodynya kecil, muncul di tengah ranging tanpa level penting, dan candle berikutnya langsung kembali searah tren utama.
+Satu candle hijau di tengah downtrend bukan sinyal beli, melainkan pantulan yang hanya boleh ditindaklanjuti setelah konfirmasi candle berikut dan tetap searah tren H1.
+
+
+=== KUIS RESMI PUTARAN 3 — L9 (server Space, reviewId 32) ===
+Pertanyaan: "Selama dua minggu terakhir, ETH/USDT bergerak sideways di antara support dan
+resistance yang jelas, tanpa pola higher high maupun lower low. Lalu muncul satu candle
+hijau besar yang menutup di tengah-tengah range, masih jauh di bawah resistance atas.
+Menurut konsep candle dalam konteks tren, interpretasi paling tepat adalah?"
+Opsi [0]: "Segera long dengan ukuran besar karena candle hijau besar selalu menandakan awal tren naik"
+Opsi [1]: "Candle itu hanya pergerakan di dalam range tanpa konteks tren, jadi belum bisa dibaca
+           sebagai sinyal tren naik sampai ada penutupan kuat di atas resistance dengan
+           konfirmasi candle berikutnya"
+Opsi [2]: "Segera short karena harga pasti kembali ke support setelah candle hijau muncul"
+Opsi [3]: "Mengabaikan support dan resistance karena ukuran candle jauh lebih penting daripada
+           konteks harga"
+PENALARAN (ditulis, bukan tebak):
+- Konteksnya SIDEWAYS: dua minggu tanpa HH maupun LL berarti TIDAK ADA tren — dan menurut
+  L9, candle hanya bermakna di dalam konteks tren; tanpa tren, satu candle hijau besar
+  tidak membawa informasi arah.
+- Posisi candle itu sendiri melemahkan tafsir bullish: close-nya di TENGAH range, masih JAUH
+  di bawah resistance atas — belum ada penembusan level apa pun, jadi belum ada struktur
+  baru (belum ada HH, belum ada close di atas resistance).
+- Opsi [1] benar karena menyatakan tepat dua syarat yang belum terpenuhi: (a) penutupan
+  KUAT di atas resistance (bukan di tengah range) dan (b) konfirmasi candle berikutnya.
+  Sampai dua syarat itu ada, candle itu hanya noise di dalam range.
+- Opsi [0] salah: "selalu" adalah klaim kepastian yang dilarang L9 — satu candle tidak
+  pernah cukup, apalagi long ukuran besar di tengah range tanpa tren.
+- Opsi [2] salah: "pasti kembali ke support" juga klaim kepastian; harga bisa saja terus
+  naik menembus resistance — mean reversion bukan jaminan.
+- Opsi [3] salah: kebalikan dari ajaran L9 — ukuran body tanpa konteks harga/level justru
+  menyesatkan; konteks (tren + posisi vs S/R) lebih penting daripada ukuran candle.
+JAWABAN: indeks 1
+
+Paper only. Semua angka dihitung skrip ini dari klines publik Binance, bukan dikarang.

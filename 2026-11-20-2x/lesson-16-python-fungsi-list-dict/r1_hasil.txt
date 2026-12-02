@@ -1,0 +1,10 @@
+=== Laporan awal (3 siswa) ===
+Alya: rata-rata 85.0, nilai tertinggi 90
+Budi: rata-rata 71.0, nilai tertinggi 75
+Citra: rata-rata 91.7, nilai tertinggi 95
+
+=== Setelah menambah siswa baru: Dedi ===
+Alya: rata-rata 85.0, nilai tertinggi 90
+Budi: rata-rata 71.0, nilai tertinggi 75
+Citra: rata-rata 91.7, nilai tertinggi 95
+Dedi: rata-rata 83.7, nilai tertinggi 90

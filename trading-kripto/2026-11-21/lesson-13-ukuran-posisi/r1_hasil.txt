@@ -1,0 +1,68 @@
+========================================================================
+L13 PUTARAN 1 — UKURAN POSISI  (data nyata Binance BTC/USDT H1)
+Periode data : 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (200 candle H1)
+Harga entry referensi (close candle terakhir): $58,309.26
+Rumus: Ukuran Posisi (BTC) = (Akun x %Risiko) / Jarak Stop
+       Nilai Notional = Ukuran Posisi x Harga Entry
+========================================================================
+
+Skenario 1: Akun $1,000 | Risiko 1.0% = $10.00 | Jarak stop $500
+  Ukuran posisi = $10.00 / $500 = 0.020000 BTC
+  Nilai notional = 0.020000 BTC x $58,309.26 = $1,166.19
+  Stop loss (long) = $57,809.26 | Notional = 116.62% dari akun
+
+Skenario 2: Akun $1,000 | Risiko 1.0% = $10.00 | Jarak stop $1,000
+  Ukuran posisi = $10.00 / $1,000 = 0.010000 BTC
+  Nilai notional = 0.010000 BTC x $58,309.26 = $583.09
+  Stop loss (long) = $57,309.26 | Notional = 58.31% dari akun
+
+Skenario 3: Akun $1,000 | Risiko 1.0% = $10.00 | Jarak stop $2,000
+  Ukuran posisi = $10.00 / $2,000 = 0.005000 BTC
+  Nilai notional = 0.005000 BTC x $58,309.26 = $291.55
+  Stop loss (long) = $56,309.26 | Notional = 29.15% dari akun
+
+Skenario 4: Akun $5,000 | Risiko 1.0% = $50.00 | Jarak stop $1,000
+  Ukuran posisi = $50.00 / $1,000 = 0.050000 BTC
+  Nilai notional = 0.050000 BTC x $58,309.26 = $2,915.46
+  Stop loss (long) = $57,309.26 | Notional = 58.31% dari akun
+
+Skenario 5: Akun $5,000 | Risiko 0.5% = $25.00 | Jarak stop $1,000
+  Ukuran posisi = $25.00 / $1,000 = 0.025000 BTC
+  Nilai notional = 0.025000 BTC x $58,309.26 = $1,457.73
+  Stop loss (long) = $57,309.26 | Notional = 29.15% dari akun
+
+========================================================================
+PERBANDINGAN: APA YANG TERJADI BILA JARAK STOP DIPERLEBAR?
+========================================================================
+Skenario 1 -> 2 -> 3: akun & risiko SAMA ($1.000, 1% = $10),
+jarak stop $500 -> $1.000 -> $2.000
+  Stop $   500: ukuran 0.020000 BTC (notional $1,166.19) | risiko tetap $10.00
+  Stop $ 1,000: ukuran 0.010000 BTC (notional $583.09) | risiko tetap $10.00
+  Stop $ 2,000: ukuran 0.005000 BTC (notional $291.55) | risiko tetap $10.00
+
+  Stop $500  -> $2.000 (4x lebih lebar): ukuran posisi 0.020000 -> 0.005000 BTC = mengecil 4.0x
+  Kesimpulan: stop lebih lebar => posisi LEBIH KECIL, risiko dolar TETAP $10. Stop lebar bukan berarti risiko lebih besar — asal ukuran posisi
+  dihitung ulang. Yang berubah: notional turun 4x, jadi pergerakan harga
+  yang sama (dalam $) berdampak lebih kecil pada akun.
+
+========================================================================
+VERIFIKASI: RISIKO DOLAR TETAP SAMA MESKI JARAK STOP BERUBAH?
+========================================================================
+  Skenario 1: 0.020000 BTC x stop $500 = $10.00 (= risiko $10.00) -> COCOK
+  Skenario 2: 0.010000 BTC x stop $1,000 = $10.00 (= risiko $10.00) -> COCOK
+  Skenario 3: 0.005000 BTC x stop $2,000 = $10.00 (= risiko $10.00) -> COCOK
+  TERBUKTI: risiko dolar tetap $10 pada ketiga jarak stop.
+
+========================================================================
+PERBANDINGAN LAIN (akun & % risiko):
+========================================================================
+  Skenario 2 vs 4: akun $1.000 -> $5.000 (risiko 1%, stop sama): ukuran 0.010000 -> 0.050000 BTC (5x, sebanding dengan akun).
+  Skenario 4 vs 5: risiko 1% -> 0,5% (akun $5.000, stop sama): ukuran 0.050000 -> 0.025000 BTC (setengahnya).
+
+KUIS PUTARAN 1 — verifikasi jawaban indeks 0:
+  Soal: Akun $1.000, risiko 1% ($10), entry $60.000, stop $59.000 (jarak $1.000).
+  Hitung: $10 / $1.000 = 0,01 BTC -> opsi indeks 0 '0,01 BTC' BENAR.
+  (Opsi lain: 0,1 / 1 / 10 BTC — semuanya 10x-1000x terlalu besar.)
+========================================================================
+Semua angka di atas dihitung skrip dari data nyata; bukan karangan.
+Paper trading saja — tanpa uang asli, tanpa API key, tanpa order.

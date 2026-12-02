@@ -1,0 +1,54 @@
+======================================================================
+L14 PUTARAN 2 — UJI RASIO KOHERENSI + PETA POSITIONAL W1/D1/H4
+======================================================================
+
+A. RASIO ANTAR-TIMEFRAME TIAP PETA (aturan materi: ideal 4-6x)
+----------------------------------------------------------------------
+  Scalping  M15/M5/M1: 15m->5m = 3x, 5m->1m = 5x  => TIDAK IDEAL
+  Day       H4/H1/M15: 4h->1h = 4x, 1h->15m = 4x  => KOHEREN (4-6x)
+  Swing     D1/H4/H1 : 1d->4h = 6x, 4h->1h = 4x  => KOHEREN (4-6x)
+  Positional W1/D1/H4: 1w->1d = 7x, 1d->4h = 6x  => TIDAK IDEAL
+
+  Catatan: M1 tidak ada datanya, jadi rasio M15->M5 = 3x (di bawah
+  ideal 4-6x) dan M5->M1 tidak bisa dihitung. Peta scalping tetap
+  dipakai dengan M5 sebagai TF terendah (lihat putaran 1).
+  W1->D1 = 7x, sedikit di atas 6x — masih dapat diterima untuk
+  positional karena W1 hanya dipakai sebagai bias mingguan.
+
+B. PETA POSITIONAL BARU — W1/D1/H4 (BTC/USDT)
+----------------------------------------------------------------------
+  1w  = BIAS      close 58,316.62 | EMA200 69,124.81 (DI BAWAH) | HH+HL (uptrend) | bias NETRAL-BEARISH  [EMA200 APROKSIMASI: 40 candle]
+      data terakhir: 2026-11-16 07:00 WIB, 40 candle
+  1d  = STRUKTUR  close 58,316.61 | EMA200 72,455.24 (DI BAWAH) | LH+LL (downtrend) | bias BEARISH  [EMA200 APROKSIMASI: 120 candle]
+      data terakhir: 2026-11-21 07:00 WIB, 120 candle
+  4h  = ENTRY     close 58,307.00 | EMA200 72,862.98 (DI BAWAH) | LH+LL (downtrend) | bias BEARISH
+      data terakhir: 2026-11-21 07:00 WIB, 200 candle
+
+  Perbandingan dengan putaran 1:
+  - Bias W1: NETRAL-BEARISH — harga jauh di bawah EMA 200 W1, TETAPI
+    struktur W1 masih HH+HL (swing high/low terakhir masih lebih
+    tinggi). Artinya rezim mingguan melemah (harga < EMA 200) namun
+    struktur mingguan belum patah ke LH+LL.
+  - Bias D1 putaran 1: BEARISH (LH+LL + harga < EMA 200). W1 TIDAK
+    membatalkan bias swing D1; W1 hanya lebih lambat — strukturnya
+    belum mengonfirmasi downtrend mingguan. Jika W1 kemudian membuat
+    LH+LL, konfirmasi bearish makin kuat; jika W1 kembali di atas
+    EMA 200 dengan HH+HL, barulah bias besar dipertanyakan.
+  - Pelajaran: TF yang lebih tinggi bergerak lebih lambat; jangan
+    memaksakan keselarasan penuh antar semua TF.
+
+C. KUIS REVIEW 2 (buatan mandiri dari materi L14 — bukan kuis Space)
+----------------------------------------------------------------------
+  Pertanyaan: Peta D1/H1/M15 dipakai untuk swing tanpa H4. Apa
+  masalah utamanya menurut materi?
+  Opsi 0: Tidak ada masalah, semua timeframe sama saja
+  Opsi 1: Rasio D1->H1 = 24x, H1 menampilkan banyak noise yang tidak
+          terlihat di D1 — perlu H4 sebagai jembatan
+  Opsi 2: M15 terlalu tinggi untuk dipakai di swing trading
+  Opsi 3: D1 terlalu rendah untuk menentukan bias
+  PENALARAN: materi L14 menulis persis contoh ini — jarak D1 ke H1
+  adalah 24x sehingga H1 penuh noise yang tak terlihat di D1, dan
+  menyarankan menambah H4 sebagai jembatan. Opsi 0 salah karena
+  rasio penting; opsi 2 salah karena M15 memang TF entry swing;
+  opsi 3 salah karena D1-lah TF bias swing.
+  => JAWABAN: indeks 1 — BENAR.

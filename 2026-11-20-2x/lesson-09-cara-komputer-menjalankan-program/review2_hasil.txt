@@ -1,0 +1,22 @@
+=== Program asli: (20 - 5) x 2 ===
+  alamat 0: fetch SIMPAN | decode: SIMPAN 20 ke HASIL | execute -> HASIL = 20
+  alamat 1: fetch KURANG | decode: KURANG 5 dari HASIL | execute -> HASIL = 15
+  alamat 2: fetch KALI | decode: KALI HASIL dengan 2 | execute -> HASIL = 30
+  alamat 3: fetch CETAK | decode: CETAK HASIL = 30 | execute -> HASIL = 30
+  alamat 4: fetch BERHENTI | decode: BERHENTI | execute -> HASIL = 30
+Hasil akhir: 30 (sesuai prediksi 30)
+
+=== Bug urutan: alamat 1 dan 2 ditukar (KALI dulu, baru KURANG) ===
+  alamat 0: fetch SIMPAN | decode: SIMPAN 20 ke HASIL | execute -> HASIL = 20
+  alamat 1: fetch KALI | decode: KALI HASIL dengan 2 | execute -> HASIL = 40
+  alamat 2: fetch KURANG | decode: KURANG 5 dari HASIL | execute -> HASIL = 35
+  alamat 3: fetch CETAK | decode: CETAK HASIL = 35 | execute -> HASIL = 35
+  alamat 4: fetch BERHENTI | decode: BERHENTI | execute -> HASIL = 35
+Hasil baru: 35 — (20 x 2) - 5 = 35, bukan 30!
+
+KUIS: menjalankan TAMBAH sebelum SIMPAN berarti menambah ke kotak yang belum diisi nilai awal —
+hasilnya salah atau tidak dapat diprediksi (indeks 1).
+
+KESIMPULAN: Urutan instruksi di memori menentukan hasil program karena CPU mengeksekusi
+instruksi satu per satu sesuai alamat dan setiap langkah memakai nilai terakhir di register/RAM.
+CPU tidak bisa menebak maksud programmer — ia hanya menjalankan apa yang tertulis, sesuai urutan.

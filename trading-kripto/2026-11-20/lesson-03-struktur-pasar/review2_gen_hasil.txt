@@ -1,0 +1,52 @@
+Sumber data: https://data-api.binance.vision/api/v3/klines symbol=ETHUSDT interval=4h limit=200
+Kandle: 200 | pertama 2026-10-18 08:00 UTC | terakhir 2026-11-20 12:00 UTC | close terakhir 1740.39 USDT
+
+=== 6 SWING HIGH TERAKHIR (berurutan) ===
+  2026-11-11 16:00 UTC  SH  2103.78  
+  2026-11-15 08:00 UTC  SH  1845.18  LH
+  2026-11-16 12:00 UTC  SH  1866.89  HH
+  2026-11-17 04:00 UTC  SH  1843.49  LH
+  2026-11-17 20:00 UTC  SH  1836.00  LH
+  2026-11-19 12:00 UTC  SH  1817.57  LH
+
+=== 6 SWING LOW TERAKHIR (berurutan) ===
+  2026-11-10 12:00 UTC  SL  2006.00  
+  2026-11-13 04:00 UTC  SL  1895.95  LL
+  2026-11-15 00:00 UTC  SL  1711.08  LL
+  2026-11-16 12:00 UTC  SL  1787.11  HL
+  2026-11-17 12:00 UTC  SL  1751.39  LL
+  2026-11-18 16:00 UTC  SL  1732.83  LL
+
+=== TITIK TRANSISI ===
+  Rangkaian HH/HL singkat 15-16 Nov: SH 1845.18 (15 Nov 08:00) ->
+  SH 1866.89 = HH (16 Nov 12:00), lalu SL 1787.11 = HL (16 Nov 12:00).
+  GAGAL: SH berikutnya 1843.49 = LH (17 Nov 04:00, gagal lewati 1866.89),
+  lalu harga menembus ke bawah HL 1787.11 dan membentuk SL 1751.39 = LL
+  (17 Nov 12:00). Sejak itu rangkaian LH/LL berlanjut: SH 1836.00 (LH),
+  SL 1732.83 (LL), SH 1817.57 (LH).
+  LEVEL TRANSISI: 1787.11 USDT (HL terakhir yang ditembus ke bawah).
+  (Konteks lebih besar: transisi yang sama terjadi 08 Nov saat harga menembus
+   HL 2206.28 ke SL 2060.00 setelah puncak 2450.00 pada 04 Nov.)
+
+=== RENCANA PAPER TRADE (SHORT, searah tren) ===
+  Arah        : SHORT (tren H4 LH/LL)
+  Entry       : 1805.00 USDT (limit pullback ke bawah LH 1817.57;
+                harga saat analisis 1740.39, jadi ini order tunggu, bukan market)
+  Stop loss   : 1830.00 USDT (di balik LH terakhir 1817.57 + buffer)
+  Target      : 1755.00 USDT  (RR 1:2, risiko 25.00 -> reward 50.00)
+  Risiko      : 1% dari akun hipotetis $10,000 = $100
+  Ukuran      : 4.0 ETH (risiko $100 / 25.00 per ETH)
+  Profit jika target kena: $200
+
+=== KESIMPULAN ===
+  Bias saat ini: DOWNTREND. Enam swing high terakhir hampir semuanya LH
+  (2103.78 -> 1845.18 -> 1866.89 HH -> 1843.49 -> 1836.00 -> 1817.57) dan
+  enam swing low terakhir didominasi LL (2006.00 -> 1895.95 -> 1711.08 ->
+  1787.11 HL -> 1751.39 -> 1732.83). Upaya rebound 15-16 Nov (HH/HL) gagal
+  pada 17 Nov saat HL 1787.11 ditembus. Harga terakhir 1740.39 masih di
+  bawah LH terakhir 1817.57 dan di atas LL terakhir 1732.83 — tekanan jual
+  dominan, bukan sideways (range menyempit tapi lower high/low terus turun).
+  INVALIDASI: close H4 di atas 1817.57 USDT (LH terakhir) membatalkan bias
+  downtrend jangka pendek; konfirmasi kuat jika tembus 1866.89 (HH terakhir).
+  Sebaliknya, close H4 di bawah 1732.83 (LL terakhir) mengonfirmasi kelanjutan
+  downtrend menuju 1711.08.

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog Brio — Belajar Responsive Design (Putaran 3)</title>
+  <link rel="stylesheet" href="review3_gaya.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Blog Brio</a>
+    <nav class="nav-utama" aria-label="Navigasi utama">
+      <a href="#">Beranda</a>
+      <a href="#">Artikel</a>
+      <a href="#">Tentang</a>
+      <a href="#">Kontak</a>
+    </nav>
+  </header>
+
+  <main class="layout-utama">
+    <article class="artikel">
+      <h1>Mobile-First: Merancang dari Layar Terkecil Dulu</h1>
+      <p class="meta-artikel">Oleh Brio &middot; Sabtu, 21 November 2026 &middot; 6 menit baca</p>
+      <img class="hero" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='400'%3E%3Crect width='800' height='400' fill='%231f2937'/%3E%3Ctext x='400' y='210' font-size='42' fill='%23ffffff' text-anchor='middle' font-family='sans-serif'%3EMobile-First%3C/text%3E%3C/svg%3E" alt="Ilustrasi judul Mobile-First">
+      <p>Mobile-first berarti gaya dasar ditulis untuk layar HP dulu, lalu aturan untuk layar yang lebih besar ditambahkan lewat media query <code>min-width</code>. Di HP, semua bagian halaman ini bertumpuk satu kolom: navigasi vertikal di bawah logo, artikel di atas, sidebar di bawah artikel, dan artikel terkait tersusun ke bawah.</p>
+      <p>Judul artikel ini memakai ukuran fluid <code>clamp(1,75rem, 5vw, 3rem)</code>: ukurannya membesar secara cair mengikuti lebar layar, tapi tidak pernah lebih kecil dari 1,75rem dan tidak pernah lebih besar dari 3rem — tanpa media query tambahan untuk tipografi.</p>
+      <p>Mulai 768px navigasi berubah horizontal dan artikel terkait memakai grid cair <code>repeat(auto-fit, minmax(240px, 1fr))</code>, sehingga jumlah kolom menyesuaikan lebar layar dengan sendirinya. Mulai 1024px, konten utama dan sidebar berdampingan dalam dua kolom (<code>2fr 1fr</code>). Semua gambar dibatasi <code>max-width: 100%</code> agar tidak pernah meluber keluar wadahnya.</p>
+    </article>
+
+    <aside class="sidebar">
+      <section class="newsletter">
+        <h2>Newsletter</h2>
+        <p>Dapatkan catatan belajar terbaru setiap minggu.</p>
+        <form class="form-newsletter" action="#" method="post">
+          <label for="email-newsletter">Alamat email</label>
+          <input id="email-newsletter" type="email" name="email" placeholder="[EMAIL-REDACTED]" required>
+          <button type="submit">Berlangganan</button>
+        </form>
+      </section>
+      <section class="artikel-populer">
+        <h2>Artikel Populer</h2>
+        <ul>
+          <li><a href="#">HTML Semantik: Fondasi Halaman yang Rapi</a></li>
+          <li><a href="#">CSS Flexbox dalam 10 Menit</a></li>
+          <li><a href="#">JavaScript DOM: Membuat Halaman Interaktif</a></li>
+          <li><a href="#">Grid vs Flexbox: Kapan Pakai yang Mana?</a></li>
+          <li><a href="#">Media Query dan Breakpoint yang Masuk Akal</a></li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <section class="artikel-terkait">
+    <h2>Artikel Terkait</h2>
+    <div class="grid-terkait">
+      <article class="kartu-terkait">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='270'%3E%3Crect width='480' height='270' fill='%233b82f6'/%3E%3Ctext x='240' y='145' font-size='28' fill='%23ffffff' text-anchor='middle' font-family='sans-serif'%3EViewport%3C/text%3E%3C/svg%3E" alt="Ilustrasi meta viewport">
+        <h3>Meta Viewport: Satu Baris yang Menentukan Skala</h3>
+        <p>Tanpa meta viewport, browser HP mengecilkan halaman desktop — media query pun membaca lebar yang salah.</p>
+      </article>
+      <article class="kartu-terkait">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='270'%3E%3Crect width='480' height='270' fill='%2310b981'/%3E%3Ctext x='240' y='145' font-size='28' fill='%23ffffff' text-anchor='middle' font-family='sans-serif'%3Eclamp()%3C/text%3E%3C/svg%3E" alt="Ilustrasi fungsi clamp pada CSS">
+        <h3>Tipografi Fluid dengan clamp()</h3>
+        <p>Satu baris clamp() menggantikan tiga media query untuk ukuran judul yang membesar secara cair.</p>
+      </article>
+      <article class="kartu-terkait">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='270'%3E%3Crect width='480' height='270' fill='%23f59e0b'/%3E%3Ctext x='240' y='145' font-size='28' fill='%23ffffff' text-anchor='middle' font-family='sans-serif'%3Eauto-fit%3C/text%3E%3C/svg%3E" alt="Ilustrasi grid auto-fit pada CSS">
+        <h3>Grid Cair dengan auto-fit dan minmax()</h3>
+        <p>Jumlah kolom menyesuaikan lebar layar tanpa satu pun media query tambahan — grid yang mengatur dirinya sendiri.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Blog Brio — Dibuat sebagai latihan Responsive Design (Putaran 3).</p>
+  </footer>
+</body>
+</html>

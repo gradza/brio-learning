@@ -1,0 +1,10 @@
+test_batas_harian (review2_parkir.TestParkir.test_batas_harian) ... ok
+test_jam_berikut (review2_parkir.TestParkir.test_jam_berikut) ... ok
+test_jam_pertama (review2_parkir.TestParkir.test_jam_pertama) ... ok
+test_member (review2_parkir.TestParkir.test_member) ... ok
+test_tidak_valid (review2_parkir.TestParkir.test_tidak_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

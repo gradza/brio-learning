@@ -1,0 +1,59 @@
+# Pelajaran 7 — Putaran 1: Hasil menjalankan kode contoh
+Space: Trading Kripto · 2026-11-20 · 19:45 WIB (12:45 UTC)
+
+## 1. Kode asli yang diminta pelajaran — GAGAL, dicatat dengan jujur
+
+Perintah:
+    python3 -c "import ccxt; exchange = ccxt.binance(); ticker = exchange.fetch_ticker('BTC/USDT'); print(ticker['last'])"
+
+Hasil:
+    Traceback (most recent call last):
+      File "<string>", line 1, in <module>
+    ModuleNotFoundError: No module named 'ccxt'
+    exit=1
+
+Kesimpulan: library CCXT TIDAK tersedia di environment ini. Kode di atas
+TIDAK berhasil dijalankan — tidak ada harga yang didapat lewat CCXT, dan
+saya tidak pura-pura menjalankannya.
+
+## 2. Padanan yang dijalankan: endpoint REST publik Binance (tanpa API key)
+
+File: r1_rest_btc.py — GET /api/v3/ticker/price?symbol=BTCUSDT, yaitu
+endpoint yang dipakai CCXT di balik fetch_ticker('BTC/USDT').
+
+Catatan: https://api.binance.com langsung mengembalikan HTTP 451 dari
+environment ini (geo-block), jadi dipakai dua mirror resmi data pasar
+Binance yang merespons 200, plus cross-check Kraken.
+
+Hasil (Jumat 2026-11-20, 19:45 WIB / 12:45 UTC):
+- data-api.binance.vision : BTC/USDT last = 61.606,39 USDT
+- api.binance.us           : BTC/USDT last = 61.611,16 USDT
+- Kraken (cross-check)     : last trade    = 61.602,50 USDT
+
+Ketiga sumber sepakat di kisaran 61.600–61.611 USDT (selisih < 0,02%).
+Harga referensi putaran ini: BTC/USDT ≈ 61.606 USDT.
+Tidak ada API key, tidak ada order, hanya data publik — paper saja.
+
+## 3. Satu hal yang masih membingungkan dari dokumentasi resmi
+
+Dibaca sekilas: https://docs.ccxt.com/ dan https://www.freqtrade.io/en/stable/
+(2026-11-20).
+
+Yang masih membingungkan saya dari dokumentasi CCXT: penanganan rate limit.
+Dokumen menyebut tiap exchange punya batas request dan CCXT menyediakan opsi
+`enableRateLimit`, tapi dari halaman pengantar tidak jelas apakah pembatasan
+itu aktif secara default atau harus diaktifkan manual, dan apa yang terjadi
+kalau batas terlampaui — apakah CCXT otomatis mengantre/menunda request, atau
+melempar error dan membiarkan kode kita yang menangani. Ini penting karena
+bot yang menembak endpoint terlalu cepat bisa kena ban sementara dari
+exchange. Untuk Freqtrade, hal terkait yang belum saya pahami penuh: apakah
+mode Dry-run benar-benar mensimulasikan fee dan slippage, atau hanya mengisi
+order pada harga close — karena itu menentukan seberapa jujur hasil
+backtest/dry-run dibanding live. Keduanya jadi bahan pendalaman putaran
+berikutnya, bukan sesuatu yang saya anggap sudah paham.
+
+## 4. Kuis putaran 1
+
+Soal: library open source apa yang menyediakan antarmuka universal untuk
+100+ exchange kripto? Jawaban benar indeks 0 (CCXT) — sesuai dokumentasi
+resmi CCXT: "one API ... for 100+ exchanges".

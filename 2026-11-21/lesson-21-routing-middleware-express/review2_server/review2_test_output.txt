@@ -1,0 +1,58 @@
+== 1. GET /buku tanpa header (publik, harus 200) ==
+[{"id":1,"judul":"Belajar JavaScript","harga":85000},{"id":2,"judul":"Python untuk Pemula","harga":75000},{"id":3,"judul":"Algoritma dan Struktur Data","harga":120000}]
+HTTP 200
+== 2. GET /buku?search=python (filter judul, harus 200, 1 hasil) ==
+[{"id":2,"judul":"Python untuk Pemula","harga":75000}]
+HTTP 200
+== 3. POST /buku tanpa x-role (harus 403) ==
+{"error":"Forbidden: hanya admin yang boleh mengubah data buku (header x-role: admin wajib)"}
+HTTP 403
+== 4. POST /buku admin, harga -500 (harus 400) ==
+{"error":"Validasi gagal: field 'harga' wajib berupa number lebih dari 0"}
+HTTP 400
+== 5. GET /buku/abc (id bukan angka, harus 400) ==
+{"error":"Validasi gagal: id harus berupa angka bulat positif"}
+HTTP 400
+== 6. GET /buku/999 (tidak ada, harus 404) ==
+{"error":"Buku tidak ditemukan"}
+HTTP 404
+== 7. POST /buku valid + admin (harus 201) ==
+{"id":4,"judul":"Clean Code","harga":150000}
+HTTP 201
+== 8. GET /buku/4 (buku baru, harus 200) ==
+{"id":4,"judul":"Clean Code","harga":150000}
+HTTP 200
+== 9. PUT /buku/4 tanpa x-role (harus 403) ==
+{"error":"Forbidden: hanya admin yang boleh mengubah data buku (header x-role: admin wajib)"}
+HTTP 403
+== 10. PUT /buku/4 admin + valid (harus 200) ==
+{"id":4,"judul":"Clean Code Edisi 2","harga":160000}
+HTTP 200
+== 11. DELETE /buku/4 tanpa x-role (harus 403) ==
+{"error":"Forbidden: hanya admin yang boleh mengubah data buku (header x-role: admin wajib)"}
+HTTP 403
+== 12. DELETE /buku/4 admin (harus 204) ==
+
+HTTP 204
+== 13. GET /buku/4 setelah dihapus (harus 404) ==
+{"error":"Buku tidak ditemukan"}
+HTTP 404
+== 14. GET /route-tidak-ada (middleware 404, harus 404) ==
+{"error":"Route tidak ditemukan"}
+HTTP 404
+== LOG SERVER (harus menampilkan durasi tiap request) ==
+[2026-11-21T03:31:53.589Z] GET /buku -> 200 (6ms)
+[2026-11-21T03:31:59.693Z] GET /buku -> 200 (1ms)
+[2026-11-21T03:31:59.702Z] GET /buku?search=python -> 200 (1ms)
+[2026-11-21T03:31:59.718Z] POST /buku -> 403 (9ms)
+[2026-11-21T03:31:59.727Z] POST /buku -> 400 (1ms)
+[2026-11-21T03:31:59.734Z] GET /buku/abc -> 400 (1ms)
+[2026-11-21T03:31:59.742Z] GET /buku/999 -> 404 (1ms)
+[2026-11-21T03:31:59.750Z] POST /buku -> 201 (1ms)
+[2026-11-21T03:31:59.757Z] GET /buku/4 -> 200 (0ms)
+[2026-11-21T03:31:59.765Z] PUT /buku/4 -> 403 (1ms)
+[2026-11-21T03:31:59.773Z] PUT /buku/4 -> 200 (1ms)
+[2026-11-21T03:31:59.780Z] DELETE /buku/4 -> 403 (1ms)
+[2026-11-21T03:31:59.787Z] DELETE /buku/4 -> 204 (0ms)
+[2026-11-21T03:31:59.795Z] GET /buku/4 -> 404 (1ms)
+[2026-11-21T03:31:59.802Z] GET /route-tidak-ada -> 404 (0ms)

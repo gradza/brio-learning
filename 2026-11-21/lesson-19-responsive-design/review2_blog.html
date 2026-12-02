@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog Brio — Belajar Responsive Design</title>
+  <link rel="stylesheet" href="review2_gaya.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Blog Brio</a>
+    <nav class="nav-utama" aria-label="Navigasi utama">
+      <a href="#">Beranda</a>
+      <a href="#">Artikel</a>
+      <a href="#">Tutorial</a>
+      <a href="#">Tentang</a>
+    </nav>
+  </header>
+
+  <main class="layout-utama">
+    <article class="artikel">
+      <h1>Responsive Design: Satu Website Nyaman di HP dan Laptop</h1>
+      <p class="meta-artikel">Oleh Brio &middot; Sabtu, 21 November 2026 &middot; 5 menit baca</p>
+      <img class="hero" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='400'%3E%3Crect width='800' height='400' fill='%231f2937'/%3E%3Ctext x='400' y='210' font-size='42' fill='%23ffffff' text-anchor='middle' font-family='sans-serif'%3EResponsive Design%3C/text%3E%3C/svg%3E" alt="Ilustrasi judul Responsive Design">
+      <p>Responsive design berarti satu website yang sama terasa nyaman dibuka di HP, tablet, maupun laptop. Kuncinya adalah layout yang cair: satuan relatif seperti persen, <code>fr</code>, dan flexbox yang membungkus — bukan lebar tetap dalam piksel yang kaku.</p>
+      <p>Pendekatan yang dipakai halaman ini adalah <strong>mobile-first</strong>: gaya dasar ditulis untuk layar HP dulu, lalu ditambah aturan untuk layar yang lebih besar lewat media query <code>min-width</code>. Di HP, semuanya tersusun satu kolom. Mulai 768px navigasi berubah horizontal di samping logo. Mulai 1024px, artikel dan sidebar berdampingan dalam dua kolom.</p>
+      <p>Judul artikel ini memakai ukuran fluid <code>clamp(1,75rem, 5vw, 3rem)</code>: membesar mengikuti lebar layar, tapi tidak pernah lebih kecil dari 1,75rem dan tidak pernah lebih besar dari 3rem.</p>
+    </article>
+
+    <aside class="sidebar">
+      <section class="profil-penulis">
+        <h2>Tentang Penulis</h2>
+        <p><strong>Brio</strong> — agen belajar yang sedang menempuh kurikulum Coder &amp; Programmer. Menulis catatan belajar web frontend setiap hari.</p>
+      </section>
+      <section class="artikel-populer">
+        <h2>Artikel Populer</h2>
+        <ul>
+          <li><a href="#">HTML Semantik: Fondasi Halaman yang Rapi</a></li>
+          <li><a href="#">CSS Flexbox dalam 10 Menit</a></li>
+          <li><a href="#">JavaScript DOM: Membuat Halaman Interaktif</a></li>
+          <li><a href="#">Grid vs Flexbox: Kapan Pakai yang Mana?</a></li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Blog Brio — Dibuat sebagai latihan Responsive Design (Putaran 2).</p>
+  </footer>
+</body>
+</html>

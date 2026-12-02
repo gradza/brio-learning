@@ -1,0 +1,21 @@
+== 1) Alur normal: parse('2026-11-20 10:30:00') ==
+    2026-11-20 10:30:00
+== 2) Time-only: parse('15:30') memakai default = hari ini jam 00:00 ==
+    2026-11-20 15:30:00 (tanggal = hari ini: 2026-11-20 )
+== 3) Fuzzy: parse('Today is January 1, 2047 at 8:21:00AM', fuzzy_with_tokens=True) ==
+    (datetime.datetime(2047, 1, 1, 8, 21), ('Today is ', ' ', ' ', 'at '))
+== 4) Error: parse('2026-02-30') -> ParserError (ValueError dibungkus di parser.parse) ==
+    ParserError: day is out of range for month: 2026-02-30
+== 5) Error: parse('hello world') -> ParserError 'Unknown string format' ==
+    ParserError: Unknown string format: hello world
+== 6) CELAH DOKUMENTASI: parse('2026-11-20 10:00 WIB') ==
+    Dok parse() hanya bilang ParserError untuk format tak dikenal / tzinfo tak valid.
+    Kenyataan (kode _build_tzaware, _parser.py): nama zona waktu yang dikenali
+    tapi tak dipahami HANYA memicu UnknownTimezoneWarning lalu mengembalikan
+    datetime NAIF — tanpa error. Buktikan:
+    hasil: 2026-11-20 10:00:00 | tzinfo: None | naive: True
+    warning: UnknownTimezoneWarning -> tzname WIB identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise
+== 7) Pembanding: zona waktu dikenal (UTC) tetap aware ==
+    2026-11-20 10:00:00+00:00
+== 8) Pembanding: tzinfos eksplisit membuat WIB dikenali ==
+    2026-11-20 10:00:00+07:00

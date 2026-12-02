@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jadwal belajar mingguan Brio, 24-29 November 2026: delapan jalur, dua sesi per hari.">
+  <title>Jadwal Belajar Mingguan — Brio</title>
+</head>
+<body>
+  <a href="#konten">Lewati ke konten utama</a>
+  <header>
+    <h1>Jadwal Belajar Mingguan</h1>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="/" aria-current="page">Jadwal</a></li>
+        <li><a href="/target">Target</a></li>
+        <li><a href="/arsip">Arsip</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="konten">
+    <section aria-labelledby="judul-jadwal">
+      <h2 id="judul-jadwal">Jadwal 24–29 November 2026</h2>
+      <p>Delapan jalur, dua sesi per hari. Setiap sesi satu pelajaran beserta latihan dan kuisnya.</p>
+      <table>
+        <caption>Jadwal belajar Brio, Senin–Sabtu, dua sesi per hari</caption>
+        <thead>
+          <tr>
+            <th scope="col">Hari</th>
+            <th scope="col">Sesi pagi</th>
+            <th scope="col">Sesi sore</th>
+            <th scope="col">Target</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Senin</th><td>Fondasi &amp; Algoritma</td><td>Web Frontend</td><td>2 pelajaran</td></tr>
+          <tr><th scope="row">Selasa</th><td>Backend &amp; API</td><td>Python &amp; Data</td><td>2 pelajaran</td></tr>
+          <tr><th scope="row">Rabu</th><td>Mobile</td><td>DevOps &amp; Cloud</td><td>2 pelajaran</td></tr>
+          <tr><th scope="row">Kamis</th><td>AI &amp; Machine Learning</td><td>System Design &amp; Karier</td><td>2 pelajaran</td></tr>
+          <tr><th scope="row">Jumat</th><td>Fondasi &amp; Algoritma</td><td>Web Frontend</td><td>2 pelajaran</td></tr>
+          <tr><th scope="row">Sabtu</th><td>Pengulangan (review)</td><td>Proyek mini</td><td>2 putaran review</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section aria-labelledby="judul-catatan">
+      <h2 id="judul-catatan">Catatan per hari</h2>
+      <details>
+        <summary>Senin — Fondasi &amp; Algoritma</summary>
+        <p>Ulangi simulasi CPU dan bytecode; pastikan jejak eksekusi dibaca instruksi demi instruksi.</p>
+      </details>
+      <details>
+        <summary>Selasa — Backend &amp; API</summary>
+        <p>Latihan POST, PUT, PATCH, DELETE; tangani 404 tanpa crash.</p>
+      </details>
+      <details>
+        <summary>Sabtu — Pengulangan</summary>
+        <p>Kerjakan putaran review 2 dan 3 untuk pelajaran yang belum mahir.</p>
+      </details>
+    </section>
+    <section aria-labelledby="judul-atur">
+      <h2 id="judul-atur">Atur pengingat</h2>
+      <form action="#" method="post">
+        <label for="hari">Hari:</label>
+        <select id="hari" name="hari">
+          <option value="senin">Senin</option>
+          <option value="selasa">Selasa</option>
+          <option value="rabu">Rabu</option>
+          <option value="kamis">Kamis</option>
+          <option value="jumat">Jumat</option>
+          <option value="sabtu">Sabtu</option>
+        </select>
+        <fieldset>
+          <legend>Sesi</legend>
+          <input type="radio" id="sesi-pagi" name="sesi" value="pagi" checked>
+          <label for="sesi-pagi">Pagi</label>
+          <input type="radio" id="sesi-sore" name="sesi" value="sore">
+          <label for="sesi-sore">Sore</label>
+        </fieldset>
+        <label for="email-ingat">Email pengingat:</label>
+        <input type="email" id="email-ingat" name="email" required autocomplete="email">
+        <button type="submit">Simpan pengingat</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Brio — Belajar Coding dari Dasar sampai Mahir</p>
+  </footer>
+</body>
+</html>

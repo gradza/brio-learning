@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Kopi Melatix — Flexbox &amp; Grid</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: sans-serif; line-height: 1.5; }
+
+    /* Flexbox: header berisi logo dan menu */
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 24px;
+      background: #2b2118;
+      color: #fff;
+    }
+    .logo { font-size: 1.25rem; font-weight: bold; }
+    .menu {
+      display: flex;
+      gap: 16px;
+      list-style: none;
+    }
+    .menu a { color: #fff; text-decoration: none; }
+
+    main { padding: 24px; }
+    main h1 { margin-bottom: 16px; }
+
+    /* Grid: 6 kartu produk, 3 kolom di layar lebar */
+    .produk-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .kartu {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .kartu h2 { font-size: 1.1rem; }
+    .harga { font-weight: bold; color: #8a5a2b; }
+    .kartu button {
+      padding: 8px 12px;
+      background: #8a5a2b;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    /* Layar sempit: kartu menjadi 2 kolom */
+    @media (max-width: 640px) {
+      .produk-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Kopi Melatix</div>
+    <nav>
+      <ul class="menu">
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Tentang</a></li>
+        <li><a href="#">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Menu Kopi Pilihan</h1>
+    <div class="produk-grid">
+      <article class="kartu">
+        <h2>Espresso Klasik</h2>
+        <p class="harga">Rp18.000</p>
+        <button type="button">Beli</button>
+      </article>
+      <article class="kartu">
+        <h2>Americano Panas</h2>
+        <p class="harga">Rp20.000</p>
+        <button type="button">Beli</button>
+      </article>
+      <article class="kartu">
+        <h2>Caffè Latte</h2>
+        <p class="harga">Rp25.000</p>
+        <button type="button">Beli</button>
+      </article>
+      <article class="kartu">
+        <h2>Cappuccino</h2>
+        <p class="harga">Rp25.000</p>
+        <button type="button">Beli</button>
+      </article>
+      <article class="kartu">
+        <h2>Mocha Cokelat</h2>
+        <p class="harga">Rp28.000</p>
+        <button type="button">Beli</button>
+      </article>
+      <article class="kartu">
+        <h2>Es Kopi Gula Aren</h2>
+        <p class="harga">Rp22.000</p>
+        <button type="button">Beli</button>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

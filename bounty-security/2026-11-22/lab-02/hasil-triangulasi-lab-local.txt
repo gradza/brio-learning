@@ -1,0 +1,67 @@
+TRIANGULASI 3 SUMBER — lab.local (Ronde 2, 22 Nov 2026)
+Domain lab milik sendiri; TIDAK ADA trafik ke target mana pun.
+======================================================================
+[crt.sh SIMULASI] 7 baris sertifikat -> 5 subdomain: api.lab.local, cdn-dangling.lab.local, legacy-x7q9.lab.local, staging-old.lab.local, www.lab.local
+[DNS lokal] zona: 6 record; hosts-lab.local: 5 entri A
+[DNS lokal] hosts vs zona konsisten: YA
+[KONTROL] getaddrinfo sistem atas nama ngawur tidak-ada-xyz123.lab.local -> ['198.18.93.67']
+          (IP sintetis = stub sandbox menjawab semua nama; hasil ini DIABAIKAN — lihat ronde 1 §4.3)
+[wordlist] 16 kata dicoba (lokal saja) -> 4 resolve: api.lab.local, blog.lab.local, dev.lab.local, www.lab.local
+
+TABEL PERBANDINGAN 3 SUMBER (8 subdomain lab)
+----------------------------------------------------------------------
+subdomain                crt.sh  DNS    wordlist  sumber
+----------------------------------------------------------------------
+www.lab.local            YA      YA     YA        3/3
+api.lab.local            YA      YA     YA        3/3
+dev.lab.local            -       YA     YA        2/3
+blog.lab.local           -       YA     YA        2/3
+internal-db.lab.local    -       YA     -         1/3
+cdn-dangling.lab.local   YA      YA     -         2/3
+staging-old.lab.local    YA      -      -         1/3
+legacy-x7q9.lab.local    YA      -      -         1/3
+----------------------------------------------------------------------
+Total universe : 8 subdomain
+crt.sh         : 5 (62%)
+DNS (A/CNAME)  : 6 (75%)
+wordlist       : 4 (50%)
+Ketiga sumber  : 2 -> www.lab.local, api.lab.local
+Hanya crt.sh   : 2 -> staging-old.lab.local, legacy-x7q9.lab.local
+Hanya DNS      : 1 -> internal-db.lab.local
+
+SUBDOMAIN YANG TERLEWAT WORDLIST (4/8 = 50%):
+  - internal-db.lab.local: tidak ada di wordlist — kata majemuk 'internal-db' bukan kata umum; wordlist 16 kata hanya punya kata tunggal (dev, api, blog, ...).
+  - cdn-dangling.lab.local: tidak ada di wordlist — kata majemuk ber-hyphen 'cdn-dangling'; penebak kata tunggal tidak akan pernah menebaknya.
+  - staging-old.lab.local: tidak ada di wordlist — 'staging' ADA, tapi 'staging-old' (ber-hyphen) tidak; wordlist tidak mengenal varian sufiks.
+  - legacy-x7q9.lab.local: tidak ada di wordlist — pola acak 'x7q9'; TIDAK ADA wordlist yang berisi nama acak. Hanya CT log (atau kebocoran lain) yang bisa menemukannya.
+
+DETAIL DNS PER NAMA (A / CNAME / NXDOMAIN):
+  - www.lab.local: A 127.0.0.1
+  - api.lab.local: A 127.0.0.1
+  - dev.lab.local: A 127.0.0.1
+  - blog.lab.local: A 127.0.0.1
+  - internal-db.lab.local: A 127.0.0.1
+  - cdn-dangling.lab.local: CNAME brio-lab-deleted-9f3a2.github.io. -> target DINYATAKAN mati (simulasi, tidak pernah di-resolve ke internet)
+  - staging-old.lab.local: NXDOMAIN (tidak ada record di zona lokal)
+  - legacy-x7q9.lab.local: NXDOMAIN (tidak ada record di zona lokal)
+
+3 PRIORITAS PALING BERISIKO (di dunia nyata — di lab ini hanya
+dicatat, TIDAK diuji aktif karena ini lab lokal simulasi):
+  1. cdn-dangling.lab.local — CNAME dangling ke layanan pihak
+     ketiga yang sudah dihapus (brio-lab-deleted-9f3a2.github.io)
+     + sertifikat kedaluwarsa 2025-06-01: pola klasik subdomain
+     takeover; verifikasi pasif dulu apakah layanan itu masih
+     bisa diklaim, dan hanya di dalam scope program resmi.
+  2. staging-old.lab.local — hanya ada di crt.sh (sertifikat
+     2016-2018, kedaluwarsa), kini NXDOMAIN, tidak ada di
+     wordlist: staging yang terlupakan; pernah aktif, bisa hidup
+     lagi bila DNS dihidupkan ulang; butuh verifikasi pasif
+     (riwayat sertifikat, CNAME lama, jejak arsip).
+  3. legacy-x7q9.lab.local — hanya ada di crt.sh (sertifikat
+     2018-2019, kedaluwarsa), kini NXDOMAIN, pola acak yang
+     TIDAK MUNGKIN ditemukan wordlist: bukti buta wordlist;
+     verifikasi pasif yang sama seperti #2 sebelum apa pun.
+  (Peringkat 4: internal-db.lab.local — A aktif, namanya
+   membocorkan peran 'db', tidak ada di crt.sh maupun wordlist;
+   kalah prioritas dari ketiganya karena tidak ada sinyal
+   takeover/kedaluwarsa — tapi tetap dicatat sebagai paparan.)

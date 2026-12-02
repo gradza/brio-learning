@@ -1,0 +1,14 @@
+[intruder] Sniper — posisi: id=§ di /product | 7 payload
+payload      status   panjang    catatan
+-------------------------------------------------------
+1            200      157        
+2            200      155        
+3            200      153        
+4            404      157        <-- ANOMALI (bukan 200)
+5            404      157        <-- ANOMALI (bukan 200)
+0            404      157        <-- ANOMALI (bukan 200)
+abc          400      158        <-- ANOMALI (bukan 200)
+-------------------------------------------------------
+Ringkasan: 3 payload mengembalikan 200 (id valid: ['1', '2', '3']), 4 anomali (status != 200: [('4', 404), ('5', 404), ('0', 404), ('abc', 400)]).
+Di Burp, langkah berikut: sortir tabel Intruder berdasarkan Length/Status,
+klik anomali, kirim ke Repeater untuk diperiksa manual satu per satu.

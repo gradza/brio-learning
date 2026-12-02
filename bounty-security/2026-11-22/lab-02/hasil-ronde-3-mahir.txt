@@ -1,0 +1,84 @@
+RONDE 3 (MAHIR) — PERBANDINGAN 3 METODE + DETEKSI WILDCARD
+Domain lab milik sendiri: lab.local. 22 Nov 2026 ~10:50 WIB.
+========================================================================
+
+(1) HIPOTESIS PRA-REGISTRASI (sebelum run)
+  crtsh    : api, cdn-dangling, legacy-x7q9, staging-old, www
+  dns      : api, blog, cdn-dangling, dev, internal-db, www
+  wordlist : api, blog, dev, www
+  nxdomain : legacy-x7q9, staging-old
+  wildcard : nama acak xjksdhf92ks-lab.local diprediksi NXDOMAIN di zona, tapi resolve di resolver sistem.
+
+(2a) crt.sh PASIF — example.com (CT log publik)
+  ronde 1           : 85 entri
+  ronde 2 re-query  : 81 entri
+  ronde 3 re-query  : 85 entri
+  Ronde 3 = 85 entri, 28.454 byte, md5 IDENTIK dengan ronde 1 (575f77345949da34772f0586c3c1d181).
+  -> Anomali ronde 2 (81 entri, emudhra-lab hilang) adalah TRANSIEN, bukan penghapusan permanen. emudhra-lab KEMBALI.
+  Hasil parsing tetap: 85 baris -> 12 nama mentah -> 7 hostname -> 6 subdomain (www, dev, m, products, support, emudhra-lab) + apex. Status hidup/mati TIDAK bisa diputuskan dari VM ini (resolver stub).
+
+(2b) crt.sh lab.local (SIMULASI, 7 baris) -> 5 subdomain: api.lab.local, cdn-dangling.lab.local, legacy-x7q9.lab.local, staging-old.lab.local, www.lab.local
+  Verifikasi tiap nama di ZONA LOKAL (A / CNAME / NXDOMAIN):
+    www.lab.local            A      127.0.0.1
+    api.lab.local            A      127.0.0.1
+    dev.lab.local            A      127.0.0.1
+    blog.lab.local           A      127.0.0.1
+    internal-db.lab.local    A      127.0.0.1
+    cdn-dangling.lab.local   CNAME  brio-lab-deleted-9f3a2.github.io.
+    staging-old.lab.local    NXDOMAIN (tanpa record di zona)
+    legacy-x7q9.lab.local    NXDOMAIN (tanpa record di zona)
+
+(3) UJI WILDCARD — 3 nama acak (SEBELUM menyimpulkan apa pun)
+  xjksdhf92ks-lab.local        zona=NXDOMAIN  sistem=['198.18.93.83']
+  qqqqwwww9999-lab.local       zona=NXDOMAIN  sistem=['198.18.93.84']
+  tidak-ada-xyz123.lab.local   zona=NXDOMAIN  sistem=['198.18.93.67']
+  KESIMPULAN UJI: ketiga nama acak NXDOMAIN di zona TAPI resolve di resolver sistem.
+  IP wildcard/stub yang teramati: ['198.18.93.67', '198.18.93.83', '198.18.93.84'] — BERBEDA-BEDA tiap query (berurutan 198.18.93.x), bukan satu IP.
+  -> Ini BUKAN wildcard klasik satu-IP; ini stub yang menjawab
+     SEMUA nama. Aturan saring 'IP sama' SAJA tidak cukup.
+  -> Aturan yang dipakai: NAMA ACAK RESOLVE = resolver tidak
+     bisa dipercaya = SELURUH run resolver sistem DIBUANG.
+
+(3b) WORDLIST (16 kata) vs ZONA LOKAL (valid): 4 resolve -> api.lab.local, blog.lab.local, dev.lab.local, www.lab.local
+  WORDLIST vs RESOLVER SISTEM: 16/16 'resolve' — DIBUANG SELURUHNYA (uji wildcard di atas membuktikan resolver menjawab semua nama; 12 di antaranya BUKAN nama di zona).
+  Aturan saring klasik (IP sama dengan IP wildcard) JUGA diperiksa: IP hit sistem TIDAK ada yang sama dengan IP wildcard teramati — karena stub memberi IP baru tiap query.
+  -> Bukti bahwa saring-satu-IP saja akan MELOLOSKAN 12 false
+     positive di lingkungan ini. Uji 'nama acak resolve?' adalah
+     gate yang benar, saring-IP hanya lapis kedua.
+
+(4) GABUNGAN 3 SUMBER (dedup) + SKOR PRIORITAS
+------------------------------------------------------------------------
+subdomain                crt  DNS  wl   sumber  skor
+------------------------------------------------------------------------
+www.lab.local            YA   YA   YA   3/3     2
+api.lab.local            YA   YA   YA   3/3     2
+dev.lab.local            -    YA   YA   2/3     1
+blog.lab.local           -    YA   YA   2/3     1
+internal-db.lab.local    -    YA   -    1/3     2
+cdn-dangling.lab.local   YA   YA   -    2/3     3
+staging-old.lab.local    YA   -    -    1/3     3
+legacy-x7q9.lab.local    YA   -    -    1/3     3
+------------------------------------------------------------------------
+Union (dedup): 8/8 universe — hanya gabungan ketiganya yang menutup semua 8.
+crt.sh 5 · DNS 6 · wordlist 4 · 3/3: 2
+Hanya crt.sh: ['legacy-x7q9.lab.local', 'staging-old.lab.local']
+Hanya DNS: ['internal-db.lab.local']
+Hanya wordlist: [] (tidak ada — wordlist adalah subset DNS di lab ini)
+Terlewat wordlist: 4/8 (internal-db, cdn-dangling, staging-old, legacy-x7q9)
+
+  PERINGKAT RISIKO (skor di atas):
+    1. cdn-dangling.lab.local (skor 3)
+    2. legacy-x7q9.lab.local (skor 3)
+    3. staging-old.lab.local (skor 3)
+    Peringkat 4 (live-host): api.lab.local / dev.lab.local / www.lab.local — aktif, tapi tanpa sinyal takeover/kedaluwarsa.
+
+  HIPOTESIS vs AKTUAL:
+    crtsh    : prediksi COCOK 100%
+    dns      : prediksi COCOK 100%
+    wordlist : prediksi COCOK 100%
+    nxdomain : prediksi COCOK 100%
+
+  CEK CNAME TAKEOVER (pasif, dari zona saja — tanpa resolve):
+    cdn-dangling.lab.local -> CNAME brio-lab-deleted-9f3a2.github.io. (target DINYATAKAN sudah dihapus, simulasi; TIDAK pernah di-resolve/di-klaim)
+    7 nama lain: tidak ada CNAME -> tidak ada indikasi takeover dari sisi ini.
+    CATAT SAJA, JANGAN EKSPLOITASI: klaim layanan adalah pengujian aktif, hanya di scope program resmi.

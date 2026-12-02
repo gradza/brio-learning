@@ -1,0 +1,59 @@
+Data: ETH/USDT H4, 200 candle, 2026-10-18 20:00:00+00:00 s/d 2026-11-21 00:00:00+00:00
+Harga terakhir: 1609.23 USDT
+
+=== 3 SWING HIGH TERAKHIR (Resistance) ===
+  idx 176 | 2026-11-17 04:00 UTC | high 1843.49 | close 1832.12
+  idx 180 | 2026-11-17 20:00 UTC | high 1836.00 | close 1824.88
+  idx 190 | 2026-11-19 12:00 UTC | high 1817.57 | close 1781.89
+=== 3 SWING LOW TERAKHIR (Support) ===
+  idx 178 | 2026-11-17 12:00 UTC | low 1751.39 | close 1785.45
+  idx 185 | 2026-11-18 16:00 UTC | low 1732.83 | close 1756.02
+  idx 197 | 2026-11-20 16:00 UTC | low 1581.47 | close 1607.97
+
+=== ZONA (+/- 0.35%) DAN PENGUJIAN ===
+RESISTANCE dari swing high idx 176 (2026-11-17): zona 1837.04 - 1849.94
+  Diuji 0 kali setelah terbentuk | Penembusan wick saja: 0 | Penutupan di atas zona: 0
+RESISTANCE dari swing high idx 180 (2026-11-17): zona 1829.57 - 1842.43
+  Diuji 0 kali setelah terbentuk | Penembusan wick saja: 0 | Penutupan di atas zona: 0
+RESISTANCE dari swing high idx 190 (2026-11-19): zona 1811.21 - 1823.93
+  Diuji 0 kali setelah terbentuk | Penembusan wick saja: 0 | Penutupan di atas zona: 0
+SUPPORT dari swing low idx 178 (2026-11-17): zona 1745.26 - 1757.52
+  Diuji 12 kali setelah terbentuk | Penembusan wick saja: 5 | Penutupan di bawah zona: 4
+    -> CLOSE BREAK idx 196 2026-11-20 12:00 close 1655.57
+    -> CLOSE BREAK idx 197 2026-11-20 16:00 close 1607.97
+    -> CLOSE BREAK idx 198 2026-11-20 20:00 close 1623.09
+    -> CLOSE BREAK idx 199 2026-11-21 00:00 close 1609.23
+SUPPORT dari swing low idx 185 (2026-11-18): zona 1726.77 - 1738.89
+  Diuji 7 kali setelah terbentuk | Penembusan wick saja: 2 | Penutupan di bawah zona: 4
+    -> CLOSE BREAK idx 196 2026-11-20 12:00 close 1655.57
+    -> CLOSE BREAK idx 197 2026-11-20 16:00 close 1607.97
+    -> CLOSE BREAK idx 198 2026-11-20 20:00 close 1623.09
+    -> CLOSE BREAK idx 199 2026-11-21 00:00 close 1609.23
+SUPPORT dari swing low idx 197 (2026-11-20): zona 1575.93 - 1587.01
+  Diuji 1 kali setelah terbentuk | Penembusan wick saja: 0 | Penutupan di bawah zona: 0
+
+=== CATATAN ROLE REVERSAL (cek jujur) ===
+Support idx 178 (1751.39) ditembus close pertama idx 196 (2026-11-20 12:00, close 1655.57).
+  Tidak ada retest dari bawah yang tercatat dalam data setelah penembusan.
+Support idx 185 (1732.83) ditembus close pertama idx 196 (2026-11-20 12:00, close 1655.57).
+  Tidak ada retest dari bawah yang tercatat dalam data setelah penembusan.
+Support idx 197 (1581.47) BELUM pernah ditembus dengan penutupan candle dalam data.
+
+=== INVALIDASI (pembatalan asumsi) ===
+Asumsi support/resistance batal jika ada candle H4 yang MENUTUP di luar zona
+(close di atas batas atas resistance / di bawah batas bawah support),
+bukan sekadar wick. Setelah close break, tunggu retest untuk konfirmasi role reversal.
+
+=== KUIS PUTARAN 1 (verifikasi) ===
+Pertanyaan: Swing low yang sudah diuji tiga kali lalu ditembus dan ditutup di bawahnya paling mungkin menjadi apa saat harga naik kembali?
+Opsi 0: Menjadi support baru yang lebih kuat
+Opsi 1: Menjadi resistance baru setelah peran berbalik dari support menjadi resistance
+Opsi 2: Harga pasti kembali naik ke level itu
+Opsi 3: Level itu hilang dan tidak pernah relevan lagi
+Jawaban: indeks 1 — BENAR. Sesuai materi: role reversal, support yang ditembus dengan penutupan candle berubah menjadi resistance saat retest. Data di atas mendukung konsepnya: support 1745.26-1757.52 dan 1726.77-1738.89 sama-sama ditembus dengan penutupan H4 pada 2026-11-20 12:00 UTC (close 1655.57), jadi keduanya kini kandidat resistance pada retest (belum ada retest tercatat dalam data — dilaporkan jujur).
+
+=== KESIMPULAN JUJUR PUTARAN 1 ===
+- ETH/USDT H4 sedang jatuh tajam: harga terakhir 1609.23, jauh di bawah semua resistance (1811-1850) sehingga ketiga zona resistance BELUM PERNAH diuji ulang setelah terbentuk (0x) — bukan karena zonanya lemah, tapi karena harga menjauh ke bawah.
+- Dua support lama (1751.39 dan 1732.83) sudah GAGAL: masing-masing diuji 12x dan 7x, sempat ditembus wick saja 5x dan 2x (false break), lalu akhirnya ditembus dengan penutupan candle pada 2026-11-20 12:00 UTC. Keduanya kini resistance potensial.
+- Satu-satunya support yang masih utuh: zona 1575.93-1587.01 dari swing low 2026-11-20 16:00 (low 1581.47), baru diuji 1x, belum ada close break. Invalidasi: close H4 di bawah 1575.93.
+- Paper only. Tidak ada order, tidak ada uang asli.

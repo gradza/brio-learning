@@ -1,0 +1,54 @@
+[binance] OK last=1570.72 bid=1570.72 ask=1570.73 ticker=4.533s book=0.317s ohlcv=0.588s
+[kraken] OK last=1570.6 bid=1570.62 ask=1570.74 ticker=2.245s book=1.381s ohlcv=1.442s
+
+--- binance : order book ETH/USDT (top 5) ---
+  bids: [[1570.93, 29.029], [1570.87, 0.2763], [1570.82, 7.0143], [1570.81, 4.9454], [1570.8, 19.5792]]
+  asks: [[1570.94, 39.5723], [1571.02, 0.004], [1571.06, 0.0048], [1571.08, 0.0033], [1571.1, 0.0033]]
+  spread: 0.01 USDT (0.0006%)
+--- binance : 10 candle H1 ETH/USDT (terakhir) ---
+  1795197600000 O=1631.2 H=1643.55 L=1610.0 C=1616.67 V=39308.2617
+  1795201200000 O=1616.66 H=1618.79 L=1581.47 C=1607.97 V=60547.993
+  1795204800000 O=1607.98 H=1616.65 L=1586.5 C=1602.42 V=44485.4893
+  1795208400000 O=1602.42 H=1632.69 L=1594.84 C=1619.25 V=34662.6508
+  1795212000000 O=1619.26 H=1628.27 L=1614.8 C=1622.84 V=19445.9457
+  1795215600000 O=1622.84 H=1629.58 L=1619.13 C=1623.09 V=12582.3589
+  1795219200000 O=1623.1 H=1628.91 L=1621.52 C=1623.46 V=11780.9736
+  1795222800000 O=1623.46 H=1629.46 L=1618.0 C=1626.11 V=20043.366
+  1795226400000 O=1626.12 H=1628.51 L=1616.29 C=1620.34 V=13707.3497
+  1795230000000 O=1620.33 H=1620.74 L=1555.55 C=1570.8 V=56806.5949
+--- kraken : order book ETH/USDT (top 5) ---
+  bids: [[1570.42, 0.064, 1795232646], [1570.21, 11.474, 1795232649], [1569.75, 1.25, 1795232651], [1569.71, 0.215, 1795232651], [1569.66, 2.157, 1795232651]]
+  asks: [[1570.53, 3.19, 1795232651], [1570.94, 0.091, 1795232651], [1571.15, 10.883, 1795232651], [1571.24, 1.448, 1795232651], [1571.25, 1.967, 1795232651]]
+  spread: 0.12 USDT (0.0076%)
+--- kraken : 10 candle H1 ETH/USDT (terakhir) ---
+  1795197600000 O=1628.72 H=1642.0 L=1608.28 C=1616.86 V=1181.1517254
+  1795201200000 O=1616.88 H=1617.96 L=1581.62 C=1608.45 V=383.12230573
+  1795204800000 O=1607.56 H=1614.97 L=1586.88 C=1602.59 V=612.1467062
+  1795208400000 O=1601.81 H=1632.54 L=1595.46 C=1619.66 V=527.19142932
+  1795212000000 O=1619.42 H=1627.17 L=1612.09 C=1623.29 V=217.78123377
+  1795215600000 O=1622.96 H=1628.81 L=1619.52 C=1622.97 V=78.65265192
+  1795219200000 O=1622.8 H=1628.76 L=1622.77 C=1623.26 V=86.23753427
+  1795222800000 O=1624.14 H=1629.06 L=1618.42 C=1625.86 V=112.01432443
+  1795226400000 O=1626.88 H=1628.38 L=1616.75 C=1620.19 V=102.37407166
+  1795230000000 O=1619.99 H=1620.2 L=1555.55 C=1570.42 V=604.97919324
+
+PERBANDINGAN HARGA TERAKHIR ETH/USDT:
+  Binance: 1570.72  |  Kraken: 1570.6
+  Selisih: 0.12 USDT (+0.0076%)
+  Spread Binance: 0.01 vs Kraken: 0.12 USDT
+  Waktu respons ticker: Binance 4.533s vs Kraken 2.245s
+  Waktu respons order book: Binance 0.317s vs Kraken 1.381s
+  Waktu respons OHLCV: Binance 0.588s vs Kraken 1.442s
+  Rate limit error: TIDAK ADA pada kedua exchange (enableRateLimit=True)
+
+KUIS PUTARAN 2 (dirancang pekerja dari materi L15 — BUKAN dari generateReviewRound
+Space, karena aksi Space tidak tersedia di subagent; lihat laporan akhir):
+  Pertanyaan: Fungsi publik CCXT mana yang dipakai untuk mengambil order book?
+  Opsi 0: "fetch_order_book" <-- BENAR
+  Opsi 1: "fetch_balance" (salah — itu fungsi privat, butuh API key)
+  Opsi 2: "create_order" (salah — itu membuat order, bukan membaca book)
+  Opsi 3: "fetch_my_trades" (salah — itu riwayat trade sendiri, butuh API key)
+  Jawaban: indeks 0. Penalaran: materi menyebut fetch_ticker, fetch_ohlcv, dan
+  fetch_order_book sebagai fungsi publik yang bisa dipakai tanpa API key;
+  skrip ini memakai fetch_order_book(SYMBOL, limit=5) dan berhasil di kedua
+  exchange. Spread ETH/USDT: Binance 0.01 USDT vs Kraken 0.12 USDT.

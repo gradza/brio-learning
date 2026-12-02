@@ -1,0 +1,52 @@
+Total candle H1: 200
+Rentang: 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (UTC)
+
+Doji ditemukan di seluruh 200 candle H1: 23 (11.5% dari semua candle)
+Per jenis (semua 200 candle): {'standar': 1, 'long-legged': 19, 'gravestone': 2, 'dragonfly': 1}
+
+=== 10 DOJI TERBARU ===
+1. 2026-11-17 09:00 UTC — long-legged | O $64,339.21 H $64,529.42 L $64,184.86 C $64,365.48 | body $26.27 (7.6% range) | range $344.56 | sumbu atas $163.94 bawah $154.35
+   Konteks: ranging (-0.84% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-17 10:00 bearish close $64,116.52; candle+2 11-17 11:00 bullish close $64,995.54. Perubahan close doji -> candle+2: +0.98%.
+2. 2026-11-17 19:00 UTC — long-legged | O $63,774.52 H $63,921.89 L $63,664.13 C $63,753.75 | body $20.77 (8.1% range) | range $257.76 | sumbu atas $147.37 bawah $89.62
+   Konteks: ranging (-0.92% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-17 20:00 bullish close $63,997.13; candle+2 11-17 21:00 bullish close $64,358.42. Perubahan close doji -> candle+2: +0.95%.
+3. 2026-11-18 02:00 UTC — long-legged | O $64,303.68 H $64,619.28 L $64,136.00 C $64,325.49 | body $21.81 (4.5% range) | range $483.28 | sumbu atas $293.79 bawah $167.68
+   Konteks: ranging (+0.87% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-18 03:00 bullish close $64,457.96; candle+2 11-18 04:00 bearish close $64,425.17. Perubahan close doji -> candle+2: +0.15%.
+4. 2026-11-18 04:00 UTC — long-legged | O $64,457.68 H $64,693.23 L $64,312.72 C $64,425.17 | body $32.51 (8.5% range) | range $380.51 | sumbu atas $235.55 bawah $112.45
+   Konteks: setelah tren kuat naik (+1.07% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-18 05:00 bullish close $64,680.15; candle+2 11-18 06:00 bearish close $64,608.01. Perubahan close doji -> candle+2: +0.28%.
+5. 2026-11-19 07:00 UTC — long-legged | O $63,752.34 H $63,879.00 L $63,531.67 C $63,737.63 | body $14.71 (4.2% range) | range $347.33 | sumbu atas $126.66 bawah $205.96
+   Konteks: setelah tren kuat naik (+2.25% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-19 08:00 bearish close $63,735.83; candle+2 11-19 09:00 bullish close $63,857.89. Perubahan close doji -> candle+2: +0.19%.
+6. 2026-11-19 08:00 UTC — long-legged | O $63,737.62 H $63,843.26 L $63,565.52 C $63,735.83 | body $1.79 (0.6% range) | range $277.74 | sumbu atas $105.64 bawah $170.31
+   Konteks: setelah tren kuat naik (+2.38% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-19 09:00 bullish close $63,857.89; candle+2 11-19 10:00 bearish close $63,794.14. Perubahan close doji -> candle+2: +0.09%.
+7. 2026-11-19 17:00 UTC — long-legged | O $62,778.07 H $63,408.62 L $62,227.80 C $62,748.96 | body $29.11 (2.5% range) | range $1180.82 | sumbu atas $630.55 bawah $521.16
+   Konteks: setelah tren kuat turun (-1.51% dalam 10 candle sebelumnya); S/R: dekat swing low $62,062.97 (selisih 0.27%).
+   Berikutnya: candle+1 11-19 18:00 bullish close $62,885.68; candle+2 11-19 19:00 bearish close $62,372.01. Perubahan close doji -> candle+2: -0.60%.
+8. 2026-11-20 08:00 UTC — long-legged | O $61,858.95 H $62,068.99 L $61,727.35 C $61,833.19 | body $25.76 (7.5% range) | range $341.64 | sumbu atas $210.04 bawah $105.84
+   Konteks: ranging (-0.51% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-20 09:00 bearish close $61,643.10; candle+2 11-20 10:00 bullish close $62,050.01. Perubahan close doji -> candle+2: +0.35%.
+9. 2026-11-20 16:00 UTC — long-legged | O $59,475.47 H $60,025.24 L $58,768.73 C $59,546.51 | body $71.04 (5.7% range) | range $1256.51 | sumbu atas $478.73 bawah $706.74
+   Konteks: setelah tren kuat turun (-4.16% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-20 17:00 bearish close $59,164.35; candle+2 11-20 18:00 bearish close $58,418.01. Perubahan close doji -> candle+2: -1.90%.
+10. 2026-11-21 01:00 UTC — long-legged | O $59,036.77 H $59,248.06 L $58,910.10 C $59,030.85 | body $5.92 (1.8% range) | range $337.96 | sumbu atas $211.29 bawah $120.75
+   Konteks: ranging (-0.74% dalam 10 candle sebelumnya); S/R: tidak dekat swing high/low 50 candle terakhir.
+   Berikutnya: candle+1 11-21 02:00 bearish close $58,589.22; candle+2 11-21 03:00 bearish close $58,309.26. Perubahan close doji -> candle+2: -1.22%.
+
+CATATAN JUJUR: kriteria doji (body <=10% range) dan ambang klasifikasi jenis/S/R/tren
+adalah definisi kerja skrip ini yang dinyatakan di atas, bukan standar universal.
+Doji bukan sinyal reversal pasti — lihat apakah 2 candle berikutnya mengonfirmasi.
+Semua angka dihitung skrip ini dari klines publik Binance, bukan dikarang.
+
+=== KUIS PUTARAN 1 (L17, id 17) ===
+Pertanyaan: Kapan doji paling bermakna sebagai tanda keraguan pasar?
+Opsi 0: Selalu berarti reversal pasti tanpa perlu konfirmasi
+Opsi 1: Muncul setelah pergerakan kuat di area support/resistance penting dan diikuti konfirmasi  <-- JAWABAN (indeks 1, sama dengan quizAnswer di lessons json)
+Opsi 2: Body kecil berarti volume pasti tinggi
+Opsi 3: Doji tidak pernah berguna dalam analisis apa pun
+Penalaran: materi: doji paling bermakna setelah pergerakan kuat di area penting (S/R, setelah naik 8-10% tanpa koreksi) dan tetap butuh konfirmasi candle berikutnya; doji di tengah ranging sering tidak berarti apa-apa. Opsi 0 salah (bukan reversal pasti), opsi 2 salah (body kecil tidak bicara volume), opsi 3 salah (doji berguna sebagai tanda ragu). Jawaban indeks 1 BENAR.
+Hasil latihan mendukung ini: dari 10 doji terbaru, hanya 1 yang dekat S/R (19 Nov 17:00, dekat swing low) dan 4 setelah tren kuat; 2 candle berikutnya bergerak campur (naik +0.98%, +0.95%, +0.15%, +0.28%, +0.19%, +0.09%, lalu -0.60%, +0.35%, -1.90%, -1.22%) — doji saja tidak menentukan arah. Catatan jujur: kesepuluh doji terbaru terklasifikasi long-legged menurut ambang skrip (kedua sumbu >=2x body yang sangat kecil); ini konsekuensi definisi kerja, bukan klaim bahwa semua doji di chart "benar-benar" long-legged secara visual klasik.
+Paper only: tanpa uang asli, tanpa API key, tanpa order. Data: klines publik Binance BTC/USDT H1 (setara fetch_ohlcv CCXT; CCXT tidak terpasang di VM).

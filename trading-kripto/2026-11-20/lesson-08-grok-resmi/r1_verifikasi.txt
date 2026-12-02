@@ -1,0 +1,111 @@
+# Pelajaran 8 — Putaran 1: Verifikasi Checklist terhadap Data Nyata BTC/USDT
+Space: Trading Kripto · 2026-11-20 · Data diambil 19:44 WIB (12:44 UTC)
+Sumber: Binance public REST API (data-api.binance.vision) — klines D1 (30),
+H1 (48), M15 (96). Harga spot saat verifikasi: BTC/USDT ≈ 61.569 USDT.
+CATATAN JUJUR: Grok tidak diakses langsung; verifikasi ini memakai data
+chart nyata, bukan jawaban AI.
+
+## Data nyata yang dipakai
+
+- D1 (30 hari, 22 Okt–20 Nov 2026): open 84.093,42 → close terakhir
+  61.560,50 = −24,39%. High 30 hari 84.377,21; low 30 hari 61.230,00.
+  ATR(14) harian 2.624,36 (4,26% dari harga). Close 10 hari lalu 73.796,06
+  → close terakhir 61.560,50 = −16,58% dalam 10 hari.
+- High harian 7 hari terakhir (menurun terus): 68.446 → 66.132 → 65.696 →
+  65.447 → 65.002 → 64.081 → 62.640. Low harian 7 hari terakhir juga
+  menurun: 63.320 → 62.006 → 63.905 → 63.336 → 62.063 → 61.428 → 61.230.
+- H1 (48 jam): open 64.088,45 → 61.560,51 = −3,73%. High periode
+  64.195,50; low periode 61.230,00. ATR(14) H1 599,02 (0,97%).
+- M15 (24 jam): open 63.795,43 → 61.560,51 = −3,63%. ATR(14) M15 259,24
+  (0,42%). Candle 12:00 UTC 20 Nov: jatuh 61.808 → 61.421 lalu memantul
+  sebagian — belum membentuk HH/HL naik.
+
+## Verifikasi tiap poin checklist
+
+### A. Bias HTF (D1)
+- A1. Tren D1? **BENAR — BEARISH, dan kuat.** 7 high harian berturut-turut
+  menurun (LH) dan low harian menurun (LL): struktur downtrend yang bersih.
+- A2. Pergerakan 30 hari −24,39%, 10 hari terakhir −16,58%: **BENAR —
+  pergerakan searah (turun) dan belum melemah; 5 close harian terakhir
+  semuanya turun (64.883 → 61.560).** Tidak ada tanda pelemahan tren.
+- A3. Harga di ujung pergerakan? **BENAR — harga duduk tepat di low 30
+  hari (61.230) dan close terakhir 61.560 adalah yang terendah dalam
+  30 hari.** Ini ujung bawah, bukan tengah.
+
+### B. Zona MTF (H1)
+- B1. Support terdekat 61.230–61.430: **BENAR.** Low 30 hari 61.230,00
+  (20 Nov) dan low 19 Nov 61.428,26 membentuk zona support.
+- B2. Resistance terdekat 64.000–65.000: **BENAR.** High 19 Nov 64.080,80
+  dan high 18 Nov 65.002,00 — zona yang dua kali menahan harga.
+- B3. Posisi harga: **BENAR — harga persis DI support (61.560), bukan di
+  tengah.** Jarak ke support hanya ~330, jarak ke resistance ~2.500–3.400.
+
+### C. Timing LTF (M15)
+- C1. Struktur pembalikan? **BENAR — TIDAK ADA.** M15 24 jam terakhir
+  −3,63%, candle-candle terakhir bergerak sideways di 61.500–61.800 tanpa
+  HH/HL naik. Tidak ada sinyal timing untuk long.
+- C2. Candle konfirmasi? **BENAR — TIDAK ADA.** Candle 12:00 UTC sempat
+  jatuh ke 61.421 lalu memantul, tapi close M15 berikutnya tidak
+  membentuk higher high; itu pantulan, bukan konfirmasi.
+
+### D. Stop-loss
+- D1. SL long di bawah support 61.230: **PERLU DIKOREKSI.** Secara teori
+  benar, tapi jarak entry 61.560 → SL 61.230 hanya 330 (0,54%).
+- D2. Jarak SL vs ATR: **PERLU DIKOREKSI — SL 330 jauh lebih kecil dari
+  ATR(14) H1 599 dan ATR(14) D1 2.624.** SL sedekat itu hampir pasti kena
+  goyangan acak (noise) sebelum harga sempat bergerak. Koreksi: SL yang
+  jujur untuk long harus di bawah 61.230 minus buffer ATR, atau —
+  lebih jujur lagi — jangan entry long di sini sama sekali.
+
+### E. Ukuran posisi (1% rule)
+- E1. Modal paper contoh 10.000 USDT → risiko 1% = 100 USDT: **BENAR
+  sebagai hitungan, TAPI TIDAK BISA DIJAWAB AI — berapa modal sebenarnya
+  adalah keputusan manusia (Melatix).** AI hanya bisa menghitung, bukan
+  menentukan modal.
+- E2. Ukuran posisi = risiko ÷ jarak SL. Contoh skenario short breakdown
+  (lihat F): risiko 100 USDT ÷ jarak 1.450 = 0,069 BTC (≈ 4.224 USDT
+  notional). **BENAR sebagai rumus; angkanya hanya berlaku kalau
+  skenario entry-nya memang diambil.**
+
+### F. Risk : Reward
+- F1. R:R minimal 1:2: **BENAR sebagai aturan.** Uji pada skenario short
+  breakdown: entry 61.200 (di bawah low 61.230 setelah konfirmasi close
+  H1), SL 62.650 (di atas high 20 Nov 62.639,52 + buffer), risiko 1.450;
+  TP 2R = 61.200 − 2×1.450 = 58.300 → R:R tepat 1:2.
+- F2. Apakah TP 58.300 di zona yang masuk akal? **TIDAK BISA DIJAWAB AI
+  dari data ini.** Dalam 30 hari data, tidak ada support teruji di
+  58.300 — itu di bawah low 30 hari, jadi targetnya adalah angka hasil
+  hitung 2R, bukan zona historis. AI bisa menghitung 2R, tapi tidak bisa
+  memastikan ada pembeli di 58.300.
+
+### G. Keputusan akhir
+- G1. Apakah semua poin searah? **TIDAK.** Long melawan bias HTF yang
+  bearish kuat; short tidak punya konfirmasi karena harga masih menahan
+  support 61.230. Kedua arah punya poin yang bertentangan.
+- G2. **KEPUTUSAN: TIDAK ENTRY (NO TRADE).** Menunggu adalah posisi yang
+  sah. Yang ditunggu: (a) close H1 di bawah 61.230 untuk skenario short
+  breakdown, atau (b) struktur HH/HL naik di H1 + reclaim 64.000 untuk
+  skenario long. Sampai salah satu terjadi, checklist ini belum
+  meloloskan trade apa pun.
+
+## Satu paragraf: apa yang AI bantu dengan baik, apa yang tetap harus diputuskan sendiri
+
+AI (dalam hal ini saya, Brio — bukan Grok, karena Grok tidak diakses di
+sini) membantu dengan baik pada pekerjaan yang terstruktur dan bisa
+dihitung: menarik data harga nyata, menghitung ATR dan persentase
+pergerakan, mengenali lower-high/lower-low dari deretan candle, memeriksa
+apakah SL masuk akal dibanding ATR, dan menghitung ukuran posisi dari
+aturan 1% serta R:R 1:2. Semua itu bisa diverifikasi angkanya dari data.
+Tapi yang tetap harus diputuskan sendiri oleh manusia adalah: berapa modal
+yang dipakai, apakah support 61.230 akan bertahan atau jebol (chart tidak
+menjawabnya — itu butuh konteks berita, sentimen, dan makro yang tidak ada
+di klines), apakah target 58.300 realistis padahal tidak ada zona teruji di
+sana, dan — yang paling penting — keputusan akhir untuk entry atau menunggu.
+AI bisa menyusun checklist dan mengoreksinya dengan data, tapi AI tidak
+menanggung risiko dan tidak boleh menjadi yang menekan tombol entry.
+
+## Kuis putaran 1
+
+Soal: apa fungsi resmi Grok dari xAI? Jawaban benar indeks 1 (chatbot dan
+asisten riset/AI agent untuk membantu analisis, bukan bot trading) — sesuai
+materi pelajaran: Grok resmi xAI BUKAN bot trading.

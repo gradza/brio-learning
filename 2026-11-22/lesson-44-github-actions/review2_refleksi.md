@@ -1,0 +1,5 @@
+# Refleksi — L44 ronde 2: mengapa alur PR + check otomatis lebih aman
+
+Alur PR + check otomatis lebih aman daripada push langsung ke main karena kode yang gagal test tidak bisa masuk ke branch utama: check merah menghentikan merge sampai diperbaiki, seperti yang terjadi di PR ini — test validasi gagal dulu, baru hijau setelah diperbaiki. Selain itu, PR memaksa perubahan ditinjau sebagai satu kesatuan (branch, commit, dan hasil CI terlihat bersama), sehingga kesalahan seperti script test CI yang ternyata tidak pernah menjalankan test bisa ketahuan sebelum masuk main. Push langsung ke main tidak memberi kesempatan kedua: kode rusak langsung menjadi versi yang dipakai semua orang.
+
+Bukti nyata dari latihan ini: check #1 merah bukan karena bug validasi melainkan karena script test `node --test test/` tidak pernah menjalankan test apa pun di Node 24 (MODULE_NOT_FOUND) — tanpa PR + CI, bug itu diam-diam lolos ke main. Diperbaiki dengan glob `node --test "test/*.test.js"`, lalu check merah yang benar muncul (1 test validasi gagal), diperbaiki, hijau 6/6, baru merge (commit c5a87d0).

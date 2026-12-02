@@ -1,0 +1,17 @@
+== RONDE 1: reflected 3 konteks (vuln) ==
+[EXECUTED] HTML <script>window.__x=1</script> -> __x=1
+[EXECUTED] ATTR " onmouseover (dispatch mouseover) -> __x=5
+[EXECUTED] ATTR " autofocus onfocus (focus()) -> __x=6
+[EXECUTED] JS ';window.__x=7;// -> __x=7
+== RONDE 1: varian FIXED (harus blocked semua) ==
+[blocked  ] FIXED HTML -> __x=undefined
+[blocked  ] FIXED ATTR -> __x=undefined
+[blocked  ] FIXED JS -> __x=undefined
+== RONDE 2: stored — komentar dieksekusi di tampilan admin ==
+[EXECUTED] STORED di /board?as=admin -> __x=9
+[EXECUTED] STORED di /board?as=alice (korban kedua juga kena) -> __x=9
+== RONDE 3: filter-bypass — payload gagal vs berhasil ==
+  filter naive: <sscriptcript>window.__x=11</sscriptcript>  ->  <script>window.__x=11</script>
+[EXECUTED] FILTER-BYPASS hasil filter naive (harus EXECUTED) -> __x=11
+[blocked  ] NEGATIF: teks biasa 'alert(1)' tanpa konteks eksekusi -> __x=undefined
+== selesai ==

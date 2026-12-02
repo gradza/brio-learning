@@ -1,0 +1,77 @@
+Data: ETH/USDT H1, 200 candle, 2026-11-12 20:00:00+00:00 s/d 2026-11-21 03:00:00+00:00
+Harga terakhir: 1609.23 USDT
+
+=== 3 SWING HIGH TERAKHIR (Resistance) ===
+  idx 182 | 2026-11-20 10:00 UTC | high 1763.33 | close 1756.86
+  idx 186 | 2026-11-20 14:00 UTC | high 1759.63 | close 1743.24
+  idx 193 | 2026-11-20 21:00 UTC | high 1632.69 | close 1619.25
+=== 3 SWING LOW TERAKHIR (Support) ===
+  idx 173 | 2026-11-20 01:00 UTC | low 1723.52 | close 1735.73
+  idx 176 | 2026-11-20 04:00 UTC | low 1717.82 | close 1727.31
+  idx 191 | 2026-11-20 19:00 UTC | low 1581.47 | close 1607.97
+
+=== ZONA (+/- 0.35%) DAN PENGUJIAN (H1) ===
+RESISTANCE swing high idx 182 (2026-11-20 10:00): zona 1757.16 - 1769.50
+  Diuji 3x | wick saja: 0 | close di atas zona: 0
+RESISTANCE swing high idx 186 (2026-11-20 14:00): zona 1753.47 - 1765.79
+  Diuji 0x | wick saja: 0 | close di atas zona: 0
+RESISTANCE swing high idx 193 (2026-11-20 21:00): zona 1626.98 - 1638.40
+  Diuji 5x | wick saja: 0 | close di atas zona: 0
+SUPPORT swing low idx 173 (2026-11-20 01:00): zona 1717.49 - 1729.55
+  Diuji 19x | wick saja: 0 | close di bawah zona: 13
+    -> CLOSE BREAK idx 187 2026-11-20 15:00 close 1655.57
+    -> CLOSE BREAK idx 188 2026-11-20 16:00 close 1645.64
+    -> CLOSE BREAK idx 189 2026-11-20 17:00 close 1631.12
+    -> CLOSE BREAK idx 190 2026-11-20 18:00 close 1616.67
+    -> CLOSE BREAK idx 191 2026-11-20 19:00 close 1607.97
+    -> CLOSE BREAK idx 192 2026-11-20 20:00 close 1602.42
+    -> CLOSE BREAK idx 193 2026-11-20 21:00 close 1619.25
+    -> CLOSE BREAK idx 194 2026-11-20 22:00 close 1622.84
+    -> CLOSE BREAK idx 195 2026-11-20 23:00 close 1623.09
+    -> CLOSE BREAK idx 196 2026-11-21 00:00 close 1623.46
+    -> CLOSE BREAK idx 197 2026-11-21 01:00 close 1626.11
+    -> CLOSE BREAK idx 198 2026-11-21 02:00 close 1620.34
+    -> CLOSE BREAK idx 199 2026-11-21 03:00 close 1609.23
+SUPPORT swing low idx 176 (2026-11-20 04:00): zona 1711.81 - 1723.83
+  Diuji 14x | wick saja: 0 | close di bawah zona: 13
+    -> CLOSE BREAK idx 187 2026-11-20 15:00 close 1655.57
+    -> CLOSE BREAK idx 188 2026-11-20 16:00 close 1645.64
+    -> CLOSE BREAK idx 189 2026-11-20 17:00 close 1631.12
+    -> CLOSE BREAK idx 190 2026-11-20 18:00 close 1616.67
+    -> CLOSE BREAK idx 191 2026-11-20 19:00 close 1607.97
+    -> CLOSE BREAK idx 192 2026-11-20 20:00 close 1602.42
+    -> CLOSE BREAK idx 193 2026-11-20 21:00 close 1619.25
+    -> CLOSE BREAK idx 194 2026-11-20 22:00 close 1622.84
+    -> CLOSE BREAK idx 195 2026-11-20 23:00 close 1623.09
+    -> CLOSE BREAK idx 196 2026-11-21 00:00 close 1623.46
+    -> CLOSE BREAK idx 197 2026-11-21 01:00 close 1626.11
+    -> CLOSE BREAK idx 198 2026-11-21 02:00 close 1620.34
+    -> CLOSE BREAK idx 199 2026-11-21 03:00 close 1609.23
+SUPPORT swing low idx 191 (2026-11-20 19:00): zona 1575.93 - 1587.01
+  Diuji 1x | wick saja: 0 | close di bawah zona: 0
+
+=== BANDINGKAN DENGAN R1 (H4) ===
+R1 H4: support 1745.26-1757.52 dan 1726.77-1738.89 jebol close pada 2026-11-20 12:00 UTC;
+support terakhir yang utuh 1575.93-1587.01. Cek apakah zona-zona H1 di atas tumpang tindih
+dengan zona H4 tersebut (zona yang sama di dua timeframe = lebih kuat).
+  Zona H1 1757.16-1769.50 (idx 182) TUMPANG TINDIH dengan zona H4 1745.26-1757.52
+  Zona H1 1753.47-1765.79 (idx 186) TUMPANG TINDIH dengan zona H4 1745.26-1757.52
+  Zona H1 1717.49-1729.55 (idx 173) TUMPANG TINDIH dengan zona H4 1726.77-1738.89
+  Zona H1 1575.93-1587.01 (idx 191) TUMPANG TINDIH dengan zona H4 1575.93-1587.01
+  (baris di atas = zona yang sama di H1 dan H4, lebih kuat karena multi-timeframe)
+
+=== KUIS LATIHAN (data nyata H1) ===
+Support terakhir H1: zona 1575.93-1587.01 (swing low 2026-11-20 19:00, low 1581.47).
+Diuji 1x setelah terbentuk, wick-break 0x, close-break 0x.
+Pertanyaan: support ini sudah berapa kali diuji dan apakah sudah ditembus dengan penutupan candle?
+Jawaban (dihitung dari data): diuji 1x; close-break 0x -> BELUM ditembus close, zona masih utuh.
+
+=== INVALIDASI ===
+Asumsi batal bila candle H1 MENUTUP di luar zona (close di atas batas atas
+resistance / di bawah batas bawah support). Wick saja = false break, belum batal.
+
+=== KESIMPULAN JUJUR PUTARAN 2 (H1) ===
+- Konfirmasi multi-timeframe: support 1575.93-1587.01 IDENTIK di H1 dan H4 (swing low yang sama, 2026-11-20 19:00/16:00 UTC, low 1581.47) — zona terkuat saat ini, masih utuh (diuji 1x, 0 close-break).
+- Support H1 1717.49-1729.55 (19x diuji) dan 1711.81-1723.83 (14x) keduanya jebol close bersamaan pada 2026-11-20 15:00 UTC (close 1655.57) — konsisten dengan jebolnya support H4 pada 12:00 UTC yang sama. Kini keduanya kandidat resistance.
+- Resistance H1 terdekat: 1626.98-1638.40 (diuji 5x, belum close-break) — harga terakhir 1609.23 berada tepat di bawahnya.
+- Paper only. Tidak ada order, tidak ada uang asli.

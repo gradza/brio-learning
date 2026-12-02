@@ -1,0 +1,137 @@
+========================================================================
+PELAJARAN 5 — 1% RULE | PUTARAN 3 (reviewId 13)
+Space Trading Kripto | Day-1 | 2026-11-20 | PAPER SAJA (tanpa uang asli)
+Waktu pengerjaan: 2026-11-20 19:54 WIB | Durasi latihan: 35 menit
+========================================================================
+
+SUMBER DATA (nyata, dicatat jujur):
+  - BTC/USDT H1 & H4 (250 candle tiap TF):
+    https://data-api.binance.vision/api/v3/klines
+    (api.binance.com mengembalikan HTTP 451 dari VM ini,
+     dipakai mirror resmi data-api.binance.vision)
+  - Kurs USD/IDR: api.exchangerate-api.com/v4/latest/USD — 1 USD = Rp18,262.03
+  - Harga BTC/USDT saat fetch: $61,691.87
+  - H1: EMA 50 $62,780.89 | EMA 200 $65,719.30 -> harga DI BAWAH keduanya
+  - H4: EMA 50 $65,733.27 | EMA 200 $73,374.38 -> harga DI BAWAH keduanya
+  - KONTEKS: BTC sedang DOWNTREND di H1 & H4. Ketiga setup di bawah
+    adalah LONG bounce counter-trend di area support — SL dan 1% rule
+    justru paling penting di kondisi seperti ini.
+
+SWING LOW H1 TERAKHIR (40 candle terakhir):
+  - 19 Nov 05:00 WIB: low $62,062.97
+  - 19 Nov 08:00 WIB: low $62,418.15
+  - 19 Nov 10:00 WIB: low $62,388.72
+  - 19 Nov 19:00 WIB: low $63,582.00
+  - 20 Nov 00:00 WIB: low $62,227.80
+  - 20 Nov 04:00 WIB: low $61,428.26
+  - 20 Nov 09:00 WIB: low $61,290.58
+  - 20 Nov 11:00 WIB: low $61,389.05
+  - 20 Nov 14:00 WIB: low $61,467.54
+  - 20 Nov 16:00 WIB: low $61,552.00
+SWING HIGH H1 TERAKHIR:
+  - 19 Nov 06:00 WIB: high $63,300.00
+  - 19 Nov 11:00 WIB: high $63,760.09
+  - 19 Nov 14:00 WIB: high $63,879.00
+  - 19 Nov 18:00 WIB: high $64,080.80
+  - 19 Nov 20:00 WIB: high $64,080.00
+  - 20 Nov 00:00 WIB: high $63,408.62
+  - 20 Nov 05:00 WIB: high $62,344.90
+  - 20 Nov 08:00 WIB: high $62,639.52
+  - 20 Nov 10:00 WIB: high $62,403.62
+  - 20 Nov 13:00 WIB: high $62,066.01
+  - 20 Nov 15:00 WIB: high $62,068.99
+  - 20 Nov 17:00 WIB: high $62,341.94
+SWING LOW H4 TERAKHIR:
+  - 14 Nov 11:00 WIB: low $66,456.00
+  - 15 Nov 07:00 WIB: low $62,006.00
+  - 15 Nov 23:00 WIB: low $64,257.65
+  - 16 Nov 19:00 WIB: low $63,905.01
+  - 17 Nov 19:00 WIB: low $63,336.00
+  - 19 Nov 03:00 WIB: low $62,062.97
+  - 20 Nov 07:00 WIB: low $61,290.58
+
+------------------------------------------------------------------------
+3 SETUP — AKUN Rp12.000.000, RISIKO 1% = Rp120.000/TRADE
+Rumus: jarak SL (Rp) = jarak SL (USDT) x kurs | posisi (BTC) = risiko Rp / jarak SL (Rp)
+------------------------------------------------------------------------
+S1 — Bounce H1 di harga pasar (support cluster 61.290-61.552)
+  Arah/TF : LONG / H1
+  Entry   : $61,691.87 | SL: $61,200.00
+  SL dasar: swing low H1 61.290,58 (20 Nov 09:00 WIB) - buffer 90,58
+  Jarak SL: $491.87 = Rp8,982,545
+  Posisi @1% : 0.013359 BTC (nilai ~Rp15,050,774)
+  Posisi @5% : 0.066796 BTC (5x lipat)
+  Jika SL tersentuh @1%: RUGI Rp120.000 (1,00% akun)
+  Jika SL tersentuh @5%: RUGI Rp600.000 (5,00% akun)
+
+S2 — Limit buy di support H1 61.552
+  Arah/TF : LONG / H1
+  Entry   : $61,550.00 | SL: $61,150.00
+  SL dasar: swing low H1 61.290,58 (20 Nov 09:00 WIB) - buffer 140,58
+  Jarak SL: $400.00 = Rp7,304,812
+  Posisi @1% : 0.016428 BTC (nilai ~Rp18,465,000)
+  Posisi @5% : 0.082138 BTC (5x lipat)
+  Jika SL tersentuh @1%: RUGI Rp120.000 (1,00% akun)
+  Jika SL tersentuh @5%: RUGI Rp600.000 (5,00% akun)
+
+S3 — Breakout-retest H1 (resistance 62.066-62.069 jadi support)
+  Arah/TF : LONG (kondisional: hanya bila harga break lalu retest) / H1/H4
+  Entry   : $62,050.00 | SL: $61,500.00
+  SL dasar: swing low H1 61.552,00 (20 Nov 16:00 WIB) - buffer 52,00
+  Jarak SL: $550.00 = Rp10,044,116
+  Posisi @1% : 0.011947 BTC (nilai ~Rp13,538,182)
+  Posisi @5% : 0.059736 BTC (5x lipat)
+  Jika SL tersentuh @1%: RUGI Rp120.000 (1,00% akun)
+  Jika SL tersentuh @5%: RUGI Rp600.000 (5,00% akun)
+
+------------------------------------------------------------------------
+HITUNG ULANG @5% + SIMULASI 5 KEKALAHAN BERUNTUN
+(risiko = % dari SALDO BERJALAN tiap trade, konsisten dengan Putaran 1)
+------------------------------------------------------------------------
+  Skenario 1% : 5 x kalah Rp120.000 (menyesuaikan saldo berjalan)
+    Sisa akun : Rp11,411,881 dari Rp12.000.000
+    Hilang    : Rp588,119 = 4.90% akun
+    (Pembanding nominal tetap Rp120.000/trade: sisa Rp11.400.000, hilang 5,00%)
+  Skenario 5% : 5 x kalah Rp600.000 (menyesuaikan saldo berjalan)
+    Sisa akun : Rp9,285,371 dari Rp12.000.000
+    Hilang    : Rp2,714,629 = 22.62% akun
+    (Pembanding nominal tetap Rp600.000/trade: sisa Rp9.000.000, hilang 25,00%)
+  SELISIH   : skenario 5% menghabiskan Rp2,126,509 lebih banyak
+              dari akun dibanding skenario 1% setelah 5 kekalahan yang sama.
+
+KESIMPULAN & ATURAN DISIPLIN SAAT KALAH BERUNTUN
+------------------------------------------------------------------------
+  1. Lima kekalahan beruntun dengan risiko 1% hanya memakan 4,90% akun
+     (sisa Rp11.411.881) — trader tetap hidup, masih bisa lanjut.
+     Dengan risiko 5%, lima kekalahan yang sama memakan 22,62% akun
+     (sisa Rp9.285.371). Butuh +29,4% cuan hanya untuk kembali ke
+     titik awal, vs hanya +5,2% pada skenario 1%.
+  2. Kekalahan beruntun itu NORMAL dan pasti terjadi; yang membunuh
+     akun bukan kekalahannya, melainkan ukuran posisi yang membesar
+     karena emosi ('balas dendam' / revenge trading).
+  3. ATURAN DISIPLIN YANG SAYA PEGANG SAAT KALAH BERUNTUN:
+     a. Risiko TETAP 1% per trade — tidak pernah naik ke 5% untuk
+        'balik modal cepat'. Ukuran posisi dihitung SEBELUM entry.
+     b. SL tidak digeser menjauh dan tidak ada averaging down saat
+        harga melawan arah; SL di bawah swing low itu batas, bukan saran.
+     c. Setelah 3 kekalahan beruntun: BERHENTI trading hari itu,
+        review jurnal (apakah setup-nya valid atau saya yang memaksa),
+        baru lanjut besok dengan ukuran posisi yang sama, bukan lebih besar.
+     d. Tidak ada trade tanpa SL yang sudah dihitung; kalau posisi
+        hasil hitungan terasa 'terlalu kecil', cari entry yang lebih
+        baik — bukan melanggar risiko.
+     e. Di pasar downtrend seperti BTC saat ini, setup counter-trend
+        (bounce) hanya diambil di support yang jelas + SL ketat;
+        bila support 61.290 jebol, tidak ada long baru sampai struktur berubah.
+
+KUIS PUTARAN 3
+------------------------------------------------------------------------
+  Soal : Akun Rp20.000.000, beli koin Rp500.000/koin, SL Rp480.000, 1% Rule
+         — berapa koin max?
+  Hitung: 1% x Rp20.000.000 = Rp200.000 risiko; jarak SL = 500.000-480.000
+          = Rp20.000/koin; 200.000 / 20.000 = 10 koin.
+  JAWABAN: opsi indeks 1 — 10 koin.
+
+========================================================================
+Selesai. Paper saja — tidak ada uang asli, tidak ada order nyata.
+========================================================================

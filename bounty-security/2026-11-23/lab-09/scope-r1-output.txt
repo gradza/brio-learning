@@ -1,0 +1,15 @@
+Program: contoh-lab (fiktif, dari codeExample L9)
+In-scope: *.contoh-lab.com, api.contoh-lab.com
+
+[OK ] api.contoh-lab.com           -> IN-SCOPE      (harap IN-SCOPE     ) tercantum eksplisit
+[OK ] app.contoh-lab.com           -> IN-SCOPE      (harap IN-SCOPE     ) dicakup wildcard satu level
+[OK ] shop.contoh-lab.com          -> IN-SCOPE      (harap IN-SCOPE     ) dicakup wildcard satu level
+[OK ] contoh-lab.com               -> OUT-OF-SCOPE  (harap OUT-OF-SCOPE ) apex TIDAK dicakup *.contoh-lab.com
+[OK ] deep.app.contoh-lab.com      -> OUT-OF-SCOPE  (harap OUT-OF-SCOPE ) wildcard hanya satu level
+[OK ] blog.contoh.com              -> OUT-OF-SCOPE  (harap OUT-OF-SCOPE ) domain berbeda + tercantum out-of-scope
+[OK ] contoh-lab.com.evil.com      -> OUT-OF-SCOPE  (harap OUT-OF-SCOPE ) suffix attack — domain lain
+[OK ] contohlab.com                -> OUT-OF-SCOPE  (harap OUT-OF-SCOPE ) nama mirip, domain berbeda
+[OK ] api-contoh-lab.com           -> OUT-OF-SCOPE  (harap OUT-OF-SCOPE ) nama mirip, domain berbeda
+[OK ] staging.contoh-lab.com       -> IN-SCOPE      (harap IN-SCOPE     ) wildcard mencakup staging (catatan: bila program mengecualikan staging, harus tertulis)
+
+10/10 klasifikasi sesuai ekspektasi

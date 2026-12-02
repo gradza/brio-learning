@@ -1,0 +1,151 @@
+=================================================================
+L23 PUTARAN 2 RESMI (reviewId 45) — Freqtrade ASLI: SOL/USDT 1h
+Tanggal: 2026-11-21 | Strategi: StrategiEMARSI_SOL (EMA 12/26 + RSI 14)
+Skrip: review2_space_freqtrade_sol.py | Strategi:
+  freqtrade/user_data/strategies/StrategiEMARSI_SOL.py
+=================================================================
+
+STATUS TOOL (jujur, diperiksa dulu sebelum kerja):
+- Freqtrade ASLI v2026.10 di ~/.venv-ft (BUKAN padanan; `freqtrade
+  --version` + CCXT 4.5.93 di dalam venv terkonfirmasi). Python sistem
+  VM tidak punya freqtrade/ccxt — venv putaran 1 dipakai ulang.
+- Data SOL/USDT 1h 30 hari (720 candle, 2026-10-22 04:00 s.d. 2026-11-21
+  03:00 UTC) diunduh dari data-api.binance.vision (endpoint publik resmi
+  Binance) karena data lokal hanya 200 candle (~8 hari) — lalu disimpan
+  sebagai freqtrade/user_data/data/binance/SOL_USDT-1h.json.
+- Binance lewat data-api.binance.vision karena api.binance.com 451 dari
+  VM ini (pola yang sama seperti putaran 1). Tanpa API key live, tanpa
+  uang asli — dry-run wallet virtual $1.000, stake 100 USDT/trade.
+
+STRATEGI (sesuai latihan resmi, persis):
+- populate_indicators: EMA 12, EMA 26, RSI 14 (talib).
+- populate_entry_trend: enter_long = 1 hanya saat EMA 12 memotong ke ATAS
+  EMA 26 DAN RSI < 65.
+- populate_exit_trend: exit_long = 1 saat EMA 12 memotong ke BAWAH EMA 26
+  ATAU RSI > 70.
+- minimal_roi {"0": 0.05}, stoploss default -4% (class), dry-run $1.000.
+- Perbandingan stoploss -8% dilakukan lewat config backtest kedua
+  (config meng-override stoploss strategi; tidak ada flag --stoploss di
+  `freqtrade backtesting` v2026.10).
+
+BACKTEST 30 HARI (2026-10-23 10:00 s.d. 2026-11-21 00:00 UTC;
+  startup 30 candle terpakai di awal; market change SOL -33.71%):
+
+  --- Stoploss -4% (backtest-result-2026-11-21_03-55-22.zip) ---
+  Trade: 9 | Menang 3 / kalah 6 | Win rate 33.3%
+  Rata-rata profit: +0.02% per trade | Total: +0.217 USDT (+0.02%)
+  Saldo akhir: 1000.217 USDT | Max drawdown: 4.646 USDT (0.46%)
+    (wallet-based: 6.251 USDT / 0.62%, 2026-10-23 s.d. 2026-11-04)
+  Sharpe 0.06 | Profit factor 1.02 | Expectancy 0.02 | Durasi rata-rata 9j20m
+  Exit: 1x ROI +5.00% (+5.005 USDT), 8x exit_signal (rata-rata -0.6%),
+    0x stoploss — stoploss TIDAK PERNAH tersentuh.
+  Trade terburuk -1.85% (masih di atas -4%), terbaik +5.00% (ROI).
+
+  --- Stoploss -8% (backtest-result-2026-11-21_03-55-33.zip) ---
+  HASIL IDENTIK PERSIS: 9 trade, win rate 33.3%, rata-rata +0.02%,
+  total +0.217 USDT, max drawdown 4.646 USDT (0.46%).
+  Alasan: karena tidak satu pun trade menyentuh -4%, melonggarkan
+  stoploss ke -8% tidak mengubah satu trade pun — semua exit tetap
+  didorong sinyal exit (EMA cross-down / RSI>70) atau ROI. Perbandingan
+  ini justru membuktikan stoploss bukan faktor pembeda di periode ini;
+  yang menentukan hasil adalah sinyal exit-nya.
+
+  RINCIAN 9 TRADE (SL -4% = SL -8%):
+  1) 23 Okt 13:00 -> 20:00 | 104.49 -> 103.57 | -1.08 USDT (-1.08%) | exit_signal
+  2) 26 Okt 15:00 -> 19:00 | 102.12 -> 100.43 | -1.85 USDT (-1.85%) | exit_signal
+  3) 27 Okt 20:00 -> 28 Okt 10:00 | 101.15 -> 102.97 | +1.60 USDT (+1.60%) | exit_signal
+  4) 29 Okt 17:00 -> 19:00 | 101.91 -> 100.63 | -1.45 USDT (-1.45%) | exit_signal
+  5) 03 Nov 17:00 -> 04 Nov 02:00 | 93.54 -> 91.99 | -1.85 USDT (-1.85%) | exit_signal
+  6) 04 Nov 11:00 -> 16:00 | 93.60 -> 96.71 | +3.12 USDT (+3.12%) | exit_signal
+  7) 11 Nov 17:00 -> 12 Nov 01:00 | 84.89 -> 83.63 | -1.68 USDT (-1.68%) | exit_signal
+  8) 17 Nov 03:00 -> 23:00 | 71.76 -> 75.50 | +5.01 USDT (+5.00%) | roi
+  9) 19 Nov 05:00 -> 20:00 | 74.60 -> 73.57 | -1.58 USDT (-1.58%) | exit_signal
+  Pola: strategi hanya masuk 9x dalam 30 hari (0.3 trade/hari) karena
+  syarat cross-up EMA + RSI<65 ketat; di pasar turun -33.71% ia praktis
+  impas (+0.02%) — jauh lebih baik dari buy-and-hold, tapi bukan bukti
+  strategi bagus: 9 trade terlalu sedikit, profit factor 1.02 dan
+  Sharpe 0.06 nyaris nol.
+
+DRY-RUN — TEMUAN LINGKUNGAN PENTING (jujur, 2x percobaan):
+  1) Percobaan pertama (wrapper review2_space_freqtrade_sol.py, 90 dtk):
+     bot jalan tapi state STOPPED — TIDAK menganalisis apa pun. Penyebab:
+     Freqtrade 2026.10 default initial_state = STOPPED bila tidak diset
+     di config (freqtradebot.py:164-165). Catatan: dry-run putaran 1
+     (r1_dryrun_log.txt) mengalami hal yang SAMA — bot STOPPED 75 dtk,
+     tidak pernah menganalisis; itu luput dicatat putaran 1.
+  2) Percobaan kedua (initial_state=running): bot RUNNING, tapi gagal
+     load markets — async CCXT kena HTTP 407 Proxy Authentication Required.
+     Penyebab: kredensial egress proxy di env DIROTASI berkala; config
+     /tmp yang ditulis menit sebelumnya sudah berisi kredensial lama.
+     Perbaikan: tulis ulang config dari env PERSIS sebelum jalan.
+  3) Percobaan ketiga (config segar + initial_state=running): bot RUNNING,
+     markets berhasil dimuat — tapi websocket gagal: stream.binance.com:9443
+     SSL WRONG_VERSION_NUMBER (proxy/endpoint WS tidak bisa dipakai dari
+     VM ini). Perbaikan: "enable_ws": false di config exchange agar bot
+     memakai REST polling, bukan websocket.
+  4) Dry-run panjang (PID 9243, mulai 04:03 UTC, enable_ws=false,
+     initial_state=running, config segar): bot RUNNING, heartbeat tiap
+     menit, tanpa error. Karena process_only_new_candles=True dan timeframe
+     1h, analisis pertama baru terjadi saat candle baru 05:00 UTC — dan
+     percobaan ini dihentikan keliru pada 04:57 UTC (sebelum candle tutup),
+     jadi diulang: dry-run kedua (PID 14280, 04:57–05:03 UTC, config segar)
+     melewati candle 05:00 UTC dengan bot tetap RUNNING dan TANPA ERROR.
+  HASIL DRY-RUN FINAL (log lengkap: review2_space_dryrun.log):
+  - Bot RUNNING 04:57–05:03 UTC, melewati tutup candle 1h 05:00 UTC.
+  - TIDAK ADA sinyal entry yang muncul di log, dan TIDAK ADA trade yang
+    dibuka (DB dry-run tetap 0 trade; tidak ada baris "Entering long" /
+    "Analyzing" pada verbosity default — freqtrade hanya mencatat analisis
+    di level debug, jadi yang terverifikasi dari log adalah: bot hidup,
+    tanpa error, tanpa order).
+  - Penyebabnya terverifikasi dari data live, bukan tebakan: cek indikator
+    pasca-05:00 UTC (review2_space_live_check.py, via CCXT asli) — SOL
+    66.09, EMA12 68.00 < EMA26 69.44 (tidak ada cross-up), RSI14 27.7.
+    enter_long = FALSE. RSI memang < 65, tetapi syarat cross-up EMA tidak
+    terpenuhi, jadi sinyal tidak muncul — persis seperti pola di backtest
+    (hanya 0.3 trade/hari). Ini BUKAN kegagalan dry-run: bot bekerja
+    benar, hanya saja kondisi entry memang tidak ada.
+  - Catatan keamanan: log mentah freqtrade mencetak URL proxy egress
+    beserta kredensialnya — salinan di workspace sudah disanitasi
+    ([REDACTED]) dan config /tmp berkredensial sudah dihapus.
+
+KESIMPULAN (3-4 kalimat):
+  Backtest dan dry-run bisa berbeda karena backtest memakai data historis
+  yang sudah lengkap dan mengeksekusi setiap sinyal di candle tertutup,
+  sedangkan dry-run memakai data live yang datang bertahap: sinyal hanya
+  dinilai saat candle baru (1 jam sekali di sini), eksekusi limit order
+  bisa tidak terisi, dan gangguan lingkungan (proxy, websocket) bisa
+  menghentikan analisis sama sekali — seperti yang terbukti di percobaan
+  1-3. Strategi ini TIDAK layak diuji lebih lanjut apa adanya: 9 trade
+  dalam 30 hari dengan profit factor 1.02 dan Sharpe 0.06 praktis impas,
+  dan stoploss -4% vs -8% tidak mengubah apa pun karena sinyal exit yang
+  bekerja. Yang layak diuji berikut adalah varian dengan filter tren
+  (misalnya hanya entry saat harga di atas EMA 200) atau ROI/stoploss
+  berbasis ATR — baru setelah itu dry-run panjang yang bermakna.
+
+KUIS RESMI PUTARAN 2 (reviewId 45):
+  Pertanyaan: "Anda menjalankan Freqtrade dalam mode dry-run pada ETH/USDT
+  timeframe 15 menit. Strategi Anda menghitung RSI di populate_indicators
+  dan memberi sinyal enter_long di populate_entry_trend saat RSI < 30 dan
+  harga di atas EMA 50. Selama 3 jam, RSI sempat menyentuh 28, tetapi bot
+  tidak membuka satu pun posisi. Apa penjelasan dan langkah pertama yang
+  paling tepat?"
+  Opsi 0: dry-run tidak bisa eksekusi, harus segera live (salah — dry-run
+    MENGEKSEKUSI sinyal dengan uang virtual; pindah ke live justru
+    berbahaya dan tidak menjawab kenapa sinyal tidak muncul).
+  Opsi 1: kemungkinan kedua kondisi entry tidak terpenuhi bersamaan —
+    misalnya harga belum di atas EMA 50 saat RSI < 30 — atau candle belum
+    tertutup; periksa log dan hasil backtest pada periode yang sama untuk
+    memverifikasi kapan sinyal benar-benar muncul <-- BENAR.
+  Opsi 2: populate_entry_trend hanya berlaku untuk backtest (salah —
+    method yang sama dipakai backtest dan dry-run/live).
+  Opsi 3: RSI < 30 berarti overbought, ubah ke RSI > 70 (salah — RSI < 30
+    itu oversold, bukan overbought; RSI > 70 yang overbought).
+  Jawaban: indeks 1.
+  Penalaran: sinyal entry adalah AND dari dua kondisi (RSI < 30 DAN harga
+  di atas EMA 50) pada candle yang TERTUTUP (process_only_new_candles).
+  RSI 28 saja tidak cukup — harga harus di atas EMA 50 PADA candle yang
+  sama, dan candle itu harus sudah tutup. Latihan ini membuktikannya:
+  cek live SOL menunjukkan RSI 27.5 (di bawah 30) TETAPI EMA12 masih di
+  bawah EMA26 sehingga enter_long tetap False — satu kondisi terpenuhi
+  tidak berarti sinyal muncul. Langkah pertama yang benar adalah verifikasi
+  di log/backtest, bukan mengubah mode atau membalik logika RSI.

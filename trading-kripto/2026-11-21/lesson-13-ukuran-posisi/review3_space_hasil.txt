@@ -1,0 +1,91 @@
+============================================================================
+L13 PUTARAN 3 RESMI (reviewId 34) — RUMUS UKURAN POSISI, ETH/USDT H4
+Periode data : 2026-10-18 20:00:00+00:00 s.d. 2026-11-21 00:00:00+00:00 (200 candle H4, Binance)
+Akun simulasi: $2,500.00 | Risiko 1.5% per trade = $37.50
+Rumus: Ukuran Posisi (ETH) = Risiko ($) / Jarak Stop ($)
+       Nilai Notional ($) = Ukuran Posisi (ETH) x Harga Entry ($)
+============================================================================
+
+SETUP YANG TERPILIH (oleh aturan mekanis di atas, bukan angka bulat):
+
+1. LONG di dekat support
+   Stop = swing low fraktal candle #34 (24 Oct 2026 12:00 UTC): $2,282.46
+   Entry = close 2 candle setelah swing (24 Oct 2026 20:00 UTC): $2,358.82
+   Jarak stop = |entry - stop| = $76.36
+
+2. SHORT di dekat resistance
+   Stop = swing high fraktal candle #41 (25 Oct 2026 16:00 UTC): $2,365.40
+   Entry = close 2 candle setelah swing (26 Oct 2026 00:00 UTC): $2,303.10
+   Jarak stop = |entry - stop| = $62.30
+
+3. BREAKOUT ke atas resistance
+   Resistance ditembus : $2,278.00 (high tertinggi 10 candle
+                         sebelumnya; swing high #81 = $2.278,00)
+   Stop = low terendah 5 candle sebelumnya (swing low #84): $2,247.84
+   Entry = close candle penembus itu (02 Nov 2026 00:00 UTC): $2,309.25
+   Jarak stop = |entry - stop| = $61.41
+
+----------------------------------------------------------------------------
+UKURAN POSISI (risiko tetap $37,50 per trade):
+
+1. LONG di dekat support
+   Ukuran posisi = $37,50 / $76.36 = 0.4911 ETH
+   Nilai notional = 0.4911 ETH x $2,358.82 = $1,158.40
+   Bukti risiko   = 0.4911 ETH x $76.36 (jarak stop) = $37.50
+   Notional vs akun: $1,158.40 / $2,500 = 46.3% akun (tanpa leverage, masih di bawah akun)
+
+2. SHORT di dekat resistance
+   Ukuran posisi = $37,50 / $62.30 = 0.6019 ETH
+   Nilai notional = 0.6019 ETH x $2,303.10 = $1,386.30
+   Bukti risiko   = 0.6019 ETH x $62.30 (jarak stop) = $37.50
+   Notional vs akun: $1,386.30 / $2,500 = 55.5% akun (tanpa leverage, masih di bawah akun)
+
+3. BREAKOUT ke atas resistance
+   Ukuran posisi = $37,50 / $61.41 = 0.6106 ETH
+   Nilai notional = 0.6106 ETH x $2,309.25 = $1,410.14
+   Bukti risiko   = 0.6106 ETH x $61.41 (jarak stop) = $37.50
+   Notional vs akun: $1,410.14 / $2,500 = 56.4% akun (tanpa leverage, masih di bawah akun)
+
+----------------------------------------------------------------------------
+UJI KEPEKAAN — stop diperlebar 2x dan dipersempit 1/2x:
+(Ukuran dihitung ulang dengan rumus yang sama; risiko dolar HARUS tetap $37,50)
+
+1. LONG di dekat support — dasar: stop $76.36 | size 0.4911 ETH | notional $1,158.40 | risiko $37.50
+   stop 2x lipat (lebar): jarak stop $152.72 -> size = $37,50 / $152.72 = 0.2455 ETH (x2 lebih kecil)
+      notional = 0.2455 x $2,358.82 = $579.20 | BUKTI risiko = 0.2455 x $152.72 = $37.50 (tetap $37,50)
+   stop 1/2x (sempit): jarak stop $38.18 -> size = $37,50 / $38.18 = 0.9822 ETH (x2 lebih besar)
+      notional = 0.9822 x $2,358.82 = $2,316.81 | BUKTI risiko = 0.9822 x $38.18 = $37.50 (tetap $37,50)
+
+2. SHORT di dekat resistance — dasar: stop $62.30 | size 0.6019 ETH | notional $1,386.30 | risiko $37.50
+   stop 2x lipat (lebar): jarak stop $124.60 -> size = $37,50 / $124.60 = 0.3010 ETH (x2 lebih kecil)
+      notional = 0.3010 x $2,303.10 = $693.15 | BUKTI risiko = 0.3010 x $124.60 = $37.50 (tetap $37,50)
+   stop 1/2x (sempit): jarak stop $31.15 -> size = $37,50 / $31.15 = 1.2039 ETH (x2 lebih besar)
+      notional = 1.2039 x $2,303.10 = $2,772.59 | BUKTI risiko = 1.2039 x $31.15 = $37.50 (tetap $37,50)
+
+3. BREAKOUT ke atas resistance — dasar: stop $61.41 | size 0.6106 ETH | notional $1,410.14 | risiko $37.50
+   stop 2x lipat (lebar): jarak stop $122.82 -> size = $37,50 / $122.82 = 0.3053 ETH (x2 lebih kecil)
+      notional = 0.3053 x $2,309.25 = $705.07 | BUKTI risiko = 0.3053 x $122.82 = $37.50 (tetap $37,50)
+   stop 1/2x (sempit): jarak stop $30.70 -> size = $37,50 / $30.70 = 1.2213 ETH (x2 lebih besar)
+      notional = 1.2213 x $2,309.25 = $2,820.29 | BUKTI risiko = 1.2213 x $30.70 = $37.50 (tetap $37,50)
+
+============================================================================
+KESIMPULAN (2-3 kalimat):
+Stop yang lebih lebar memaksamu memakai posisi lebih kecil karena ukuran
+posisi = risiko dolar dibagi jarak stop — jarak stop naik 2x, ukuran jadi
+setengahnya, supaya kerugian saat stop kena tetap $37,50. Sebaliknya posisi
+yang besar tetap berbahaya: stop yang terlalu sempit menggandakan ukuran dan
+notional (bisa melewati modal akun sehingga butuh leverage), dan posisi besar
+lebih mudah tersapu noise/slippage serta membuat kerugian beruntun terasa jauh
+lebih berat secara psikologis meski risiko per trade-nya sama di atas kertas.
+============================================================================
+
+KUIS RESMI (L13, reviewId 34):
+Akun $4.000, risiko 0,5% = $20. Long ETH $2.500, stop $2.400, jarak $100.
+Hitungan: risiko $ = $4.000 x 0,5% = $20.
+         Ukuran posisi = $20 / $100 = 0,2 ETH.
+Cek opsi: [0] 0,02 ETH -> rugi 0,02 x $100 = $2 (kekecilan, bukan $20);
+          [1] 0,2 ETH -> rugi 0,2 x $100 = $20 (TEPAT);
+          [2] 0,8 ETH -> rugi 0,8 x $100 = $80;  [3] 2 ETH -> $200.
+JAWABAN KUIS: indeks [1] — "0,2 ETH"
+============================================================================
+Paper trading saja: tanpa uang asli, tanpa API key, tanpa order, tanpa wallet.

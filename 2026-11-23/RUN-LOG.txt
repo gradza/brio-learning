@@ -1,0 +1,148 @@
+=== RUN LOG 2026-11-23 ===
+L49R2 twoSum OK, iris= [ 3, 4 ] gabung= 6 selisih= [ 1, 2 ]
+L49R2 PASS
+L50R1 faktorial5=120 fib10=55 sumNested=15
+L50R1 PASS
+L50R2 flatten= 3 binSearch 7 -> 3, 8 -> -1
+L50R2 PASS
+L50R3 hanoi3=7 langkah, hanoi4=15, permutasi4=24, sum1..100=5050
+L50R3 PASS
+BATCH1 DONE
+L49R1 unik= 6 top3= [["belajar",2],["coding",2],["itu",2]]
+L49R1 PASS
+L49R3 grup= 3 ambilMat= [ 'Ani', 'Budi' ]
+L49R3 PASS
+BATCH1 FIX DONE
+L51R1 total=52000 diskon Kopi 20% = 20000
+L51R1 PASS
+L51R2 bagi 10/2 = 5 | bagi 5/0 error = bagi nol | status = sukses
+L51R2 PASS
+L51R3 suara = meong,guk | update = {"nama":"Brio Baru"} | publik = {"id":1,"nama":"Brio"}
+L51R3 PASS
+L52R1 html = <div><div class="card"><h3>Kopi</h3><p>Rp25.000</p><span>Stok: 5</span></div><div class="card"><h3>Teh</h3><p>Rp15.000</p><span>Habis</span></div></div>
+L52R1 PASS
+L52R2 html = <ul><li>✓ Belajar React</li><li>Buat PR</li></ul> | kosong = <p>Belum ada tugas</p>
+L52R2 PASS
+L52R3 html = <div><header>Dashboard</header><main><p>Selamat datang</p><button class="btn-utama">Simpan</button><button class="btn">Batal</button></main></div>
+L52R3 PASS
+BATCH2 DONE
+L53R1 valid=0 error, tidak valid=4 error: nama,email,umur,password
+L53R1 PASS
+L53R2 valid ok, invalid errors = {"nama":"wajib diisi","email":"format salah","umur":"minimal 0"}
+L53R2 PASS
+L53R3 POST valid=201 (id 1,2), invalid=422, total users= 2
+L53R3 PASS
+L54R1 tanpa index: 2.11ms, plan=['SCAN pelanggan']
+L54R1 dengan index: 1.96ms, plan=['SEARCH pelanggan USING INDEX idx_kota (kota=?)'], baris=2036
+L54R1 PASS
+L54R2 tanpa index: ['SCAN pesanan']
+L54R2 composite   : ['SEARCH pesanan USING COVERING INDEX idx_pel_status (pelanggan_id=? AND status=?)']
+L54R2 partial     : ['SEARCH pesanan USING COVERING INDEX idx_pel_status (pelanggan_id=?)']
+L54R2 pelanggan 42 selesai = 13 pesanan
+L54R2 PASS
+L54R3 tanpa expr-index: ['SCAN akun']
+L54R3 dengan expr-index: ['SEARCH akun USING INDEX idx_email_lower (<expr>=?)']
+L54R3 LIKE prefix plan : ['SCAN akun']
+L54R3 user1% = 11111 akun; cari user123 = None
+L54R3 PASS
+BATCH3 DONE
+L54R3-fix email user123 = [EMAIL-REDACTED] | plan = ['SEARCH akun USING INDEX idx_email_lower (<expr>=?)'] | ditemukan (case-insensitive) = None
+BATCH3-FIX DONE
+L54R3-fix email user123 = [EMAIL-REDACTED] | ditemukan = (124, '[EMAIL-REDACTED]') | param UPPERCASE (salah) = None
+L54R3-fix PASS — expression index bekerja, parameter harus dinormalisasi dulu
+BATCH3-FIX2 DONE
+L55R1 baris bersih = 4 | total penjualan = Rp 186,500
+nama    kota  harga  jumlah  total
+ Ani Jakarta  25000       2  50000
+Budi Jakarta  30000       1  30000
+Cici Bandung  15500       3  46500
+Dedi    None  12000       5  60000
+L55R1 PASS
+L55R2 pivot:
+            total
+kategori        
+Bahan      84000
+Minuman   140000
+L55R2 total keseluruhan = Rp 224,000
+L55R2 PASS
+L55R3 Q1=112.5 Q3=128.75 batas=153.125 outlier=5000 (1 baris) | rata A=110.0 B=127.5
+L55R3 PASS
+L56R1 total 6 bln = 955 unit, rata-rata = 159.2, max Jun? tidak — max Mei 200
+L56R1 PASS
+L56R2 korelasi tinggi-berat r = 0.279 (positif, sesuai konstruksi 0.5/unit)
+L56R2 PASS
+L56R3 total A=590 B=560, selisih=30, puncak A Q4=180
+L56R3 PASS
+BATCH4 DONE
+L57R1 hitung=1 lalu 0 (floor), total katalog=40000
+L57R1 PASS
+L57R1 file .kt baris: 20
+L57R2 navigasi: Beranda -> Detail #7 -> Keranjang, back -> Detail #7
+L57R2 PASS
+L57R3 DAO: 3 insert, 1 selesai, 1 hapus -> tersisa: [(1, 'Belajar Kotlin', 0), (2, 'Buat layout', 1)]
+L57R3 PASS
+L58R1 Kopi diskon 20% = 20000, Teh tanpa diskon = 15000
+L58R1 PASS
+L58R2 delegate log = ['pilih:Belajar Swift', 'hapus:Buat UI'] | sisa items = ['Belajar Swift']
+L58R2 PASS
+L58R3 decode 2 pengguna, aktif = ['Ani']
+L58R3 PASS
+BATCH5 DONE
+L59R1 VM sedang 720 jam: on-demand $33.41 vs reserved $20.04 (hemat $13.36)
+L59R1 storage 100GB: standar $2.30 / jarang $1.25 / arsip $0.40 per bulan
+L59R1 PASS
+L59R2 object store: put v1+v2, get terbaru=v2, get v1 tetap bisa, md5 berbeda
+L59R2 PASS
+L59R3 beban->instance: [(80, 1), (150, 2), (320, 4), (480, 5), (250, 5), (90, 1), (60, 1)]
+L59R3 puncak 480 req/dtk butuh 5 instance; turun ke 60 -> kembali 1
+L59R3 PASS
+BATCH6 DONE
+L60R1 example.com IPv4=['198.18.46.54'] TLS=TLSv1.3 sertifikat berlaku 755725 hari lagi, HTTP=200
+L60R1 PASS
+L60R2 HTTP mentah (TLS via CONNECT) ke example.com: status=200, body 589 byte, mengandung "Example Domain"
+L60R2 PASS
+L60R3 handshake TLS (via CONNECT) example.com: ['122ms', '155ms', '140ms'] rata-rata 139ms
+L60R3 round-robin 9 request: ['srv-1', 'srv-2', 'srv-3', 'srv-1', 'srv-2', 'srv-3', 'srv-1', 'srv-2', 'srv-3'] -> merata 3/3/3
+L60R3 PASS
+BATCH6-FIX DONE
+L61R2 MLP 2->16->2, loss akhir=0.165, akurasi latih=0.996, uji=0.933
+L61R2 PASS
+L61R3 batch 32, early stopping di epoch 10, val loss terbaik=0.8612, akurasi val=0.988
+L61R3 PASS
+L62R1 vocab = ['belajar', 'coding', 'dan', 'itu', 'kopi', 'menyenangkan', 'saya', 'suka']
+L62R1 matriks BoW:
+ [[1. 1. 0. 0. 0. 0. 1. 1.]
+ [0. 1. 0. 1. 0. 1. 0. 0.]
+ [0. 1. 1. 0. 1. 0. 1. 1.]]
+L62R1 PASS
+L62R2 kemiripan query "kucing makan ikan": [('kucing suka makan ikan', 0.866), ('anjing suka makan tulang', 0.259), ('ikan berenang di air', 0.219), ('kucing dan anjing adalah hewan peliharaan', 0.183)]
+L62R2 PASS
+L62R3 prediksi uji: [('produk bagus dan pelayanan ramah', 'positif', 'positif'), ('saya kecewa pelayanan lambat', 'negatif', 'negatif'), ('sangat bagus sekali', 'positif', 'positif'), ('produk rusak mengecewakan', 'negatif', 'negatif')]
+L62R3 akurasi = 4/4
+L62R3 PASS
+BATCH7 DONE
+L61R1 regresi: w=2.487 (target 2.5), b=3.992 (target 4.0), MSE=0.940
+L61R1 PASS
+BATCH7-FIX DONE
+L63R1 monolith: deploy 25 mnt, 1 modul gagal -> blast 100% sistem
+L63R1 microservices: deploy 4 mnt/service, 1 service gagal -> blast 25%
+L63R1 avail 4x99% seri = 0.9606 vs butuh >=1 hidup = 1.000000
+L63R1 PASS
+L63R2 urutan: ['GAGAL', 'GAGAL', 'GAGAL', 'DITOLAK-cepat', 'OK'] | state akhir: CLOSED
+L63R2 PASS
+L63R3 skor tertimbang (bobot umum): [('Modular monolith', 3.6), ('Microservices', 3.6), ('Monolith', 3.2)]
+L63R3 kesimpulan: modular monolith menang di skor umum — microservices hanya bila tim & beban besar
+L63R3 PASS
+L64R1 1 partisi (2026): 4999 baris, 0.83ms | semua partisi: 14997 baris, 2.83ms — pruning menghemat ~2/3 pemindaian
+L64R1 PASS
+L64R2 sebaran 1000 user di 4 shard: [266, 235, 234, 265] (min 234, max 266)
+L64R2 user 42 -> shard 2 | user 999 -> shard 2
+L64R2 tambah shard ke-5: 812/1000 key pindah (81.2%) — tanpa consistent hashing hampir semua pindah
+L64R2 PASS
+BATCH8 DONE
+L63R3 skor tertimbang (bobot umum): [('Modular monolith', 3.6), ('Microservices', 3.6), ('Monolith', 3.2)]
+L63R3 kesimpulan: SERI 3.6 — modular monolith vs microservices; pilihan tergantung bobot tim/beban, bukan mutlak
+L63R3 PASS
+L64R3 tulis saldo 100->150 di t=1.0; baca t=1.1: replika cepat=150, replika lambat=100 (BASI); t=3.1: lambat=150
+L64R3 pelajaran: baca-setelah-tulis harus ke primary atau tunggu lag
+L64R3 PASS

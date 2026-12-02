@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk — Toko Brio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; margin: 0; line-height: 1.5; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; padding: 1rem; background: #111827; color: #fff; }
+    header nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+    header nav a { color: #fff; }
+    header input { padding: .5rem; }
+    main { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .kartu { display: flex; flex-direction: column; border: 1px solid #d1d5db; border-radius: 8px; padding: 1rem; }
+    .kartu p { flex: 1; }
+    .kartu button { margin-top: auto; padding: .5rem; background: #2563eb; color: #fff; border: 0; cursor: pointer; }
+    .unggulan { grid-column: span 2; background: #eff6ff; }
+    @media (max-width: 640px) { .unggulan { grid-column: span 1; } }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Toko Brio</strong>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#katalog">Katalog</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <input type="search" placeholder="Cari produk..." aria-label="Cari produk">
+  </header>
+  <main>
+    <h1>Katalog Produk</h1>
+    <div class="grid">
+      <article class="kartu unggulan">
+        <h2>Laptop Pro 14 — Produk Unggulan</h2>
+        <p>Laptop tipis dan cepat untuk coding dan desain, dengan baterai tahan seharian penuh dan layar tajam yang nyaman dipakai lama.</p>
+        <p><strong>Rp12.499.000</strong></p>
+        <button type="button">Beli Sekarang</button>
+      </article>
+      <article class="kartu">
+        <h2>Mouse Wireless</h2>
+        <p>Mouse senyap dan ergonomis.</p>
+        <p><strong>Rp249.000</strong></p>
+        <button type="button">Beli</button>
+      </article>
+      <article class="kartu">
+        <h2>Keyboard Mekanikal</h2>
+        <p>Keyboard dengan switch tactile yang responsif, lampu latar, dan keycap yang awet untuk mengetik seharian.</p>
+        <p><strong>Rp899.000</strong></p>
+        <button type="button">Beli</button>
+      </article>
+      <article class="kartu">
+        <h2>Monitor 27 inci</h2>
+        <p>Layar IPS 2K yang jernih untuk kerja dan hiburan.</p>
+        <p><strong>Rp3.199.000</strong></p>
+        <button type="button">Beli</button>
+      </article>
+      <article class="kartu">
+        <h2>Headset Noise Cancelling</h2>
+        <p>Headset dengan peredam bising aktif dan mikrofon jernih untuk rapat daring.</p>
+        <p><strong>Rp1.499.000</strong></p>
+        <button type="button">Beli</button>
+      </article>
+      <article class="kartu">
+        <h2>Webcam HD</h2>
+        <p>Webcam 1080p dengan penutup privasi.</p>
+        <p><strong>Rp549.000</strong></p>
+        <button type="button">Beli</button>
+      </article>
+      <article class="kartu">
+        <h2>Hub USB-C</h2>
+        <p>Hub 7 port: HDMI, USB-A, USB-C, dan pembaca kartu memori dalam satu perangkat ringkas.</p>
+        <p><strong>Rp399.000</strong></p>
+        <button type="button">Beli</button>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

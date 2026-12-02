@@ -1,0 +1,2 @@
+Nama lengkap: Usia: Nilai Matematika: Nilai Bahasa Indonesia: Nilai IPA: Persentase kehadiran: Ikut ekstrakurikuler? (ya/tidak): Nama: Alya | Usia: 17 | Rata-rata: 90.00 | Kehadiran: 95.0% | Lulus: True | Beasiswa: True | Predikat: Istimewa
+Tipe data rata_rata: float, tipe data lulus: bool

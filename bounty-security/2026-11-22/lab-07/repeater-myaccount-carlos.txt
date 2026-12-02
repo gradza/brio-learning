@@ -1,0 +1,11 @@
+--- BASELINE ---
+GET /my-account?id=wiener
+-> 200 | panjang respons: 234 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>My Account</title></head><body><h1>My Account</h1><p>Login sebagai: wiener</p><p>Username: Wiener</p><p>Email: [EMAIL-REDACTED]</p><p>API key: LAB-KEY-wiener-1111</p>
+
+--- MODIFIKASI (id=carlos) ---
+GET /my-account?id=carlos
+-> 200 | panjang respons: 234 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>My Account</title></head><body><h1>My Account</h1><p>Login sebagai: wiener</p><p>Username: Carlos</p><p>Email: [EMAIL-REDACTED]</p><p>API key: LAB-KEY-carlos-2222</p>
+
+Kesimpulan: respons BERBEDA

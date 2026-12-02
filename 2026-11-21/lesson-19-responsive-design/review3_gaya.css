@@ -1,0 +1,167 @@
+/* review3_gaya.css — L19 Putaran 3: halaman blog responsif mobile-first.
+   Gaya dasar ditulis untuk HP (satu kolom, nav vertikal); breakpoint
+   ditambah dari kecil ke besar (768px lalu 1024px), semuanya min-width. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #222;
+}
+
+/* Semua gambar tidak pernah meluber keluar wadahnya. */
+img { max-width: 100%; height: auto; }
+
+/* ---- Gaya dasar (HP): semua bagian bertumpuk satu kolom ---- */
+.site-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #1f2937;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav-utama {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nav-utama a {
+  color: #e5e7eb;
+  text-decoration: none;
+  padding: 0.5rem 0;
+}
+
+.nav-utama a:hover { color: #fff; text-decoration: underline; }
+
+.layout-utama {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.artikel h1 {
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  line-height: 1.15;
+  margin: 0.5rem 0;
+}
+
+.meta-artikel { color: #6b7280; font-size: 0.9rem; }
+
+.hero {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.sidebar {
+  background: #f3f4f6;
+  padding: 1rem;
+  border-radius: 8px;
+  align-self: start;
+}
+
+.sidebar h2 { font-size: 1.1rem; margin-top: 0; }
+
+.newsletter { margin-bottom: 1.5rem; }
+
+.form-newsletter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-newsletter input {
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  max-width: 100%;
+}
+
+.form-newsletter button {
+  padding: 0.6rem 1rem;
+  min-height: 44px;
+  border: none;
+  border-radius: 6px;
+  background: #1f2937;
+  color: #fff;
+  cursor: pointer;
+}
+
+.artikel-populer ul { padding-left: 1.25rem; }
+
+.artikel-terkait {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.artikel-terkait h2 { font-size: 1.4rem; }
+
+.grid-terkait {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.kartu-terkait {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.kartu-terkait img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.kartu-terkait h3 { font-size: 1.05rem; margin: 0.75rem 1rem 0.25rem; }
+.kartu-terkait p { margin: 0 1rem 1rem; color: #4b5563; }
+
+.site-footer {
+  padding: 1rem;
+  text-align: center;
+  color: #6b7280;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ---- Mulai 768px: nav horizontal + grid terkait cair ---- */
+@media (min-width: 768px) {
+  .site-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-utama {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  /* Jumlah kolom menyesuaikan lebar tanpa media query tambahan. */
+  .grid-terkait {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+}
+
+/* ---- Mulai 1024px: konten utama + sidebar berdampingan ---- */
+@media (min-width: 1024px) {
+  .layout-utama {
+    grid-template-columns: 2fr 1fr;
+    gap: 2.5rem;
+  }
+}

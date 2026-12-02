@@ -1,0 +1,89 @@
+======================================================================
+SKENARIO A — KONTROL: penyerang panggil changeOwner LANGSUNG
+======================================================================
+  owner awal: 0xOWNER...a1
+  Penyerang (EOA) memanggil Telephone.changeOwner(attacker):
+    [hop: EOA penyerang -> Telephone] satu call, tx.origin == msg.sender == EOA penyerang
+    [di dalam Telephone.changeOwner] tx.origin=0xATTACKER...b2 | msg.sender=0xATTACKER...b2
+      cek: tx.origin (0xATTACKER...b2) != msg.sender (0xATTACKER...b2) ? False
+      -> KONDISI FALSE: owner tetap 0xOWNER...a1 (tidak ada perubahan, tidak revert)
+
+  HASIL: owner = 0xOWNER...a1 (berubah? False)
+  => TERBUKTI: panggilan langsung GAGAL — persis seperti di Ethernaut: tx.origin == msg.sender membuat kondisi false.
+
+======================================================================
+SKENARIO B — SERANGAN: EOA -> Attacker -> Telephone
+======================================================================
+  owner awal: 0xOWNER...a1
+  Penyerang (EOA) memanggil Attacker.attack(telephone):
+    [di dalam Attacker.attack] tx.origin=0xATTACKER...b2 | msg.sender=0xATTACKER...b2
+      Attacker meneruskan: telephone.changeOwner(msg.sender=0xATTACKER...b2)
+    [hop: Attacker -> Telephone] message call baru: tx.origin tetap, msg.sender = alamat Attacker
+    [di dalam Telephone.changeOwner] tx.origin=0xATTACKER...b2 | msg.sender=0xATTACKER_CT...c3
+      cek: tx.origin (0xATTACKER...b2) != msg.sender (0xATTACKER_CT...c3) ? True
+      -> KONDISI TRUE: owner 0xOWNER...a1 -> 0xATTACKER...b2
+
+  HASIL: owner = 0xATTACKER...b2 (berubah? True)
+  => TERBUKTI: kepemilikan BERPINDAH ke penyerang. Satu kontrak perantara cukup — tanpa private key owner, tanpa modal, satu transaksi.
+
+  TABEL RANTAI PANGGILAN (3 hop yang dilacak):
+  | Hop | tx.origin | msg.sender |
+  |-----|-----------|------------|
+  | (a) EOA -> Attacker.attack | 0xATTACKER...b2 | 0xATTACKER...b2 |
+  | (b) Attacker -> Telephone.changeOwner | 0xATTACKER...b2 | 0xATTACKER_CT...c3 |
+  | (c) di dalam changeOwner | 0xATTACKER...b2 | 0xATTACKER_CT...c3 |
+  tx.origin TIDAK PERNAH berubah; msg.sender berubah di setiap external call. Itulah celahnya.
+
+======================================================================
+SKENARIO C — PATCH: require(msg.sender == owner)
+======================================================================
+  owner awal: 0xOWNER...a1
+  C1 — Serangan yang sama (EOA -> Attacker -> TelephoneFixed):
+    [di dalam Attacker.attack] tx.origin=0xATTACKER...b2 | msg.sender=0xATTACKER...b2
+      Attacker meneruskan: telephone.changeOwner(msg.sender=0xATTACKER...b2)
+    [hop: Attacker -> Telephone] message call baru: tx.origin tetap, msg.sender = alamat Attacker
+    [di dalam TelephoneFixed.changeOwner] tx.origin=0xATTACKER...b2 | msg.sender=0xATTACKER_CT...c3
+      cek: msg.sender (0xATTACKER_CT...c3) == owner (0xOWNER...a1) ? False
+      -> REVERT: require(msg.sender == owner) gagal; owner tetap 0xOWNER...a1
+  HASIL C1: owner tetap 0xOWNER...a1 — serangan GAGAL.
+
+  C2 — Varian yang TIDAK berhasil setelah patch: penyerang
+       memanggil changeOwner SECARA LANGSUNG:
+    [hop: EOA penyerang -> TelephoneFixed] tx.origin == msg.sender == penyerang, tapi msg.sender != owner
+    [di dalam TelephoneFixed.changeOwner] tx.origin=0xATTACKER...b2 | msg.sender=0xATTACKER...b2
+      cek: msg.sender (0xATTACKER...b2) == owner (0xOWNER...a1) ? False
+      -> REVERT: require(msg.sender == owner) gagal; owner tetap 0xOWNER...a1
+  HASIL C2: owner tetap 0xOWNER...a1 — panggilan langsung penyerang JUGA gagal (require msg.sender == owner).
+
+  C3 — Kontrol positif: owner sah ganti owner langsung:
+    [di dalam TelephoneFixed.changeOwner] tx.origin=0xOWNER...a1 | msg.sender=0xOWNER...a1
+      cek: msg.sender (0xOWNER...a1) == owner (0xOWNER...a1) ? True
+      -> LOLOS: owner 0xOWNER...a1 -> 0xOWNER_BARU...e5
+  HASIL C3: owner kini 0xOWNER_BARU...e5 — fungsi tetap berguna bagi owner sah.
+  => TERBUKTI: patch menutup serangan via perantara MAUPUN langsung, tanpa merusak fungsi sah.
+  Catatan: setelah patch, owner yang memakai kontrak perantara/wallet pintar untuk memanggil changeOwner akan DITOLAK juga — itu harga yang benar: otorisasi harus berdasarkan pemanggil langsung, bukan penanda tangan awal.
+
+======================================================================
+SKENARIO D — KUIS RONDE 2 (varian Vault): require(tx.origin == owner)
+======================================================================
+  Vault: owner=0xOWNER...a1, saldo=100 ETH
+  Penyerang membujuk owner memanggil satu fungsi di kontrak jahat (mis. 'klaim hadiah' / 'minta tanda tangan'):
+    [hop: EOA owner -> Malicious.doSomething] tx.origin == msg.sender == owner
+    [di dalam Malicious.doSomething] tx.origin=0xOWNER...a1 | msg.sender=0xOWNER...a1
+      Kontrak jahat meneruskan: vault.withdraw()
+    [hop: Malicious -> Vault] message call baru: tx.origin tetap owner, msg.sender = alamat Malicious
+    [di dalam Vault.withdraw()] tx.origin=0xOWNER...a1 | msg.sender=0xMALICIOUS...f6
+      cek: require(tx.origin (0xOWNER...a1) == owner (0xOWNER...a1)) ? True
+      -> LOLOS: 100 ETH dikirim ke 0xATTACKER...b2; vault kini 0 ETH
+
+  HASIL: vault saldo = 0 ETH (dicuri? True)
+  => TERBUKTI (jawaban kuis: opsi 1): dana Vault BERHASIL dicuri, karena tx.origin tetap owner di seluruh rantai panggilan, meskipun msg.sender di Vault adalah kontrak penyerang. Cek tx.origin == owner TIDAK membedakan 'owner memanggil langsung' dari 'owner dipancing memanggil kontrak jahat'.
+
+======================================================================
+SEMUA SKENARIO SELESAI — 4/4 assertion lolos.
+Kesimpulan: (A) panggilan langsung gagal mengubah owner;
+(B) via satu kontrak perantara owner berpindah ke penyerang;
+(C) patch msg.sender == owner menutup serangan via perantara
+    maupun langsung; (D) varian Vault tx.origin == owner
+    memungkinkan pencurian dana lewat phishing.
+======================================================================

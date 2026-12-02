@@ -1,0 +1,51 @@
+[binance] OK last=66.23 ticker=2.445s ohlcv=0.587s markets=3751
+[kraken] OK last=66.31 ticker=2.255s ohlcv=1.326s markets=1436
+
+--- binance : 10 candle M15 SOL/USDT (terakhir) ---
+  1795223700000 O=69.07 H=69.2 L=68.81 C=68.81 V=23654.576
+  1795224600000 O=68.81 H=68.93 L=68.61 C=68.92 V=26845.36
+  1795225500000 O=68.91 H=68.95 L=68.71 C=68.84 V=16523.548
+  1795226400000 O=68.84 H=68.94 L=68.72 C=68.77 V=23657.827
+  1795227300000 O=68.77 H=68.97 L=68.7 C=68.87 V=14531.894
+  1795228200000 O=68.86 H=68.86 L=68.42 C=68.53 V=21395.428
+  1795229100000 O=68.53 H=68.72 L=68.49 C=68.57 V=14382.531
+  1795230000000 O=68.57 H=68.58 L=67.74 C=68.27 V=63239.939
+  1795230900000 O=68.26 H=68.28 L=67.75 C=67.9 V=44175.971
+  1795231800000 O=67.9 H=67.9 L=65.94 C=66.24 V=387228.357
+  last=66.23 bid=66.23 ask=66.24
+  Uji rate limit (5x fetch_ticker, detik per panggilan): [0.146, 0.144, 0.144, 0.144, 0.146]
+  Jumlah market spot yang dimuat: 3751
+--- kraken : 10 candle M15 SOL/USDT (terakhir) ---
+  1795223700000 O=69.12 H=69.17 L=68.9 C=68.9 V=214.33523606
+  1795224600000 O=68.81 H=68.85 L=68.64 C=68.85 V=560.97208029
+  1795225500000 O=68.92 H=68.93 L=68.73 C=68.79 V=81.77319713
+  1795226400000 O=68.89 H=68.91 L=68.74 C=68.78 V=183.67756871
+  1795227300000 O=68.76 H=68.91 L=68.71 C=68.89 V=80.39081022
+  1795228200000 O=68.81 H=68.81 L=68.45 C=68.51 V=148.23239338
+  1795229100000 O=68.53 H=68.7 L=68.52 C=68.59 V=153.30069255
+  1795230000000 O=68.52 H=68.52 L=67.75 C=68.3 V=370.1943096
+  1795230900000 O=68.21 H=68.21 L=67.79 C=67.91 V=533.70455261
+  1795231800000 O=67.88 H=67.88 L=65.99 C=66.31 V=1897.81996686
+  last=66.31 bid=66.16 ask=66.2
+  Uji rate limit (5x fetch_ticker, detik per panggilan): [0.688, 1.127, 0.874, 1.126, 0.875]
+  Jumlah market spot yang dimuat: 1436
+
+PERBANDINGAN HARGA TERAKHIR SOL/USDT:
+  Binance: 66.23  |  Kraken: 66.31
+  Selisih: -0.08 USDT (-0.1206%)
+  Waktu respons ticker: Binance 2.445s vs Kraken 2.255s
+  Waktu respons OHLCV M15: Binance 0.587s vs Kraken 1.326s
+  Rate limit error: TIDAK ADA (enableRateLimit=True; jeda antar panggilan: Binance [0.146, 0.144, 0.144, 0.144, 0.146], Kraken [0.688, 1.127, 0.874, 1.126, 0.875])
+
+KUIS PUTARAN 3 (dirancang pekerja dari materi L15 — BUKAN dari generateReviewRound
+Space, karena aksi Space tidak tersedia di subagent; lihat laporan akhir):
+  Pertanyaan: Apa yang dilakukan enableRateLimit=True di CCXT?
+  Opsi 0: "Menunda request otomatis agar tidak melanggar batas rate exchange" <-- BENAR
+  Opsi 1: "Menjamin profit dari trading" (salah — CCXT tidak menjamin profit)
+  Opsi 2: "Menghapus API key dari kode" (salah)
+  Opsi 3: "Membuat order dieksekusi lebih cepat" (salah — justru memberi jeda)
+  Jawaban: indeks 0. Penalaran: materi menyebut CCXT menangani limit rate antar
+  exchange; skrip ini memakai enableRateLimit=True dan 5x fetch_ticker berurutan
+  TIDAK menghasilkan error rate limit — jeda terukur: Binance ~0.145 dtk/panggilan,
+  Kraken ~0.7-1.1 dtk/panggilan (throttle CCXT bekerja). Jumlah market spot yang
+  dimuat: Binance 3751, Kraken 1436.

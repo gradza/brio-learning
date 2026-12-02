@@ -1,0 +1,12 @@
+--- GET / ---
+{"pesan":"Selamat datang di server toko buku!"}
+HTTP 200
+--- GET /produk ---
+[{"id":1,"nama":"Buku Belajar Python","harga":89000},{"id":2,"nama":"Buku JavaScript untuk Pemula","harga":99000},{"id":3,"nama":"Buku Desain Sistem","harga":129000}]
+HTTP 200
+--- GET /produk/2 ---
+{"id":2,"nama":"Buku JavaScript untuk Pemula","harga":99000}
+HTTP 200
+--- GET /produk/99 (tidak ada) ---
+{"error":"Produk tidak ditemukan"}
+HTTP 404

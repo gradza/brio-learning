@@ -1,0 +1,34 @@
+# L43 — Docker Compose: Menjalankan Aplikasi, Database, dan Cache dalam Satu Perintah
+# Latihan Space: docker-compose.yml untuk aplikasi Node.js + Postgres + Redis;
+# jalankan (docker compose up), cek log tiap service, pastikan aplikasi terhubung
+# ke database, matikan (docker compose down).
+#
+# Docker TIDAK terpasang di VM ini — tidak ada container sungguhan. Yang dibuktikan
+# nyata: (1) file compose valid secara struktur (diverifikasi r1_verifikasi.py);
+# (2) aplikasi Node yang sama (membaca DATABASE_URL/REDIS_URL dari environment,
+# seperti yang diteruskan Compose) berjalan sebagai proses lokal dan merespons;
+# (3) database disimulasikan lewat sqlite (file) agar "terhubung ke database"
+# benar-benar terjadi, bukan sekadar klaim.
+services:
+  app:
+    build: .
+    ports:
+      - '3000:3000'
+    environment:
+      - DATABASE_URL=postgres://user:pass@db:5432/appdb
+      - REDIS_URL=redis://redis:6379
+    depends_on:
+      - db
+      - redis
+  db:
+    image: postgres:16
+    environment:
+      - POSTGRES_USER=user
+      - POSTGRES_PASSWORD=pass
+      - POSTGRES_DB=appdb
+    volumes:
+      - db-data:/var/lib/postgresql/data
+  redis:
+    image: redis:7
+volumes:
+  db-data:

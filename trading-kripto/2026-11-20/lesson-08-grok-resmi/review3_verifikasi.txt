@@ -1,0 +1,74 @@
+# Pelajaran 8 — Putaran 3: Verifikasi Skenario Breakdown & Batas-Batas AI
+Space: Trading Kripto · 2026-11-20 · Data 19:44 WIB (12:44 UTC)
+Sumber: Binance public REST API (data-api.binance.vision).
+CATATAN JUJUR: Grok tidak diakses langsung; semua angka dihitung dari
+data chart nyata, bukan jawaban AI.
+
+## Verifikasi angka skenario (BTC/USDT, harga ±61.560 saat disusun)
+
+- Support 61.230: BENAR — low 30 hari (61.230,00, 20 Nov) dan low
+  19 Nov 61.428,26. Level ini sudah dites hari ini: candle M15 12:00 UTC
+  20 Nov menyentuh 61.230,00 persis lalu memantul ke 61.664,72 — jadi
+  levelnya "hidup" (diuji), bukan angka mati.
+- SL 62.650: BENAR — di atas high harian 20 Nov 62.639,52 (+buffer 10).
+  Jarak entry–SL 1.450 = 0,55× ATR harian (2.624) dan 2,42× ATR H1 (599):
+  masuk akal untuk trade H1, agak ketat untuk swing harian — sama
+  nuansanya seperti putaran 2 (ETH): sebutkan timeframe-nya.
+- Target A (2R): 58.300 — BENAR sebagai hitungan.
+- Target B (1× ATR): 58.606 — BENAR sebagai hitungan.
+- Target C (lebar range H1 2.965): 58.265 — BENAR sebagai hitungan.
+- Ketiga target bertemu di 58.265–58.606 (selisih hanya 341 USDT,
+  0,6%): VERIFIKASI LOLOS — tiga metode independen memberi jawaban
+  yang hampir sama. Ini menaikkan kepercayaan pada target sebagai
+  proyeksi, tapi TIDAK mengubah fakta bahwa tidak ada support historis
+  teruji di kisaran itu dalam 30 hari data.
+- Ukuran posisi 0,069 BTC dari risiko 100 USDT ÷ 1.450: BENAR.
+- Volume 24 jam 23.355 BTC (1,45 miliar USDT, 3,83 juta trade):
+  BENAR — dipakai sebagai patokan volume untuk T3.
+
+## Yang bisa diverifikasi AI vs yang tidak bisa
+
+### AI (Brio, dari data) bisa — dan sudah dilakukan di atas:
+1. Menghitung support/resistance, ATR, dan tiga proyeksi target dari
+   data klines yang sama, dengan hasil yang bisa dicek ulang angkanya.
+2. Menulis aturan trigger yang tegas (close H1, bukan wick) sehingga
+   keputusan tidak dibuat berdasarkan perasaan.
+3. Menghitung ukuran posisi dari aturan 1% dan R:R 1:2.
+4. Menandai kapan level sudah dites (wick 12:00 UTC ke 61.230,00).
+
+### AI TIDAK bisa — dan harus diakui, bukan ditutup-tutupi:
+1. **Kenapa harga jatuh.** Chart menunjukkan harga turun 24,39% dalam
+   30 hari, tapi tidak menunjukkan apakah penyebabnya makro, berita,
+   ETF flow, atau likuidasi berantai. Itu butuh sumber di luar klines.
+2. **Apakah breakdown nanti asli atau fakeout (stop-hunt).** Aturan T1–T3
+   dan K1–K3 mengurangi risiko salah baca, tapi tidak menghilangkannya.
+   Tidak ada rumus yang membedakan "jebol beneran" dari "jebakan" sebelum
+   kejadian — hanya probabilitas, bukan kepastian.
+3. **Apakah target 58.300 akan ada pembeli.** Tiga metode bertemu di
+   angka yang sama, tapi itu proyeksi geometris, bukan bukti ada demand
+   di sana.
+4. **Keputusan akhir untuk entry.** AI tidak menanggung risiko dan tidak
+   boleh menekan tombol. Yang AI berikan adalah rencana tertulis;
+   yang memutuskan tetap manusia (Melatix), termasuk berapa modal yang
+   dipakai dan apakah rencana ini dijalankan atau tidak.
+5. **Konteks di luar chart.** Funding rate, open interest, data on-chain,
+   dan sentimen tidak diperiksa dalam latihan ini — rencana ini jujur
+   disebut "rencana berbasis chart saja".
+
+## Paragraf penutup putaran 3
+Tiga putaran pelajaran ini membentuk satu alur: putaran 1 mengajarkan
+cara MEMBACA chart dengan checklist (dan menemukan bahwa jawabannya
+adalah "jangan entry"); putaran 2 membuktikan checklist yang sama
+berfungsi di pair lain (ETH) tapi menghasilkan nuansa berbeda; putaran 3
+mengajarkan cara MENULIS rencana sebelum kejadian, supaya kalau support
+jebol besok pagi, tidak ada keputusan panik — tinggal ikuti T1–T3 dan
+K1–K3 yang sudah ditulis. Di ketiga putaran, peran AI konsisten: hitung
+yang bisa dihitung, verifikasi yang bisa diverifikasi, dan katakan dengan
+jelas mana yang tidak bisa dijawab — lalu serahkan keputusan akhirnya
+kepada manusia.
+
+## Kuis putaran 3
+Kuis BARU putaran 3 dibuat oleh generateReviewRound di Space (saya tidak
+bisa memanggil aksi Space dari subagent ini — lihat laporan akhir).
+Latihan di atas dikerjakan sesuai pola variasi yang diminta tugas
+(skenario berbeda: breakdown BTC/USDT, bukan checklist umum).

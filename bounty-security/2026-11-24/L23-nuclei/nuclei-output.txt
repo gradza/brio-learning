@@ -1,0 +1,3 @@
+http-missing-security-headers medium
+exposed-backup-file high
+exposed-git-config medium

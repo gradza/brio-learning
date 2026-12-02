@@ -1,0 +1,176 @@
+=================================================================
+L23 PUTARAN 1 — Freqtrade: IStrategy EMA 9/21 + Backtest + Dry-Run
+Tanggal: 2026-11-21 | Strategi: ContohStrategiEMA (dari codeExample materi)
+=================================================================
+
+STRATEGI (freqtrade/user_data/strategies/ContohStrategiEMA.py):
+  class ContohStrategiEMA(IStrategy): INTERFACE_VERSION=3, timeframe 4h
+  minimal_roi = {"0": 0.05}  |  stoploss = -0.10
+  populate_indicators: EMA 9 dan EMA 21 (TA-Lib)
+  populate_entry_trend: enter_long = 1 saat EMA 9 > EMA 21
+  populate_exit_trend:  exit_long  = 1 saat EMA 9 < EMA 21
+
+DATA: BTC/USDT 4h, 200 candle, 2026-10-18 20:00 s.d. 2026-11-21 00:00 UTC
+  (klines publik Binance, file data/btcusdt_4h.json -> dikonversi ke
+   freqtrade/user_data/data/binance/BTC_USDT-4h.json)
+  Stake 100 USDT/trade, saldo awal 1000 USDT, fee 0.1%, max 1 open trade.
+
+PERINTAH BACKTEST (Freqtrade ASLI 2026.10, venv /home/hatch/.venv-ft):
+  freqtrade backtesting --config <runtime> --userdir user_data \
+    --strategy ContohStrategiEMA --timerange 20261018-20261121
+  (config runtime ditulis ke /tmp/ft-config-run.json oleh r1_run_backtest.py)
+
+                                             BACKTESTING REPORT                                              
+┏━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃     Pair ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃ Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ BTC/USDT │      3 │        -3.98 │         -11.925 │        -1.19 │     21:20:00 │    0     0     3     0 │
+│    TOTAL │      3 │        -3.98 │         -11.925 │        -1.19 │     21:20:00 │    0     0     3     0 │
+└──────────┴────────┴──────────────┴─────────────────┴──────────────┴──────────────┴────────────────────────┘
+                                         LEFT OPEN TRADES REPORT                                          
+┏━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  Pair ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃ Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ TOTAL │      0 │          0.0 │           0.000 │          0.0 │         0:00 │    0     0     0     0 │
+└───────┴────────┴──────────────┴─────────────────┴──────────────┴──────────────┴────────────────────────┘
+                                                ENTER TAG STATS                                                
+┏━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Enter Tag ┃ Entries ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃ Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│     OTHER │       3 │        -3.98 │         -11.925 │        -1.19 │     21:20:00 │    0     0     3     0 │
+│     TOTAL │       3 │        -3.98 │         -11.925 │        -1.19 │     21:20:00 │    0     0     3     0 │
+└───────────┴─────────┴──────────────┴─────────────────┴──────────────┴──────────────┴────────────────────────┘
+                                               EXIT REASON STATS                                               
+┏━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Exit Reason ┃ Exits ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃ Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ exit_signal │     3 │        -3.98 │         -11.925 │        -1.19 │     21:20:00 │    0     0     3     0 │
+│       TOTAL │     3 │        -3.98 │         -11.925 │        -1.19 │     21:20:00 │    0     0     3     0 │
+└─────────────┴───────┴──────────────┴─────────────────┴──────────────┴──────────────┴────────────────────────┘
+                                                      MIXED TAG STATS                                                       
+┏━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Enter Tag ┃ Exit Reason ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃ Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│           │ exit_signal │      3 │        -3.98 │         -11.925 │        -1.19 │     21:20:00 │    0     0     3     0 │
+│     TOTAL │             │      3 │        -3.98 │         -11.925 │        -1.19 │     21:20:00 │    0     0     3     0 │
+└───────────┴─────────────┴────────┴──────────────┴─────────────────┴──────────────┴──────────────┴────────────────────────┘
+                                   SUMMARY METRICS                                    
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metric                                 ┃ Value                                     ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Backtesting from                       │ 2026-10-23 20:00:00                       │
+│ Backtesting to                         │ 2026-11-21 00:00:00                       │
+│ Trading Mode                           │ Spot                                      │
+│ Max open trades                        │ 1                                         │
+│                                        │                                           │
+│ Total/Daily Avg Trades                 │ 3 / 0.11                                  │
+│ Starting balance                       │ 1000 USDT                                 │
+│ Final balance                          │ 988.075 USDT                              │
+│ Absolute profit                        │ -11.925 USDT                              │
+│ Total profit %                         │ -1.19%                                    │
+│ CAGR %                                 │ -14.48%                                   │
+│ Sharpe (closed trades)                 │ -5.00                                     │
+│ Sortino (closed trades)                │ -5.00                                     │
+│ Calmar (closed trades)                 │ -68.23                                    │
+│ SQN                                    │ -3.45                                     │
+│ Mean profit p-value                    │ 0.0746                                    │
+│ Profit factor                          │ 0.00                                      │
+│ Expectancy (Ratio)                     │ -3.97 (-1.00)                             │
+│ Avg. daily profit                      │ -0.426 USDT                               │
+│ Avg. stake amount                      │ 99.689 USDT                               │
+│ Market change                          │ -28.18%                                   │
+│ Total trade volume                     │ 587.383 USDT                              │
+│                                        │                                           │
+│ Best Pair                              │ BTC/USDT -1.19%                           │
+│ Worst Pair                             │ BTC/USDT -1.19%                           │
+│ Best trade                             │ BTC/USDT -1.70%                           │
+│ Worst trade                            │ BTC/USDT -5.43%                           │
+│ Best day                               │ 0 USDT                                    │
+│ Worst day                              │ -5.412 USDT                               │
+│ Days win/draw/lose                     │ 0 / 6 / 3                                 │
+│ Min/Max/Avg. Duration Winners          │ 0d 00:00 / 0d 00:00 / 0d 00:00            │
+│ Min/Max/Avg. Duration Losers           │ 0d 08:00 / 1d 08:00 / 0d 21:20            │
+│ Max Consecutive Wins / Loss            │ 0 / 3                                     │
+│ Rejected Entry signals                 │ 0                                         │
+│ Entry/Exit Timeouts                    │ 0 / 0                                     │
+│                                        │                                           │
+│ Min/Max balance (closed trades)        │ 988.075 USDT / 998.301 USDT               │
+│ Max % of account underwater            │ 1.19%                                     │
+│ Absolute drawdown                      │ 11.925 USDT (1.19%)                       │
+│ Drawdown duration                      │ 7 days 16:00:00                           │
+│ Profit at drawdown start               │ 0 USDT                                    │
+│ Profit at drawdown end                 │ -11.925 USDT                              │
+│ Drawdown start                         │ 2026-10-29 08:00:00                       │
+│ Drawdown end                           │ 2026-11-06 00:00:00                       │
+│                                        │                                           │
+│ Wallet based Metrics                   │                                           │
+│ Min/Max balance (wallet balance)       │ 988.075 USDT / 1000.619 USDT              │
+│ Min/Max balance dates (wallet balance) │ 2026-11-06 04:00:00 / 2026-10-28 20:00:00 │
+│ Max % of account underwater (balance)  │ 1.25%                                     │
+│ Absolute drawdown (wallet balance)     │ 12.544 USDT (1.25%)                       │
+│ Drawdown duration                      │ 8 days 08:00:00                           │
+│ Profit at drawdown start               │ 0.619 USDT                                │
+│ Profit at drawdown end                 │ -11.925 USDT                              │
+│ Drawdown start                         │ 2026-10-28 20:00:00                       │
+│ Drawdown end                           │ 2026-11-06 04:00:00                       │
+│ Sharpe (daily wallet balance)          │ -6.69                                     │
+│ Sortino (daily wallet balance)         │ -4.75                                     │
+│ Calmar (daily wallet balance)          │ -64.90                                    │
+└────────────────────────────────────────┴───────────────────────────────────────────┘
+
+Backtested 2026-10-23 20:00:00 -> 2026-11-21 00:00:00 | Max open trades : 1
+
+RINCIAN 3 TRADE (dari backtest-result-2026-11-21_03-39-35.zip):
+  1) 2026-10-28 08:00 -> 2026-10-29 08:00 | entry 81082.00 exit 79861.89 | -1.699 USDT (-1.70%) | exit_signal | 1440 mnt
+  2) 2026-10-29 16:00 -> 2026-10-30 00:00 | entry 81778.01 exit 77991.89 | -4.814 USDT (-4.82%) | exit_signal | 480 mnt
+  3) 2026-11-04 16:00 -> 2026-11-06 00:00 | entry 80296.01 exit 76088.01 | -5.412 USDT (-5.43%) | exit_signal | 1920 mnt
+
+KESIMPULAN BACKTEST (JUJUR): strategi contoh EMA 9/21 RUGI di periode ini.
+  3 trade, 0 menang, win rate 0%, rata-rata profit -3.98% per trade,
+  total -11.925 USDT (-1.19%), saldo akhir 988.075 USDT,
+  drawdown absolut 11.925 USDT (1.19%), drawdown wallet 12.544 USDT (1.25%),
+  durasi drawdown 7 hari 16 jam (29 Okt-06 Nov 2026), Sharpe -5.00,
+  profit factor 0.00, expectancy -3.97, market change BTC -28.18%.
+  Semua exit karena exit_signal (EMA 9 < EMA 21), bukan ROI/stoploss.
+  Sesuai peringatan materi: strategi bagus di contoh belum tentu profit;
+  EMA 9/21 whipsaw saat tren turun kuat. JANGAN dipakai live.
+
+DRY-RUN (freqtrade trade --dry-run, r1_run_dryrun.py, 75 dtk, lalu dihentikan):
+  - Bot Freqtrade 2026.10 BERHASIL start: wallets synced, pairlist BTC/USDT.
+  - State awal STOPPED (perilaku bawaan Freqtrade; butuh perintah /start via RPC
+    untuk mulai trading — API server tidak diaktifkan di config latihan).
+  - 0 trade simulasi dalam jendela 75 dtk: bot STOPPED + timeframe 4h
+    (process_only_new_candles) berarti keputusan paling cepat tiap 4 jam.
+  - TIDAK ADA order nyata: dry-run hanya simulasi lokal, tanpa API key live.
+  - Log lengkap: r1_dryrun_log.txt
+
+BANDINGAN BACKTEST vs DRY-RUN:
+  Backtest = data historis 28 hari (23 Okt-21 Nov), 3 trade, semua rugi.
+  Dry-run = data live saat ini, 0 trade dalam 75 dtk karena bot STOPPED.
+  Keduanya konsisten dalam satu hal: strategi ini TIDAK menghasilkan sinyal
+  profit di kondisi pasar saat ini (tren turun BTC -28%). Dry-run yang
+  lebih lama (berhari-hari, setelah /start) dibutuhkan untuk perbandingan
+  yang bermakna — dan tetap paper, bukan uang asli.
+
+KUIS PUTARAN 1 — L23 "Dalam Freqtrade, populate_entry_trend digunakan untuk apa?"
+  Opsi 0: "Menentukan kondisi entry dengan memberi nilai 1 pada kolom enter_long atau enter_short" <-- BENAR
+  Opsi 1: "Mengatur API key exchange secara otomatis" (salah)
+  Opsi 2: "Menjalankan dry-run tanpa perlu menulis strategi" (salah)
+  Opsi 3: "Menjamin backtest akan menguntungkan" (salah — backtest di atas rugi)
+  Jawaban: indeks 0. Sesuai quizAnswer di lessons-2026-11-21.json (0), isi materi,
+  dan terbukti di strategi: enter_long=1 saat EMA9>EMA21 menghasilkan 3 entry.
+
+CATATAN JUJUR LINGKUNGAN:
+  - Freqtrade TIDAK terpasang di Python sistem. Instalasi pertama di /tmp gagal:
+    /tmp hanya 512 MB (tmpfs) -> 'No space left on device'. Solusi: venv di
+    /home/hatch/.venv-ft (disk 149 GB kosong) -> BERHASIL, Freqtrade 2026.10
+    + TA-Lib + CCXT 4.5.93. Ini BACKTEST FREQTRADE ASLI, bukan Python polos.
+  - api.binance.com = HTTP 451 dari VM ini. Freqtrade diarahkan ke
+    data-api.binance.vision via ccxt_config/ccxt_async_config (urls override).
+  - Egress proxy + TLS interception: CCXT async butuh cafile gabungan
+    (certifi + CA runtime) dan aiohttp_proxy; proxyUrl bentrok karena bug
+    CCXT 4.5.93, httpsProxy hanya untuk sync, aiohttp_proxy hanya async.
+  - dataformat_ohlcv default Freqtrade 2026 adalah feather; data lokal JSON
+    baru terbaca setelah config ditambah dataformat_ohlcv=json.
+  - File bukti: freqtrade/user_data/backtest_results/backtest-result-2026-11-21_03-39-35.zip
+    + .meta.json, r1_hasil_mentah.txt (log lengkap), r1_dryrun_log.txt.

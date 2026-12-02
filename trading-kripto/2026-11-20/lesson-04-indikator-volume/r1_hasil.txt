@@ -1,0 +1,30 @@
+PELAJARAN 4 — PUTARAN 1: HARGA DULU BARU INDIKATOR; SATU INDIKATOR PER FUNGSI
+Sumber: Binance public klines (https://data-api.binance.vision/api/v3/klines), BTCUSDT 4h
+Rentang: 2026-10-10 00:00 UTC s/d 2026-11-20 12:00 UTC (250 candle)
+Indikator: EMA 50 & EMA 200 (fungsi TREND/rezim), RSI(14) Wilder (fungsi MOMENTUM),
+volume vs rata-rata 20 candle (fungsi KONFIRMASI). Satu indikator per fungsi —
+tidak memakai RSI + Stochastic + MACD bersamaan karena ketiganya momentum (redundan).
+
+5 MOMEN (dipilih tersebar; indeks = posisi candle ke-i dari 250):
+No Waktu (UTC)              Close       EMA50      EMA200EMA50 vs 200      RSI       Vol Vol rata2Arah   Vol naik & searah tren?
+1  2026-11-12 04:00      73660.61    75518.13    79717.09di BAWAH        39.31   1182.87   2554.59turun  tidak
+2  2026-11-14 08:00      67272.79    72930.91    78451.01di BAWAH        23.39   2718.53   3467.59naik   tidak
+3  2026-11-16 12:00      64467.00    69670.70    76800.06di BAWAH        30.23   4865.50   4526.21naik   vol naik, tapi lawan tren
+4  2026-11-18 12:00      63122.53    67687.92    75410.13di BAWAH        33.54   4472.28   3780.46turun  YA
+5  2026-11-20 12:00      61565.98    65728.11    73962.63di BAWAH        30.79    789.60   3514.08turun  tidak
+
+BACAAN PER MOMEN:
+1. 2026-11-12 04:00: harga 73,660.61, tren turun (EMA 50 di bawah EMA 200); RSI 39.31 (momentum melemah/condong turun); harga turun dan volume di bawah rata-rata 20 candle — pergerakan kurang didukung partisipasi.
+2. 2026-11-14 08:00: harga 67,272.79, tren turun (EMA 50 di bawah EMA 200); RSI 23.39 (oversold (<=30) — momentum turun ekstrem, rawan pantulan, BUKAN sinyal beli otomatis); harga naik dan volume di bawah rata-rata 20 candle — pergerakan kurang didukung partisipasi.
+3. 2026-11-16 12:00: harga 64,467.00, tren turun (EMA 50 di bawah EMA 200); RSI 30.23 (momentum melemah/condong turun); harga naik dan volume di atas rata-rata 20 candle — pergerakan didukung partisipasi.
+4. 2026-11-18 12:00: harga 63,122.53, tren turun (EMA 50 di bawah EMA 200); RSI 33.54 (momentum melemah/condong turun); harga turun dan volume di atas rata-rata 20 candle — pergerakan didukung partisipasi.
+5. 2026-11-20 12:00: harga 61,565.98, tren turun (EMA 50 di bawah EMA 200); RSI 30.79 (momentum melemah/condong turun); harga turun dan volume di bawah rata-rata 20 candle — pergerakan kurang didukung partisipasi.
+
+KESIMPULAN:
+Di 5 momen ini, EMA 50 selalu berada di bawah EMA 200: rezim H4 adalah tren turun, konsisten dengan struktur D1 (pelajaran 3: LL berulang).
+Indikator saling mendukung (tren + arah harga + volume) di momen [4]. Bertentangan/lemah di momen [1, 2, 3, 5]: di sana harga bergerak searah tren tapi volume di bawah rata-rata (partisipasi tipis), atau RSI netral sementara tren sudah jelas turun — artinya momentum tidak mengonfirmasi kekuatan gerak.
+Yang paling membantu membaca tren: EMA 50 vs EMA 200 (harga dulu — posisi harga relatif terhadap dua EMA ini langsung menunjukkan rezim, tanpa perlu menebak). RSI hanya pelengkap: ia mengukur kecepatan gerak, dan di tren turun yang kuat RSI bisa lama di bawah 40 tanpa itu berarti 'pasti memantul' — memakai RSI sebagai sinyal reversal melawan EMA adalah kesalahan klasik 'indikator dulu, harga belakangan'. Volume berguna sebagai konfirmasi kedua: breakout/impuls tanpa volume cenderung gagal.
+
+KUIS PUTARAN 1: Kombinasi mana yang paling redundan?
+Jawaban: indeks 1 — RSI + Stochastic + MACD, ketiganya mengukur momentum. (Benar.)
+Catatan: paper/chart demo saja — bukan sinyal trading, bukan uang asli.

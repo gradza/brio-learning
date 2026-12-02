@@ -1,0 +1,49 @@
+PELAJARAN 5 — 1% RULE | PUTARAN 1 | HASIL LATIHAN
+========================================================================
+
+Rumus: risiko Rp = akun x 1% | ukuran posisi (koin) = risiko Rp / jarak stop
+
+S1: akun kecil, stop ketat
+  Akun Rp5,000,000 | risiko 1% = Rp50,000 | stop Rp2,500,000 -> posisi 0.0200 koin
+  Jika stop tersentuh: rugi Rp50,000 (1% akun)
+
+S2: akun kecil, stop sedang
+  Akun Rp5,000,000 | risiko 1% = Rp50,000 | stop Rp5,000,000 -> posisi 0.0100 koin
+  Jika stop tersentuh: rugi Rp50,000 (1% akun)
+
+S3: akun kecil, stop lebar
+  Akun Rp5,000,000 | risiko 1% = Rp50,000 | stop Rp10,000,000 -> posisi 0.0050 koin
+  Jika stop tersentuh: rugi Rp50,000 (1% akun)
+
+S4: akun besar, stop ketat
+  Akun Rp20,000,000 | risiko 1% = Rp200,000 | stop Rp2,500,000 -> posisi 0.0800 koin
+  Jika stop tersentuh: rugi Rp200,000 (1% akun)
+
+S5: akun besar, stop lebar
+  Akun Rp20,000,000 | risiko 1% = Rp200,000 | stop Rp10,000,000 -> posisi 0.0200 koin
+  Jika stop tersentuh: rugi Rp200,000 (1% akun)
+
+SIMULASI 10 TRADE KALAH BERUNTUN (1% dari saldo berjalan)
+  Akun Rp10,000,000 -> sisa Rp9,043,821 (90.44%), rugi total 9.56%
+  Akun Rp5,000,000 -> sisa Rp4,521,910 (90.44%), rugi total 9.56%
+  Akun Rp20,000,000 -> sisa Rp18,087,642 (90.44%), rugi total 9.56%
+  (Pembanding risiko nominal tetap Rp100.000/trade, akun Rp10jt: sisa Rp9.000.000 = 90,00%)
+
+KESIMPULAN & REFLEKSI DISIPLIN
+------------------------------------------------------------------------
+1. Ukuran posisi ditentukan OLEH JARAK STOP, bukan oleh 'feeling'.
+   Stop makin lebar -> posisi makin kecil, supaya rugi tetap 1%.
+   Contoh: akun Rp5jt, stop Rp10jt/koin hanya boleh 0,005 koin.
+2. 10 kekalahan beruntun dengan risiko 1% hanya memakan ~9,56% akun
+   (akun Rp10jt -> sisa ~Rp9.043.821). Trader tetap hidup dan bisa
+   lanjut; inilah fungsi 1% rule: bertahan dari rentetan kalah.
+3. Sebaliknya, risiko 10%/trade: 10 kekalahan beruntun = akun tinggal
+   ~35% (0,9^10). Dua-tiga rentetan kalah saja sudah menghancurkan akun.
+4. Disiplin = hitung posisi SEBELUM entry, tulis stop loss, dan JANGAN
+   menggeser stop atau menambah posisi saat trade melawan arah.
+   Kekalahan beruntun adalah hal normal; yang membunuh akun adalah
+   ukuran posisi yang membesar karena emosi, bukan kekalahannya.
+5. Aturan praktis saya: tidak ada trade tanpa stop yang sudah dihitung;
+   kalau ukuran posisi hasil hitungan terasa 'terlalu kecil', itu
+   tandanya stop terlalu lebar — cari entry yang lebih baik, bukan
+   melanggar risiko.

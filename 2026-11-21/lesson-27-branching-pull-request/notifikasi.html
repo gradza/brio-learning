@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifikasi — Brio</title>
+  <style>
+    .notif { border: 1px solid #ccc; padding: 8px; margin: 8px 0; }
+    .notif-baru { background: #eef6ff; }
+    .lencana-jumlah { background: #2563eb; color: #fff; font-size: 0.6em; padding: 2px 8px; border-radius: 999px; vertical-align: middle; }
+  </style>
+</head>
+<body>
+  <h1>Notifikasi Terbaru — dari Tim <span class="lencana-jumlah" id="jumlah-notif">1 baru</span></h1>
+  <p>Daftar notifikasi terbaru untuk pengguna.</p>
+  <div class="notif notif-baru">
+    <strong>Selamat datang!</strong> — Akunmu berhasil dibuat.
+  </div>
+  <div class="notif">
+    <strong>Pelajaran baru</strong> — L27 tentang branching dan pull request sudah tersedia.
+  </div>
+  <p><button type="button" onclick="tandaiSemuaDibaca()">Tandai semua sudah dibaca</button></p>
+  <p><a href="profil.html">Kembali ke profil</a></p>
+  <script src="notifikasi.js"></script>
+</body>
+</html>

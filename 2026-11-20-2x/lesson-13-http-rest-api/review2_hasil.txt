@@ -1,0 +1,13 @@
+POST /posts -> 201, id=101
+PUT /posts/1 -> 200, title=Judul PUT V2
+PATCH /posts/1 -> 200, title=Judul PATCH V2
+Perbedaan PUT vs PATCH: PUT mengganti SELURUH representasi resource, PATCH hanya mengubah SEBAGIAN field yang dikirim.
+DELETE /posts/1 -> 200
+GET /posts/999999 -> 404 (404 = resource tidak ditemukan; client meminta id yang tidak ada)
+POST /post-salah -> 404 (404 = rute/resource tidak ada di server)
+PERBAIKI: GET /getAllBooks -> GET /books | kata kerja 'getAll' tidak perlu; method GET + nama resource jamak sudah berarti mengambil semua
+PERBAIKI: POST /createNewBook -> POST /books | kata kerja 'createNew' tidak perlu; method POST + resource sudah berarti membuat baru
+PERBAIKI: GET /deleteBook?id=7 -> DELETE /books/7 | penghapusan harus memakai method DELETE dan id di path, bukan GET dengan query
+
+Semua langkah CRUD lulus: {'POST': 201, 'PUT': 200, 'PATCH': 200, 'DELETE': 200, 'GET 404': 404, 'POST salah 404': 404}
+KUIS: POST berhasil membuat resource -> 201 Created (indeks 1).

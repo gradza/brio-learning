@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penghitung — L20 DOM dan Event Handling</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 480px; margin: 40px auto; padding: 0 16px; line-height: 1.5; }
+    #angka { font-size: 3rem; font-weight: bold; display: block; margin: 8px 0; }
+    button { min-height: 44px; padding: 10px 18px; font-size: 1rem; margin-right: 8px; cursor: pointer; }
+    #pesan { font-weight: bold; color: #15803d; min-height: 1.5em; }
+    #sapaan { font-weight: bold; color: #1d4ed8; min-height: 1.5em; }
+    input { min-height: 44px; padding: 8px 12px; font-size: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Penghitung</h1>
+
+  <span id="angka">0</span>
+  <p id="pesan" aria-live="polite"></p>
+
+  <button id="tombol-tambah" type="button">Tambah</button>
+  <button id="tombol-kurang" type="button">Kurang</button>
+  <button id="tombol-reset" type="button">Reset</button>
+
+  <hr>
+
+  <h2>Sapa Saya</h2>
+  <label for="input-nama">Nama:</label>
+  <input id="input-nama" type="text" placeholder="Tulis namamu">
+  <button id="tombol-sapa" type="button">Sapa</button>
+  <p id="sapaan" aria-live="polite"></p>
+
+  <!-- Script di akhir body: DOM sudah dimuat sebelum querySelector dipakai -->
+  <script>
+    const angkaEl = document.querySelector("#angka");
+    const pesanEl = document.querySelector("#pesan");
+    const tombolTambah = document.querySelector("#tombol-tambah");
+    const tombolKurang = document.querySelector("#tombol-kurang");
+    const tombolReset = document.querySelector("#tombol-reset");
+    const inputNama = document.querySelector("#input-nama");
+    const tombolSapa = document.querySelector("#tombol-sapa");
+    const sapaanEl = document.querySelector("#sapaan");
+
+    let hitung = 0;
+
+    function perbaruiTampilan() {
+      angkaEl.textContent = hitung;
+      // Pesan berubah saat angka mencapai 10 (dan tetap tampil di atas 10)
+      pesanEl.textContent = hitung >= 10 ? "Hebat! Kamu sudah mencapai 10 🎉" : "";
+    }
+
+    tombolTambah.addEventListener("click", () => {
+      hitung++;
+      perbaruiTampilan();
+    });
+
+    tombolKurang.addEventListener("click", () => {
+      hitung--;
+      perbaruiTampilan();
+    });
+
+    tombolReset.addEventListener("click", () => {
+      hitung = 0;
+      perbaruiTampilan();
+    });
+
+    tombolSapa.addEventListener("click", () => {
+      const nama = inputNama.value.trim();
+      sapaanEl.textContent = nama === "" ? "Halo! Tulis namamu dulu ya." : "Halo, " + nama + "!";
+    });
+  </script>
+</body>
+</html>

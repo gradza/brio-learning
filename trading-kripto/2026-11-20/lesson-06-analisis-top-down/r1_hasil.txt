@@ -1,0 +1,62 @@
+PELAJARAN 6 — ANALISIS TOP-DOWN | PUTARAN 1 | HASIL & KESIMPULAN
+BTC/USDT, data nyata Binance (data-api.binance.vision; api.binance.com
+mengembalikan HTTP 451 dari VM ini). Analisis dibuat 2026-11-20 ~19:45 WIB.
+PAPER SAJA — tidak ada order nyata.
+========================================================================
+
+[1] BIAS HTF — DAILY (D1)
+- Harga (close D1 2026-11-20): $61.598,77
+- EMA 200 (D1): $73.527,82 -> harga 16,22% DI BAWAH EMA200.
+- Struktur: Lower High + Lower Low (10 candle terakhir vs 10 sebelumnya:
+  HH=False, HL=False, LH=True, LL=True). Swing 30 hari terakhir
+  high $84.377 / low $61.230 vs 30 hari sebelumnya high $87.279 /
+  low $79.800 — lower high DAN lower low.
+- ==> BIAS HTF: SHORT (BEARISH). Tren harian turun; hanya cari short.
+
+[2] ZONA MTF — HOURLY (H1), 10 hari terakhir (10–20 Nov 2026)
+Harga H1 terakhir $61.607,49; range 10 hari $61.230–$74.844.
+Kedua zona adalah zona SUPPLY (searah bias bearish — tempat cari short):
+- Zona A — Supply $73.500–$74.000. Alasan: area konsolidasi yang
+  disentuh ~25x sebagai low dan ~23x sebagai high di H1, lalu ditembus
+  ke bawah pada 10–11 Nov; kini menjadi resistance pertama di atas harga.
+- Zona B — Supply $64.500–$65.500. Alasan: konsolidasi terakhir sebelum
+  breakdown ke $61.2xx; bucket low/high H1 tersering (35x/35x) — area
+  paling sering diuji, kini resistance terdekat di atas harga.
+Tidak ada zona demand yang dipakai: melawan bias berarti melawan D1.
+
+[3] TIMING LTF — M15 (10 hari terakhir, 1.000 candle)
+Momen 1 — Zona A, 2026-11-10 13:30 UTC: harga masuk zona di $73.898.
+  2 jam kemudian $73.008 (low $72.866, high $74.844). Zona menahan:
+  harga lanjut melemah setelah menyentuh supply.
+Momen 2 — Zona B, 2026-11-15 00:00 UTC: harga masuk zona di $64.416.
+  2 jam kemudian $63.855 (low $62.006, high $64.574). Zona menahan:
+  harga jatuh tajam sampai $62.006 — rejection bersih searah bias.
+(Catatan jujur: tidak semua sentuhan menahan — Zona B ditembus naik pada
+14 Nov 15:15 UTC dan 17 Nov 21:30 UTC, dan Zona A ditembus pada
+10 Nov 18:30 dan 11 Nov 22:45 UTC. Zona bukan tembok; ia butuh konfirmasi
+LTF — rejection candle / lower high di M15 — sebelum entry.)
+
+KESIMPULAN (satu halaman)
+- Saya akan MENUNGGU. Harga sekarang ~$61.600, sudah jauh di bawah kedua
+  zona supply dan sedang di area low 30 hari ($61.230). Mengejar short
+  di sini = short di support/low, risk:reward buruk dan rawan pantulan.
+- Rencana: tunggu pullback ke Zona B ($64.500–$65.500) atau Zona A
+  ($73.500–$74.000), lalu cari konfirmasi short di M15 (rejection wick,
+  lower high, atau engulfing bearish) dengan stop di atas zona dan
+  risiko 1% per trade (Pelajaran 5). Tanpa pullback, tidak ada trade.
+- Setup LTF yang saya TOLAK karena melawan bias HTF:
+  (a) Long saat M15 memantul dari $61.230 — itu counter-trend melawan
+      D1 bearish + harga di bawah EMA200; pantulan bisa jadi bull trap.
+  (b) Long breakout di atas $65.500 tanpa struktur D1 berubah — breakout
+      kecil di LTF melawan tren besar sering gagal (terbukti 14 & 17 Nov
+      harga menembus zona lalu kembali turun).
+  (c) Short di tengah range tanpa zona (mis. short di $62.500 saat harga
+      jatuh) — entry tanpa zona = tanpa keunggulan, stop tidak jelas.
+- Prinsip top-down yang terbukti di data ini: D1 menentukan ARAH,
+  H1 menentukan TEMPAT (zona), M15 menentukan WAKTU (konfirmasi).
+  Ketiganya harus selaras; kalau M15 bilang long tapi D1 bilang short,
+  M15 yang kalah.
+========================================================================
+File: r1_topdown.py (unduh & hitung D1/H1/M15), r1_zona_m15.py,
+r1_data_mentah.json (D1 250 + H1 240 + M15 1.000 candle nyata),
+r1_momen.txt (7 momen sentuhan zona).

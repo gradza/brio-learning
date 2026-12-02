@@ -1,0 +1,49 @@
+Data: ETH/USDT H1, 200 candle, 2026-11-12 20:00:00+00:00 s/d 2026-11-21 03:00:00+00:00 (UTC)
+Close pertama: 2016.63 | Close terakhir: 1609.23 | Tertinggi: 2019.74 | Terendah: 1602.42
+
+--- Nilai akhir (candle terakhir) ---
+SMA 20 : 1667.20
+EMA 20 : 1657.23
+SMA 200: 1816.50 (hanya tersedia di candle terakhir: data cuma 200 candle)
+EMA 200: 1810.53
+Close terakhir 1609.23 vs semua MA: di bawah semua MA
+
+--- 5 momen pertama harga memotong SMA 20 / EMA 20 ---
+  2026-11-13 19:00 UTC | close 1953.98 | memotong SMA20 ke ATAS
+  2026-11-13 21:00 UTC | close 1928.74 | memotong SMA20 ke BAWAH
+  2026-11-15 08:00 UTC | close 1811.42 | memotong SMA20 ke ATAS
+  2026-11-15 09:00 UTC | close 1822.50 | memotong EMA20 ke ATAS
+  2026-11-15 14:00 UTC | close 1806.99 | memotong EMA20 ke BAWAH
+  2026-11-15 19:00 UTC | close 1824.37 | memotong EMA20 ke ATAS
+  2026-11-16 00:00 UTC | close 1814.42 | memotong SMA20 ke BAWAH
+  2026-11-16 00:00 UTC | close 1814.42 | memotong EMA20 ke BAWAH
+  2026-11-16 02:00 UTC | close 1825.47 | memotong SMA20 ke ATAS
+  2026-11-16 02:00 UTC | close 1825.47 | memotong EMA20 ke ATAS
+  2026-11-16 04:00 UTC | close 1818.67 | memotong SMA20 ke BAWAH
+  2026-11-16 04:00 UTC | close 1818.67 | memotong EMA20 ke BAWAH
+Total persilangan (SMA20+EMA20): 52
+
+--- Kecepatan reaksi (lag MA setelah titik balik harga, 8 titik balik pertama) ---
+  SMA20: lag = [8, 1, 2, 2, 1, 11, 1] | rata-rata 3.7 candle
+  EMA20: lag = [1, 1, 1, 8, 1] | rata-rata 2.4 candle
+
+--- Harga vs EMA 200 ---
+Persilangan harga vs EMA 200: 3 kali
+  2026-11-12 22:00 UTC | close 2014.17 | ke BAWAH
+  2026-11-12 23:00 UTC | close 2019.74 | ke ATAS
+  2026-11-13 00:00 UTC | close 2011.51 | ke BAWAH
+
+--- Konteks 5 persilangan pertama: tren jelas atau sideways? ---
+  2026-11-13 19:00 UTC | SMA20 ke ATAS | slope EMA20 5-candle -0.52% | deviasi -0.14% | TREN JELAS
+  2026-11-13 21:00 UTC | SMA20 ke BAWAH | slope EMA20 5-candle -0.36% | deviasi -1.26% | SIDEWAYS/CHOPPY
+  2026-11-15 08:00 UTC | SMA20 ke ATAS | slope EMA20 5-candle -0.49% | deviasi -0.11% | SIDEWAYS/CHOPPY
+  2026-11-15 09:00 UTC | EMA20 ke ATAS | slope EMA20 5-candle -0.39% | deviasi +0.46% | SIDEWAYS/CHOPPY
+  2026-11-15 14:00 UTC | EMA20 ke BAWAH | slope EMA20 5-candle +0.23% | deviasi -0.63% | SIDEWAYS/CHOPPY
+
+--- Kuis latihan (data nyata, untuk dicocokkan dengan kuis generateReviewRound) ---
+Q: Pada ETH/USDT H1 ini, close terakhir berada di mana terhadap SMA 200 dan EMA 200?
+A: Di bawah keduanya: close 1609.23 < SMA 200 1816.50 dan < EMA 200 1810.53.
+   Penalaran: harga ETH jatuh sepanjang periode (dari 2016.63 ke 1609.23, -20.2%), sehingga di akhir periode harga berada di bawah MA panjang — rezim turun.
+
+Catatan jujur: EMA 200 di awal periode masih pemanasan (seed = close pertama);
+persilangan EMA 200 di hari pertama jangan dibaca sebagai sinyal rezim.

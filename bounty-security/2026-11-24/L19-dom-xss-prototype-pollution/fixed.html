@@ -1,0 +1,4 @@
+<!-- Lab lokal L19 FIXED: sink=textContent, payload tampil sebagai teks -->
+<!doctype html><meta charset=utf-8><title>Lab DOM XSS (fixed)</title>
+<div id="out"></div>
+<script>document.getElementById('out').textContent = decodeURIComponent(location.hash.slice(1));</script>

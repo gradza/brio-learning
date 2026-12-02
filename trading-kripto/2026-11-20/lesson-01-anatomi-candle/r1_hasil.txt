@@ -1,0 +1,31 @@
+10 CANDLE D1 TERAKHIR BTC/USDT (Binance, data-api.binance.vision)
+Tanggal           Open      High       Low     Close     Body   UpWick   LoWick    Range  Arah
+2026-11-11    73796.06  74811.45  73209.12  74015.19   219.13   796.26   586.94  1602.33  Bullish
+2026-11-12    74015.20  74217.49  71113.06  71460.00  2555.20   202.29   346.94  3104.43  Bearish
+2026-11-13    71460.00  71514.01  67568.00  68314.00  3146.00    54.01   746.00  3946.01  Bearish
+2026-11-14    68314.01  68446.21  63320.00  64150.00  4164.01   132.20   830.00  5126.21  Bearish
+2026-11-15    64150.01  66132.01  62006.00  65351.05  1201.04   780.96  2144.01  4126.01  Bullish
+2026-11-16    65351.05  65696.16  63905.01  64882.87   468.18   345.11   977.86  1791.15  Bearish
+2026-11-17    64882.88  65447.00  63336.00  64947.35    64.47   499.65  1546.88  2111.00  Bullish
+2026-11-18    64947.36  65002.00  62062.97  63068.22  1879.14    54.64  1005.25  2939.03  Bearish
+2026-11-19    63068.21  64080.80  61428.26  61986.73  1081.48  1012.59   558.47  2652.54  Bearish
+2026-11-20    61986.73  62639.52  61230.00  61607.70   379.03   652.79   377.70  1409.52  Bearish
+
+Body rata-rata : 1515.77
+Range rata-rata: 2880.82
+Wick atas rata-rata : 453.05
+Wick bawah rata-rata: 912.01
+
+2 CANDLE BODY TERPANJANG:
+- 2026-11-14: body $4164.01 (Bearish), range $5126.21 — tekanan jual sangat kuat seharian, harga ditutup jauh di bawah open.
+- 2026-11-13: body $3146.00 (Bearish), range $3946.01 — tekanan jual sangat kuat seharian, harga ditutup jauh di bawah open.
+2 CANDLE WICK TERPANJANG (upper+lower):
+- 2026-11-15: total wick $2924.97 (atas $780.96, bawah $2144.01), body $1201.04 — harga sempat didorong jauh ke dua arah lalu kembali, tanda keraguan / perebutan sengit antara buyer dan seller.
+- 2026-11-17: total wick $2046.53 (atas $499.65, bawah $1546.88), body $64.47 — harga sempat didorong jauh ke dua arah lalu kembali, tanda keraguan / perebutan sengit antara buyer dan seller.
+
+KUIS PUTARAN 1 (verifikasi hitung): open $67.000, close $68.000, high $68.500, low $66.200 -> body = |68000-67000| = $1.000; range = 68500-66200 = $2.300. Jawaban benar indeks 1.
+
+Catatan: candle 2026-11-20 adalah candle D1 hari berjalan saat data diambil
+(19:42 WIB) — belum tutup, angkanya masih bisa berubah. 9 candle sebelumnya
+sudah tutup. Konteks: BTC turun dari ~$74.000 (11 Nov) ke ~$61.600 (20 Nov);
+3 candle bearish ber-body besar beruntun 12–14 Nov menandai tekanan jual dominan.

@@ -1,0 +1,20 @@
+Nilai: [85 90 78 92 88]
+Rata-rata: 86.6
+Nilai tertinggi: 92
+Nilai terendah: 78
+Jumlah: 433
+Bentuk array nilai: (5,) | dtype: int64
+
+Matriks 2x3:
+ [[1 2 3]
+ [4 5 6]]
+Shape: (2, 3)
+Matriks x 10:
+ [[10 20 30]
+ [40 50 60]]
+
+List Python biasa: [85, 90, 78, 92, 88]
+List * 2 (menggandakan isi, BUKAN mengalikan tiap elemen): [85, 90, 78, 92, 88, 85, 90, 78, 92, 88]
+NumPy array * 2 (mengalikan tiap elemen): [170 180 156 184 176]
+Rata-rata list harus dihitung manual: sum/len = 86.6
+Rata-rata NumPy langsung: nilai.mean() = 86.6

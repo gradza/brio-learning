@@ -1,0 +1,28 @@
+== pwd ==
+/home/hatch/workspace/brio-belajar/2026-11-20/lesson-06-terminal-linux
+== ls -la (awal) ==
+total 4
+drwxrws--- 1 root nogroup  32 Nov 20 15:13 .
+drwxrws--- 1 root nogroup 354 Nov 20 15:12 ..
+-rw-rw---- 1 root nogroup 101 Nov 20 15:13 log-terminal.txt
+== cat proyek-latihan/docs/catatan.txt ==
+Hari ini saya belajar terminal Linux: pwd, ls, cd, mkdir, cat, dan ls -R.
+== ls -R proyek-latihan ==
+proyek-latihan:
+data
+docs
+src
+
+proyek-latihan/data:
+
+proyek-latihan/docs:
+catatan.txt
+
+proyek-latihan/src:
+== pwd setelah kembali ==
+/home/hatch/workspace/brio-belajar/2026-11-20
+proyek-latihan dihapus dengan aman setelah verifikasi isi
+total 4
+drwxrws--- 1 root nogroup  32 Nov 20 15:13 .
+drwxrws--- 1 root nogroup 354 Nov 20 15:12 ..
+-rw-rw---- 1 root nogroup 640 Nov 20 15:13 log-terminal.txt

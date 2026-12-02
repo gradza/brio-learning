@@ -1,0 +1,60 @@
+--- BASELINE ---
+GET /search?q=jaket
+-> 200 | panjang respons: 261 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>Hasil pencarian</title></head><body><h1>Hasil pencarian</h1><p>Hasil untuk: <b>jaket</b></p><ul><li>Jaket Kulit — Rp1,500,000</li><li>Jaket Hujan — Rp250,000</li></ul
+
+--- MODIFIKASI (q=tas) ---
+GET /search?q=tas
+-> 200 | panjang respons: 224 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>Hasil pencarian</title></head><body><h1>Hasil pencarian</h1><p>Hasil untuk: <b>tas</b></p><ul><li>Tas Ransel — Rp450,000</li></ul><p>1 produk ditemukan.</p></body></h
+
+   Kesimpulan: respons BERBEDA; nilai baru TERREFLEKSI di respons.
+======================================================================
+--- BASELINE ---
+GET /search?q=jaket
+-> 200 | panjang respons: 261 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>Hasil pencarian</title></head><body><h1>Hasil pencarian</h1><p>Hasil untuk: <b>jaket</b></p><ul><li>Jaket Kulit — Rp1,500,000</li><li>Jaket Hujan — Rp250,000</li></ul
+
+--- MODIFIKASI (q=<script>alert(1)</script>) ---
+GET /search?q=%3Cscript%3Ealert%281%29%3C%2Fscript%3E
+-> 200 | panjang respons: 241 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>Hasil pencarian</title></head><body><h1>Hasil pencarian</h1><p>Hasil untuk: <b><script>alert(1)</script></b></p><ul><li>(tidak ada hasil)</li></ul><p>0 produk ditemuk
+
+   Kesimpulan: respons BERBEDA; nilai baru TERREFLEKSI di respons.
+======================================================================
+--- BASELINE ---
+GET /product?id=1
+-> 200 | panjang respons: 157 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>Jaket Kulit</title></head><body><h1>Jaket Kulit</h1><p>ID: 1</p><p>Harga: Rp1,500,000</p></body></html>
+
+--- MODIFIKASI (id=2) ---
+GET /product?id=2
+-> 200 | panjang respons: 155 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>Jaket Hujan</title></head><body><h1>Jaket Hujan</h1><p>ID: 2</p><p>Harga: Rp250,000</p></body></html>
+
+   Kesimpulan: respons BERBEDA; nilai baru TERREFLEKSI di respons.
+======================================================================
+--- BASELINE ---
+GET /product?id=1
+-> 200 | panjang respons: 157 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>Jaket Kulit</title></head><body><h1>Jaket Kulit</h1><p>ID: 1</p><p>Harga: Rp1,500,000</p></body></html>
+
+--- MODIFIKASI (id=999) ---
+GET /product?id=999
+-> 404 | panjang respons: 159 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>Tidak ditemukan</title></head><body><h1>Tidak ditemukan</h1><p>Produk id=999 tidak ada.</p></body></html>
+
+   Kesimpulan: respons BERBEDA; nilai baru TERREFLEKSI di respons.
+======================================================================
+--- BASELINE ---
+GET /product?id=1
+-> 200 | panjang respons: 157 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>Jaket Kulit</title></head><body><h1>Jaket Kulit</h1><p>ID: 1</p><p>Harga: Rp1,500,000</p></body></html>
+
+--- MODIFIKASI (id=abc) ---
+GET /product?id=abc
+-> 400 | panjang respons: 158 byte
+   cuplikan: <!doctype html><html><head><meta charset=utf-8><title>Bad Request</title></head><body><h1>Bad Request</h1><p>id harus angka, diterima: 'abc'</p></body></html>
+
+   Kesimpulan: respons BERBEDA; nilai baru TERREFLEKSI di respons.
+======================================================================

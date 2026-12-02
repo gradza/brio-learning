@@ -1,0 +1,71 @@
+==========================================================================
+L13 PUTARAN 2 RESMI — RUMUS UKURAN POSISI (ETH/USDT H1, akun $2.500)
+Periode data : 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (200 candle H1)
+Akun $2,500 | Risiko 1.5% = $37.50 per trade
+Rumus: Ukuran Posisi (ETH) = (Akun x %Risiko) / Jarak Stop
+==========================================================================
+
+Swing low terdeteksi : 13 | Swing high terdeteksi: 13
+
+Setup 1 — LONG @ candle #9 (13 Nov 05:00 UTC)
+  Swing low: $1,895.95 | buffer 0,25% = $4.74
+  Entry (close candle #10): $1,939.24
+  Stop-loss: $1,891.21 | Jarak stop: $48.03
+  Ukuran posisi = $37.50 / $48.03 = 0.780764 ETH
+  Nilai notional = 0.780764 ETH x $1,939.24 = $1,514.09 (60.56% dari akun)
+  Verifikasi risiko: 0.780764 ETH x $48.03 = $37.50 (harus $37.50)
+
+Setup 2 — SHORT @ candle #17 (13 Nov 13:00 UTC)
+  Swing high: $1,989.11 | buffer 0,25% = $4.97
+  Entry (close candle #18): $1,952.15
+  Stop-loss: $1,994.08 | Jarak stop: $41.93
+  Ukuran posisi = $37.50 / $41.93 = 0.894289 ETH
+  Nilai notional = 0.894289 ETH x $1,952.15 = $1,745.79 (69.83% dari akun)
+  Verifikasi risiko: 0.894289 ETH x $41.93 = $37.50 (harus $37.50)
+
+Setup 3 — LONG @ candle #19 (13 Nov 15:00 UTC)
+  Swing low: $1,912.00 | buffer 0,25% = $4.78
+  Entry (close candle #20): $1,927.94
+  Stop-loss: $1,907.22 | Jarak stop: $20.72
+  Ukuran posisi = $37.50 / $20.72 = 1.809846 ETH
+  Nilai notional = 1.809846 ETH x $1,927.94 = $3,489.27 (139.57% dari akun)
+  Verifikasi risiko: 1.809846 ETH x $20.72 = $37.50 (harus $37.50)
+
+==========================================================================
+STOP DIPERLEBAR 2x (Setup 1 — pembuktian risiko dolar tetap)
+==========================================================================
+  Jarak stop lama $48.03 -> baru $96.06
+  Stop baru: $1,843.18
+  Ukuran baru = $37.50 / $96.06 = 0.390382 ETH (separuh dari 0.780764 ETH)
+  Bukti risiko tetap: 0.390382 ETH x $96.06 = $37.50 = $37.50. COCOK.
+  Notional baru = 0.390382 ETH x $1,939.24 = $757.04
+
+  JIKA LUPA MENGECILKAN POSISI (tetap pakai ukuran lama):
+  Kerugian = 0.780764 ETH x $96.06 = $75.00
+  = 2x risiko rencana ($37.50 -> $75.00), yaitu 3.00% akun, bukan 1,5%.
+  Pelajaran: stop lebih lebar TIDAK menambah risiko dolar — ASALKAN ukuran
+  posisi dikecilkan proporsional. Lupa mengecilkan = risiko berlipat.
+
+==========================================================================
+KESIMPULAN JURNAL
+==========================================================================
+  1. Risiko dolar ditentukan DULU ($37,50), ukuran posisi MENGIKUTI jarak stop.
+  2. Stop rapat -> posisi besar & notional besar; stop lebar -> posisi kecil.
+  3. Perlebar stop 2x + kecilkan posisi 2x = risiko dolar TETAP $37,50 (terbukti).
+  4. Lupa mengecilkan posisi setelah stop 2x = rugi $75,00 (3% akun).
+  5. Notional bisa > risiko berkali lipat — yang dijaga adalah risiko, bukan notional.
+
+==========================================================================
+KUIS RESMI L13 (hitung dengan rumus)
+==========================================================================
+  Soal: Akun $4.000, risiko 0,5% per trade. Long SOL di $150, stop di $140.
+  Risiko dolar = $4.000 x 0,5% = $20,00.
+  Jarak stop   = $150 - $140 = $10.
+  Ukuran posisi = $20 / $10 = 2 SOL.
+  -> Jawaban: opsi [1] "2 SOL".
+  Bukan 0,13 SOL (itu $20/$150 — salah, membagi dengan harga entry, bukan
+  jarak stop), bukan 20 SOL ($200/$10 — salah, memakai 5% bukan 0,5%),
+  bukan 26,67 SOL ($400/$15 — salah total).
+==========================================================================
+Semua angka dihitung skrip dari data nyata; bukan karangan.
+Paper trading saja — tanpa uang asli, tanpa API key, tanpa order.

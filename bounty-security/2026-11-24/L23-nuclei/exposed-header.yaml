@@ -1,0 +1,15 @@
+id: lab-exposed-header
+info:
+  name: Lab Exposed Server Header / Backup File
+  author: brio-lab
+  severity: medium
+  description: Mendeteksi header Server lab dan file backup terekspos di localhost saja.
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/"
+      - "{{BaseURL}}/backup.zip"
+    matchers:
+      - type: word
+        words: ["LabShop", "PK fake backup"]
+        condition: or

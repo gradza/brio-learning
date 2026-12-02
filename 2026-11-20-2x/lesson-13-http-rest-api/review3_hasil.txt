@@ -1,0 +1,26 @@
+POST /posts -> 201, id=101, Content-Type=application/json; charset=utf-8
+PATCH /posts/1 -> 200, title=Judul PATCH R3
+PUT /posts/1 -> 200, title=Judul PUT R3, body=isi penuh R3
+Perbedaan: PATCH hanya mengubah field yang dikirim (judul saja), PUT mengganti seluruh representasi (semua field harus dikirim).
+DELETE /posts/1 -> 200
+GET /posts/1 setelah DELETE -> 200 (JSONPlaceholder adalah API palsu/latihan: data tidak benar-benar terhapus, jadi GET tetap 200 — di API nyata yang datanya terhapus, GET ini akan 404)
+GET /posts/999999 -> 404 (404: data dengan id itu tidak ditemukan)
+GET /postingan -> 404 (404: endpoint itu tidak ada)
+Arti 404 untuk pengguna awam: 'yang kamu cari tidak ada di server — periksa alamat/id-nya'.
+PERBAIKI: GET /getAllBooks -> GET /books | GET + resource jamak sudah berarti ambil semua, tanpa kata kerja
+PERBAIKI: POST /createNewBook -> POST /books | POST + resource sudah berarti buat baru
+PERBAIKI: GET /deleteBook?id=7 -> DELETE /books/7 | hapus harus DELETE dengan id di path, bukan GET
+
+=== TABEL method | URL | body | status | response | Content-Type ===
+('POST', '/posts', {'title': 'Siklus Hidup R3', 'body': 'putaran 3', 'userId': 3}, 201, "{'title': 'Siklus Hidup R3', 'body': 'putaran 3', 'userId': 3, 'id': 101}", 'application/json; charset=utf-8')
+('PATCH', '/posts/1', {'title': 'Judul PATCH R3'}, 200, "{'userId': 1, 'id': 1, 'title': 'Judul PATCH R3', 'body': 'quia et suscipit\\nsuscipit recusandae consequuntur expedita e", 'application/json; charset=utf-8')
+('PUT', '/posts/1', {'id': 1, 'title': 'Judul PUT R3', 'body': 'isi penuh R3', 'userId': 1}, 200, "{'id': 1, 'title': 'Judul PUT R3', 'body': 'isi penuh R3', 'userId': 1}", 'application/json; charset=utf-8')
+('DELETE', '/posts/1', None, 200, '{}', 'application/json; charset=utf-8')
+('GET', '/posts/1', None, 200, "{'userId': 1, 'id': 1, 'title': 'sunt aut facere repellat provident occaecati excepturi optio reprehenderit', 'body': 'q", 'application/json; charset=utf-8')
+('GET', '/posts/999999', None, 404, 'error: Not Found', None)
+('GET', '/postingan', None, 404, 'error: Not Found', None)
+
+Kesimpulan: pakai PUT bila mengganti seluruh resource, PATCH bila hanya sebagian field;
+GET tidak boleh mengubah data di server karena GET harus aman (safe) dan idempotent —
+browser/crawler boleh memanggil GET kapan saja tanpa efek samping.
+KUIS: hapus buku id 12 yang RESTful = DELETE /books/12 (indeks 0).

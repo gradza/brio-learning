@@ -1,0 +1,43 @@
+=== Jejak loop: 6! ===
+iterasi 1: i=2, hasil = sebelumnya x 2 = 2
+iterasi 2: i=3, hasil = sebelumnya x 3 = 6
+iterasi 3: i=4, hasil = sebelumnya x 4 = 24
+iterasi 4: i=5, hasil = sebelumnya x 5 = 120
+iterasi 5: i=6, hasil = sebelumnya x 6 = 720
+6! = 720 (benar: 720)
+
+=== Jejak loop: jumlah 1..20 ===
+i=1: total=1
+i=10: total=55
+i=20: total=210
+jumlah 1..20 = 210 (benar: 210, rumus 20x21/2)
+
+=== Bytecode faktorial(n) ===
+  9           0 RESUME                   0
+
+ 10           2 LOAD_CONST               1 (1)
+              4 STORE_FAST               1 (hasil)
+
+ 11           6 LOAD_GLOBAL              1 (NULL + range)
+             16 LOAD_CONST               2 (2)
+             18 LOAD_FAST                0 (n)
+             20 LOAD_CONST               1 (1)
+             22 BINARY_OP                0 (+)
+             26 CALL                     2
+             34 GET_ITER
+        >>   36 FOR_ITER                 7 (to 54)
+             40 STORE_FAST               2 (i)
+
+ 12          42 LOAD_FAST                1 (hasil)
+             44 LOAD_FAST                2 (i)
+             46 BINARY_OP               18 (*=)
+             50 STORE_FAST               1 (hasil)
+             52 JUMP_BACKWARD            9 (to 36)
+
+ 11     >>   54 END_FOR
+
+ 13          56 LOAD_FAST                1 (hasil)
+             58 RETURN_VALUE
+
+OK: bytecode mengandung instruksi iterasi/lompat (FOR_ITER/JUMP) + RETURN_VALUE.
+Kesimpulan Review 3: loop bukan sihir — CPU mengeksekusi blok instruksi yang sama berulang kali sampai kondisi berhenti; instruksi lompat (JUMP) yang mengarahkan PC kembali ke awal loop.

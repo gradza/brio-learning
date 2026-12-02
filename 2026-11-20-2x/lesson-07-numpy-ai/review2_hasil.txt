@@ -1,0 +1,44 @@
+Array suhu (3x7):
+ [[29. 31. 33. 28. 30. 34. 27.]
+ [32. 30. 35. 31. 29. 33. 30.]
+ [28. 26. 31. 34. 32. 29. 25.]]
+shape awal: (3, 7)
+
+Rata-rata tiap minggu (axis=1): [30.28571429 31.42857143 29.28571429]
+Rata-rata hari yang sama di 3 minggu (axis=0): [29.66666667 29.         33.         31.         30.33333333 32.
+ 27.33333333]
+Simpangan baku seluruh data: 2.6247
+
+Hari bersuhu > 32 C: [33. 34. 35. 33. 34.]
+Jumlah hari panas: 5
+
+Rata-rata keseluruhan: 30.3333
+Selisih tiap suhu terhadap rata-rata (broadcasting):
+ [[-1.33  0.67  2.67 -2.33 -0.33  3.67 -3.33]
+ [ 1.67 -0.33  4.67  0.67 -1.33  2.67 -0.33]
+ [-2.33 -4.33  0.67  3.67  1.67 -1.33 -5.33]]
+Cek: rata-rata array selisih ~ 0: 0.0
+
+shape sebelum transpose: (3, 7) -> sesudah .T: (7, 3)
+Array 7x3 (transpos):
+ [[29. 32. 28.]
+ [31. 30. 26.]
+ [33. 35. 31.]
+ [28. 31. 34.]
+ [30. 29. 32.]
+ [34. 33. 29.]
+ [27. 30. 25.]]
+Data minggu ke-2 (slicing suhu[1, :]): [32. 30. 35. 31. 29. 33. 30.]
+
+Semua assert lolos: shape, axis, boolean indexing, dan broadcasting benar.
+
+KESIMPULAN:
+- Operasi axis (mean(axis=0/1)) menggantikan loop bersarang: satu baris kode
+  menghitung rata-rata 3 minggu sekaligus, tanpa perulangan manual per baris/kolom.
+- Boolean indexing (suhu[suhu > 32]) memfilter 21 elemen dalam satu ekspresi;
+  dengan list biasa butuh loop + if + append, dan hasilnya tetap list biasa.
+- Broadcasting (suhu - rata_total) menerapkan satu skalar ke seluruh array 3x7
+  sekaligus di level C (vectorized), sehingga jauh lebih cepat daripada loop
+  Python yang memproses elemen satu per satu, apalagi saat data membesar
+  (ribuan baris) seperti pada dataset AI/data science sungguhan.
+

@@ -1,0 +1,25 @@
+== V2 Terminal: mulai Fri Nov 20 08:52:02 UTC 2026 ==
+pwd: /home/hatch/workspace/brio-belajar/2026-11-20-r2
+OK: folder src, data, docs dibuat
+== cat catatan.txt ==
+Hari ini saya belajar terminal Linux V2: pwd, ls, cd, mkdir, cat, ls -R, cp, mv, rm, dan skrip bash dengan verifikasi otomatis.
+== cp + mv (tambahan V2) ==
+OK: cp dan mv berhasil
+== ls -R ==
+/home/hatch/workspace/brio-belajar/2026-11-20-r2/v2-06-terminal/proyek-latihan-v2:
+data
+docs
+src
+
+/home/hatch/workspace/brio-belajar/2026-11-20-r2/v2-06-terminal/proyek-latihan-v2/data:
+catatan-arsip.txt
+
+/home/hatch/workspace/brio-belajar/2026-11-20-r2/v2-06-terminal/proyek-latihan-v2/docs:
+catatan.txt
+
+/home/hatch/workspace/brio-belajar/2026-11-20-r2/v2-06-terminal/proyek-latihan-v2/src:
+== jumlah file (harus 2) ==
+jumlah file: 2
+== cleanup aman: hapus hanya folder yang baru dibuat & diverifikasi ==
+OK: proyek-latihan-v2 dihapus dengan aman
+== V2 Terminal: SELESAI, semua pemeriksaan lulus ==

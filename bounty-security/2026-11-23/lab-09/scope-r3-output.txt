@@ -1,0 +1,22 @@
+=== Keputusan triase 5 temuan ===
+F1 [IN-SCOPE     ] app.contoh-lab.com     Stored XSS di komentar, dieksekusi di akun korban
+    -> LAPOR: in-scope via wildcard; dampak diterima (pengambilalihan akun)
+F2 [OUT-OF-SCOPE ] blog.contoh.com        Reflected XSS di parameter pencarian
+    -> TOLAK: aset tercantum out-of-scope; tidak boleh diuji lebih dalam
+F3 [OUT-OF-SCOPE ] cdn.pihak-ketiga.net   Kredensial AWS terlihat di respons error publik (tanpa request aktif, terlihat saat browsing biasa)
+    -> PASIF-SAJA: layanan pihak ketiga out-of-scope; temuan terlihat pasif -> ikuti prosedur program, jangan uji/eksploitasi
+F4 [IN-SCOPE     ] api.contoh-lab.com     Header keamanan X-Frame-Options hilang, tanpa dampak yang bisa dibuktikan
+    -> TOLAK: in-scope tapi dampak tidak memenuhi syarat (header hilang saja)
+F5 [IN-SCOPE     ] shop.contoh-lab.com    IDOR: pesanan user lain bisa dibaca dengan menukar ID
+    -> LAPOR: in-scope via wildcard; dampak diterima (kebocoran data)
+
+=== Perubahan scope tengah jalan ===
+Program menghapus api.contoh-lab.com dari scope pada 23 Nov 12:00 WIB
+T1 BOLA ditemukan & dilaporkan 11:00 WIB (SEBELUM perubahan)
+    -> TETAP VALID: temuan dibuat saat aset masih in-scope; laporan sudah masuk
+T2 BOLA baru ditemukan 13:00 WIB (SESUDAH perubahan), pengujian dimulai 12:30 WIB
+    -> TOLAK + BERHENTI: pengujian dilakukan setelah aset keluar scope — pelanggaran aturan
+T3 Bukti lama (11:00) dipakai untuk klaim temuan baru yang berbeda
+    -> TOLAK: temuan baru butuh pengujian baru, dan aset sudah out-of-scope
+
+Konsistensi keputusan vs klasifikasi scope: OK

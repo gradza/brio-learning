@@ -1,0 +1,44 @@
+Domain   : example.com
+Wordlist : file wordlist-mini.txt (16 kata)
+Metode   : socket.getaddrinfo — DNS lookup saja, tanpa HTTP
+------------------------------------------------------------
+[RESOLVE] www.example.com -> 198.18.93.41
+[RESOLVE] mail.example.com -> 198.18.93.42
+[RESOLVE] api.example.com -> 198.18.93.43
+[RESOLVE] dev.example.com -> 198.18.93.44
+[RESOLVE] staging.example.com -> 198.18.93.45
+[RESOLVE] test.example.com -> 198.18.93.46
+[RESOLVE] blog.example.com -> 198.18.93.47
+[RESOLVE] shop.example.com -> 198.18.93.48
+[RESOLVE] support.example.com -> 198.18.93.49
+[RESOLVE] admin.example.com -> 198.18.93.50
+[RESOLVE] ftp.example.com -> 198.18.93.51
+[RESOLVE] m.example.com -> 198.18.93.52
+[RESOLVE] products.example.com -> 198.18.93.53
+[RESOLVE] ns1.example.com -> 198.18.93.54
+[RESOLVE] ns2.example.com -> 198.18.93.55
+[RESOLVE] vpn.example.com -> 198.18.93.56
+------------------------------------------------------------
+Dicoba   : 16 kandidat
+Resolve  : 16
+  - www.example.com -> 198.18.93.41
+  - mail.example.com -> 198.18.93.42
+  - api.example.com -> 198.18.93.43
+  - dev.example.com -> 198.18.93.44
+  - staging.example.com -> 198.18.93.45
+  - test.example.com -> 198.18.93.46
+  - blog.example.com -> 198.18.93.47
+  - shop.example.com -> 198.18.93.48
+  - support.example.com -> 198.18.93.49
+  - admin.example.com -> 198.18.93.50
+  - ftp.example.com -> 198.18.93.51
+  - m.example.com -> 198.18.93.52
+  - products.example.com -> 198.18.93.53
+  - ns1.example.com -> 198.18.93.54
+  - ns2.example.com -> 198.18.93.55
+  - vpn.example.com -> 198.18.93.56
+Tidak ada: 0
+Catatan  : 'resolve' hanya berarti nama ada di DNS publik,
+           bukan berarti ada celah. Validasi lanjutan (apakah
+           host masih hidup, layanan apa, takeover?) hanya
+           boleh dilakukan di dalam scope yang mengizinkan.

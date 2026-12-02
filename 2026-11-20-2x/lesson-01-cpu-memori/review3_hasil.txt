@@ -1,0 +1,4 @@
+total [4,7,2] = 13
+total [4,7,2,10] * 2 = 46
+Kuis: a=10, b=a+5=15, a diubah jadi 20, print(b) = 15
+REFLEKSI: RAM hilang saat listrik mati — data tengah jalan tidak bisa dipulihkan dari RAM.

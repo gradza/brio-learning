@@ -1,0 +1,201 @@
+L23 PUTARAN 3 RESMI (reviewId 48) — Freqtrade ASLI: SOL/USDT 1h + filter EMA 50
+Tanggal: 2026-11-21 | Strategi BARU: StrategiEMARSI50_SOL
+Skrip: review3_space_freqtrade_sol.py | Strategi:
+  freqtrade/user_data/strategies/StrategiEMARSI50_SOL.py
+Live-check: review3_space_live_check.py | Dry-run DB: tradesv3.dryrun.r3.sqlite
+========================================================================
+
+STATUS TOOL (jujur, diperiksa dulu sebelum kerja):
+- Freqtrade ASLI v2026.10 di ~/.venv-ft (CCXT 4.5.93 di dalam venv
+  terkonfirmasi). Python sistem VM tidak punya freqtrade/ccxt.
+- Data SOL/USDT 1h 30 hari (720 candle, 2026-10-22 06:00 s.d. 2026-11-21
+  05:00 UTC) diunduh SEGAR dari data-api.binance.vision (endpoint publik
+  resmi Binance) karena api.binance.com = HTTP 451 dari VM ini — lalu
+  disimpan sebagai freqtrade/user_data/data/binance/SOL_USDT-1h.json.
+- Tanpa API key live, tanpa uang asli — dry-run wallet virtual $1.000,
+  stake 100 USDT/trade, max 1 open trade.
+
+STRATEGI (sesuai latihan resmi putaran 3, persis — BERBEDA dari putaran 1 & 2):
+- populate_indicators: EMA 12, EMA 26, EMA 50, RSI 14 (talib).
+- populate_entry_trend: enter_long = 1 hanya saat EMA 12 memotong ke ATAS
+  EMA 26 DAN close di atas EMA 50 DAN RSI < 65.
+- populate_exit_trend: exit_long = 1 saat RSI > 75 ATAU EMA 12 memotong
+  ke BAWAH EMA 26.
+- stoploss -2% (class + config sama). Risiko per trade: 100 USDT x 2% =
+  maks. rugi 2 USDT = 0,2% dari wallet $1.000 — di bawah batas risiko
+  1% per trade (10 USDT) yang diminta latihan.
+- minimal_roi {"0": 1.0} (ROI praktis dimatikan): exit HANYA lewat
+  exit_trend atau stoploss, supaya hitungan "exit_trend vs stoploss"
+  yang diminta latihan bersih. CATATAN JEBAKAN: config.json dasar punya
+  minimal_roi {"0": 0.05} yang MENG-OVERRIDE strategi (terlihat di log
+  run pertama: "Override strategy 'minimal_roi' ... {'0': 0.05}") — jadi
+  backtest pertama dibuang dan diulang setelah config di-set ke 1.0;
+  log run kedua mengonfirmasi "Strategy using minimal_roi: {'0': 1.0}"
+  dan "Strategy using stoploss: -0.02".
+
+BACKTEST 30 HARI (2026-10-24 08:00 s.d. 2026-11-21 00:00 UTC, 27 hari
+efektif setelah 50 candle startup EMA 50; market change SOL -37,00%
+dari 104,61 ke 65,90; file: backtest-result-2026-11-21_05-08-59.zip):
+
+  Trade: 7 | Menang 0 / kalah 7 | Win rate 0%
+  Rata-rata profit: -1,90% per trade (-1,904 USDT)
+  Total: -13,327 USDT (-1,33%) | Saldo akhir: 986,673 USDT
+  Max drawdown: 13,327 USDT (1,33% dari akun)
+  Sharpe -25,30 | Profit factor 0,00 | Expectancy -1,90
+  Durasi rata-rata 12j43m | Volume total 1.388,90 USDT
+  Exit: 3x exit_signal (exit_trend), 4x stop_loss, 0x ROI (ROI dimatikan)
+  Trade terbaik: -1,25% (tidak ada satu pun trade menang)
+  Trade terburuk: -2,19% (kena stoploss -2% + fee)
+
+  RINCIAN 7 TRADE:
+  1) 26 Okt 15:00 -> 19:00 | 102,12 -> 100,43 | -1,85 USDT (-1,85%) | exit_signal
+  2) 27 Okt 20:00 -> 29 Okt 03:00 | 101,15 -> 100,09 | -1,25 USDT (-1,25%) | exit_signal
+  3) 29 Okt 17:00 -> 19:00 | 101,91 -> 100,63 | -1,45 USDT (-1,45%) | exit_signal
+  4) 03 Nov 17:00 -> 04 Nov 00:00 | 93,54 -> 91,67 | -2,20 USDT (-2,19%) | stop_loss
+  5) 04 Nov 11:00 -> 05 Nov 15:00 | 93,60 -> 91,73 | -2,20 USDT (-2,19%) | stop_loss
+  6) 11 Nov 17:00 -> 23:00 | 84,89 -> 83,20 | -2,19 USDT (-2,19%) | stop_loss
+  7) 19 Nov 05:00 -> 16:00 | 74,60 -> 73,11 | -2,19 USDT (-2,19%) | stop_loss
+
+  PERBANDINGAN DENGAN PUTARAN 2 (SOL/USDT 1h, EMA 12/26 + RSI 14,
+  exit RSI > 70, stoploss -4%, ROI 5% aktif):
+  Putaran 2: 9 trade, win rate 33,3%, total +0,217 USDT (+0,02%),
+    profit factor 1,02, max drawdown 4,646 USDT (0,46%),
+    exit 1x ROI +5%, 8x exit_signal, 0x stoploss.
+  Putaran 3: 7 trade, win rate 0%, total -13,327 USDT (-1,33%),
+    profit factor 0,00, max drawdown 13,327 USDT (1,33%),
+    exit 3x exit_signal, 4x stop_loss.
+  Perbedaan jujur yang memengaruhi perbandingan (bukan A/B murni):
+  - Startup candle 50 (EMA 50) vs 30 di putaran 2: jendela efektif
+    putaran 3 mulai 24 Okt 08:00, putaran 2 mulai 23 Okt 10:00 — trade
+    23 Okt putaran 2 tidak ada di putaran 3 karena alasan ini.
+  - ROI dimatikan di putaran 3: trade 17 Nov putaran 2 (+5,00% lewat ROI)
+    hilang — di putaran 3 tidak ada entry 17 Nov karena filter EMA 50
+    (harga di bawah EMA 50 saat cross-up terjadi).
+  - Stoploss -2% vs -4%: 4 trade yang di putaran 2 keluar lewat sinyal
+    di -1,45% s.d. -1,85% kini menyentuh stoploss -2% dulu (-2,19%
+    termasuk fee). Stoploss yang lebih ketat justru MENGUNCI rugi
+    sebelum sinyal exit sempat bekerja.
+  - Exit RSI > 75 vs > 70: trade 27 Okt yang di putaran 2 keluar
+    +1,60% (RSI menyentuh >70) kini tertahan sampai 29 Okt dan berakhir
+    -1,25% — ambang RSI yang lebih longgar menunda exit sampai profit
+    berubah jadi rugi.
+
+DRY-RUN (bot Freqtrade ASLI, wallet virtual $1.000, stake 100 USDT):
+  - Percobaan 1 (05:09–~05:44 UTC, via driver, 3300 dtk): bot jalan, TAPI
+    runtime VM restart di tengah jalan (~05:44) mematikan prosesnya
+    SEBELUM tutup candle 06:00 UTC — log mentah hilang bersama /tmp
+    (driver menahan output sampai proses selesai). Yang terverifikasi
+    tersisa: DB r3 (0 trade / 0 order) dan proses sempat hidup
+    (PID 15832, dicek 05:11 & 05:33 UTC). Percobaan ini TIDAK dihitung
+    sebagai dry-run final; diulang dari awal dengan pencatatan langsung
+    ke file agar tahan restart.
+  - Percobaan 2 / FINAL (05:45:48–06:05:48 UTC, 20 menit, timeout 1200 dtk,
+    config SEGAR dari env, initial_state=running, enable_ws=false,
+    log langsung ke file + --logfile; log tersanitasi:
+    review3_space_dryrun.log, 106 baris):
+    * 05:46:01 state berubah ke RUNNING; 20x heartbeat tiap menit,
+      state='RUNNING' terus sampai 06:05:11; berhenti bersih 06:05:48
+      (SIGINT dari timeout, cleanup modules).
+    * 0 error / 0 exception / 0 traceback di log; exchange Binance
+      terverifikasi, CCXT 4.5.93, dry-run enabled, strategi
+      StrategiEMARSI50_SOL ter-resolve, process_only_new_candles=True.
+    * TIDAK ADA trade: DB r3 tetap 0 trade / 0 order, wallet virtual
+      tetap $1.000 (wallet_history 0 baris). Di log tidak ada baris
+      "Entering long" — 5 baris yang mengandung kata buy/sell/order
+      hanyalah teks config (order_types) dan pesan startup RPC, bukan
+      order sungguhan.
+    * Bot MELEWATI tutup candle 1h 06:00 UTC dan menganalisisnya —
+      inilah yang gagal dicapai percobaan 1.
+  - VERIFIKASI MENGAPA TIDAK ADA SINYAL (live-check pasca-tutup 06:00,
+    review3_space_live_check.py, data klines langsung Binance):
+    Candle 06:00 UTC tutup di 65,46: EMA12 67,91 < EMA26 69,40 (tidak ada
+    cross-up), close 65,46 < EMA50 71,27 (filter EMA 50 GAGAL), RSI14
+    25,8 (< 65, lolos). enter_long = FALSE karena 2 dari 3 syarat tidak
+    terpenuhi. Cek yang sama pada 05:11 UTC (sebelum dry-run final)
+    juga False (SOL 66,15; EMA12 68,01 < EMA26 69,45; close < EMA50
+    71,24; RSI 28,2). Ini BUKAN kegagalan dry-run: bot bekerja benar,
+    hanya saja kondisi entry memang tidak ada — konsisten dengan
+    backtest (hanya 7 trade dalam 27 hari, ~0,26 trade/hari).
+  - Perbandingan backtest vs dry-run: backtest mengeksekusi 7 sinyal
+    historis pada candle tertutup (27 hari); dry-run 20 menit hanya
+    menilai 1 candle baru (06:00 UTC) dan tidak ada sinyal — keduanya
+    konsisten, karena sinyal strategi ini memang langka. Perbedaan
+    mendasarnya: backtest memakai data lengkap sekaligus, dry-run
+    menunggu candle demi candle secara live; di dry-run, gangguan
+    lingkungan (restart VM, rotasi proxy, websocket) bisa menghentikan
+    analisis sama sekali — terbukti di percobaan 1.
+
+KESIMPULAN (apakah filter EMA 50 dan RSI memperbaiki hasil dibanding
+EMA 9/21 di BTC/USDT putaran 1 dan EMA 12/26 di SOL/USDT putaran 2):
+  TIDAK — pada data ini filter EMA 50 + RSI justru memperburuk hasil.
+  Putaran 3 (SOL 1h, EMA 12/26 + EMA 50 + RSI, SL -2%): 7 trade, win
+  rate 0%, total -13,33 USDT (-1,33%), profit factor 0,00, drawdown
+  maks 13,33 USDT. Putaran 2 (SOL 1h, EMA 12/26 + RSI, SL -4%, ROI 5%):
+  9 trade, win rate 33,3%, total +0,22 USDT, profit factor 1,02.
+  Putaran 1 (BTC 4h, EMA 9/21): 3 trade, win rate 0%, total -11,93 USDT
+    (-1,19%), profit factor 0,00, Sharpe -5,00, rata-rata -3,98%/trade
+    (data: r1_hasil.txt — BUKAN impas-positif; koreksi atas draf awal
+    kesimpulan ini yang sempat salah menyebut putaran 1 impas-positif).
+  Jadi vs EMA 9/21 di BTC, filter EMA 50 + RSI di putaran 3 TIDAK
+  memperbaiki apa pun: keduanya win rate 0% dan total rugi hampir sama
+  (-1,33% vs -1,19%), hanya rata-rata rugi per trade putaran 3 lebih
+  kecil (-1,90% vs -3,98%) karena stoploss -2% memotong rugi lebih
+  cepat. Dan vs putaran 2 (SOL 1h, EMA 12/26 + RSI tanpa filter EMA 50,
+  SL -4%, ROI 5%): putaran 3 jelas LEBIH BURUK (+0,02% menjadi -1,33%).
+  Mengapa filter memperburuk? (1) Di pasar turun -37% dalam
+  30 hari, harga hampir selalu di bawah EMA 50, jadi filter tren itu
+  membuang justru satu-satunya trade pemenang besar putaran 2 (17 Nov,
+  +5% lewat ROI) dan mengurangi trade 9 -> 7. (2) Stoploss -2% yang
+  lebih ketat mengunci rugi (-2,19% termasuk fee) sebelum sinyal exit
+  sempat bekerja — 4 dari 7 trade mati di stoploss, padahal di putaran
+  2 trade yang sama keluar lewat sinyal di -1,45% s.d. -1,85%.
+  (3) Ambang exit RSI > 75 (vs > 70) menunda exit sampai profit
+  +1,60% berbalik jadi rugi -1,25% (trade 27 Okt). Jadi filter tren
+  dan ambang yang lebih ketat tidak otomatis lebih baik: di tren turun
+  yang kuat, filter "harga di atas EMA 50" hampir tidak pernah lolos
+  dan sinyal yang lolos justru yang paling lemah. Strategi ini TIDAK
+  layak dipakai apa adanya. Yang layak diuji berikut: (a) balik ke
+  SL -4% + exit RSI > 70 (kombinasi putaran 2) dengan filter EMA 50
+  saja sebagai variabel tunggal, supaya efek tiap perubahan terukur;
+  (b) uji di pasar sideways/naik, bukan hanya tren turun -37%, karena
+  hasil di satu rezim pasar tidak bisa digeneralisasi.
+
+KUIS RESMI PUTARAN 3 (reviewId 48):
+  Pertanyaan: "Kamu menjalankan dry-run Freqtrade di ETH/USDT timeframe
+  15 menit dengan strategi EMA 9/21: entry saat EMA 9 memotong ke atas
+  EMA 21 di populate_entry_trend. Kamu ingin menguji apakah menambahkan
+  filter 'hanya entry jika RSI 14 di bawah 70' dapat mengurangi entry di
+  dekat puncak. Di mana dan bagaimana perubahan itu seharusnya diterapkan
+  dan diuji agar hasilnya valid?"
+  Opsi 0: Menghitung RSI di dalam populate_exit_trend dan mengubah aturan
+    keluar, lalu langsung memakai strategi itu di live trading tanpa
+    backtest maupun dry-run (salah — RSI dihitung di tempat yang salah
+    dan tanpa pengujian sama sekali; langsung live itu berbahaya).
+  Opsi 1: Menghapus EMA 9/21 dari populate_indicators dan hanya memakai
+    RSI di populate_entry_trend, lalu menilai hasilnya dari satu trade
+    dry-run saja (salah — menghapus filter yang diuji mengubah strategi
+    yang diuji, dan satu trade bukan bukti statistik).
+  Opsi 2: Menambahkan kondisi RSI < 70 di populate_entry_trend — dengan
+    RSI sudah dihitung di populate_indicators — lalu menjalankan backtest
+    dan dry-run ulang untuk membandingkan jumlah trade, win rate, dan
+    drawdown <-- BENAR.
+  Opsi 3: Menulis kondisi RSI < 70 di populate_entry_trend sebelum RSI
+    dihitung di populate_indicators, lalu memakai hasil backtest lama
+    tanpa menjalankan ulang (salah — urutan eksekusi Freqtrade:
+    populate_indicators jalan dulu, baru populate_entry_trend; memakai
+    kolom yang belum ada akan error, dan backtest lama tidak mengandung
+    perubahan baru sehingga tidak valid).
+  Jawaban: indeks 2.
+  Penalaran: Freqtrade menghitung indikator dulu (populate_indicators)
+  lalu menilai sinyal (populate_entry_trend) pada dataframe yang sama,
+  jadi RSI 14 harus sudah ada sebagai kolom sebelum dipakai sebagai
+  syarat entry — menambah "RSI < 70" ke kondisi AND yang sudah ada
+  (EMA 9 cross-up EMA 21) adalah satu-satunya perubahan yang menguji
+  tepat hipotesis "filter RSI mengurangi entry di dekat puncak".
+  Validitasnya datang dari pengujian ulang: backtest pada periode yang
+  sama untuk membandingkan jumlah trade, win rate, dan drawdown
+  sebelum/sesudah filter, lalu dry-run untuk memastikan perilaku live
+  (eksekusi, candle tertutup) sama dengan backtest. Putaran 3 ini
+  membuktikannya secara nyata: filter EMA 50 + RSI mengubah hasil dari
+  9 trade/+0,02% menjadi 7 trade/-1,33% — tanpa backtest ulang,
+  perubahan sebesar itu tidak akan pernah terlihat.

@@ -1,0 +1,53 @@
+Data: SOL/USDT D1, 120 candle, 2026-07-25 s/d 2026-11-21 (UTC)
+Close pertama: 74.52 | Close terakhir: 67.85
+Bobot seed pada EMA 200 setelah 120 candle: 0.30 -> EMA 200 BELUM STABIL, pakai sebagai perkiraan kasar saja
+
+--- Posisi akhir (candle terakhir) ---
+  Harga 67.85 DI BAWAH EMA 9 73.38 (deviasi -7.54%)
+  Harga 67.85 DI BAWAH EMA 21 80.63 (deviasi -15.85%)
+  Harga 67.85 DI BAWAH EMA 50 90.42 (deviasi -24.96%)
+  Harga 67.85 DI BAWAH EMA 200* 89.41 (deviasi -24.12%)
+Susunan EMA dari atas ke bawah: EMA 50 90.42 > EMA 200* 89.41 > EMA 21 80.63 > EMA 9 73.38
+
+--- Sepanjang 120 candle: % waktu harga di atas tiap EMA ---
+  EMA 9: 57/120 candle (48%) di atas
+  EMA 21: 59/120 candle (49%) di atas
+  EMA 50: 66/120 candle (55%) di atas
+  EMA 200*: 90/120 candle (75%) di atas
+
+--- Persilangan EMA 9/21 ---
+Total persilangan EMA 9/21: 3
+  2026-07-29 | DEATH (9 ke bawah 21) | close 73.68 | EMA9 74.43 | EMA21 74.52 | EMA200* 74.52
+  2026-08-09 | GOLDEN (9 ke atas 21) | close 76.27 | EMA9 74.50 | EMA21 74.27 | EMA200* 74.46
+  2026-10-11 | DEATH (9 ke bawah 21) | close 111.35 | EMA9 113.81 | EMA21 114.14 | EMA200* 88.82
+
+--- 3 momen persilangan pertama: searah EMA 200*? Hasil 5 candle berikut? ---
+  2026-07-29 | DEATH (9 ke bawah 21)
+    Harga 73.68 vs EMA200* 74.52 -> di bawah EMA 200* -> SEARAH EMA 200*
+    5 candle berikut: close 73.56 (-0.16%), high 74.51, low 71.95 -> lanjut searah cross
+  2026-08-09 | GOLDEN (9 ke atas 21)
+    Harga 76.27 vs EMA200* 74.46 -> di atas EMA 200* -> SEARAH EMA 200*
+    5 candle berikut: close 75.40 (-1.14%), high 76.30, low 75.40 -> BERBALIK / gagal lanjut
+  2026-10-11 | DEATH (9 ke bawah 21)
+    Harga 111.35 vs EMA200* 88.82 -> di atas EMA 200* -> MELAWAN EMA 200*
+    5 candle berikut: close 104.45 (-6.20%), high 106.83, low 104.29 -> lanjut searah cross
+
+--- Statistik semua persilangan EMA 9/21 (hasil 5 candle berikut) ---
+  SEARAH: 2 cross, 1 lanjut searah setelah 5 candle (50%), rata-rata return 5 candle -0.65%
+  MELAWAN: 1 cross, 1 lanjut searah setelah 5 candle (100%), rata-rata return 5 candle -6.20%
+
+--- Sudut baru R3: jarak harga ke EMA 200* sebagai ukuran jarak dari rezim ---
+  Deviasi harga-EMA200*: maks +45.6%, min -24.1%, akhir -24.1%
+  Harga D1 SOL berakhir jauh di bawah EMA 200* (-23% lebih), mirip BTC H4 R1
+  (-20%) dan ETH H4 R2 (-23%): ketiga aset selaras bearish di akhir periode.
+
+--- Kuis latihan (data nyata) ---
+Q: Mengapa EMA 200 pada SOL D1 ini (120 candle) kurang dapat dipercaya dibanding EMA 200 BTC H4 R1 (200 candle)?
+A: Karena EMA 200 butuh ~200 candle untuk 'melupakan' seed awal; setelah 120
+   candle bobot seed masih ~30%, sedangkan setelah 200 candle tinggal ~13%.
+   Penalaran: k = 2/201, bobot seed = (1-k)^n. Makin sedikit candle dibanding
+   periode, makin besar pengaruh harga pertama — garisnya lebih mencerminkan
+   titik awal data daripada rezim pasar yang sebenarnya.
+
+Catatan jujur: semua kesimpulan yang memakai EMA 200* di file ini bersifat
+perkiraan kasar; untuk rezim SOL D1 yang valid butuh data D1 lebih panjang.

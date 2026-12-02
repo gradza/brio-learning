@@ -1,0 +1,125 @@
+==============================================================================
+L21 PUTARAN 1 — R:R 1:2 & EXPECTANCY (data nyata Binance BTC/USDT H1)
+Periode data : 2026-11-12 20:00:00+00:00 s.d. 2026-11-21 03:00:00+00:00 (200 candle H1)
+Aturan: long, entry=close, stop=low terendah 5 candle sebelumnya,
+target=entry+2x risiko (R:R 1:2), horizon 48 candle.
+==============================================================================
+
+Trade  1 | entry candle #8 13 Nov 04:00 UTC
+  Entry $68,581.08 | Stop $68,527.89 (swing low 5 candle sblmnya) | Risiko $53.19 | Target $68,687.46 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #9) — stop & target kena di candle yang sama -> dihitung LOSS (konservatif)
+
+Trade  2 | entry candle #16 13 Nov 12:00 UTC
+  Entry $69,204.36 | Stop $68,516.29 (swing low 5 candle sblmnya) | Risiko $688.07 | Target $70,580.50 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #19)
+
+Trade  3 | entry candle #24 13 Nov 20:00 UTC
+  Entry $68,914.01 | Stop $68,103.00 (swing low 5 candle sblmnya) | Risiko $811.01 | Target $70,536.03 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #25)
+
+Trade  4 | entry candle #32 14 Nov 04:00 UTC
+  Entry $67,088.25 | Stop $66,613.55 (swing low 5 candle sblmnya) | Risiko $474.70 | Target $68,037.65 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #41)
+
+Trade  5 | entry candle #40 14 Nov 12:00 UTC
+  Entry $66,998.18 | Stop $66,966.79 (swing low 5 candle sblmnya) | Risiko $31.39 | Target $67,060.96 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #41)
+
+Trade  6 | entry candle #51 14 Nov 23:00 UTC
+  Entry $64,150.00 | Stop $63,320.00 (swing low 5 candle sblmnya) | Risiko $830.00 | Target $65,810.00 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #53)
+
+Trade  7 | entry candle #56 15 Nov 04:00 UTC
+  Entry $64,934.20 | Stop $62,006.00 (swing low 5 candle sblmnya) | Risiko $2,928.20 | Target $70,790.60 | R:R 1:2
+  Hasil: WIN* +0.04R (candle #104) — tidak kena stop/target dalam horizon -> R mark-to-market
+
+Trade  8 | entry candle #64 15 Nov 12:00 UTC
+  Entry $65,509.24 | Stop $63,777.00 (swing low 5 candle sblmnya) | Risiko $1,732.24 | Target $68,973.72 | R:R 1:2
+  Hasil: LOSS* -0.26R (candle #112) — tidak kena stop/target dalam horizon -> R mark-to-market
+
+Trade  9 | entry candle #72 15 Nov 20:00 UTC
+  Entry $65,134.01 | Stop $64,257.65 (swing low 5 candle sblmnya) | Risiko $876.36 | Target $66,886.73 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #85)
+
+Trade 10 | entry candle #80 16 Nov 04:00 UTC
+  Entry $64,821.73 | Stop $64,530.12 (swing low 5 candle sblmnya) | Risiko $291.61 | Target $65,404.95 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #81)
+
+Trade 11 | entry candle #88 16 Nov 12:00 UTC
+  Entry $64,169.58 | Stop $64,128.00 (swing low 5 candle sblmnya) | Risiko $41.58 | Target $64,252.74 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #89) — stop & target kena di candle yang sama -> dihitung LOSS (konservatif)
+
+Trade 12 | entry candle #96 16 Nov 20:00 UTC
+  Entry $65,068.57 | Stop $64,100.00 (swing low 5 candle sblmnya) | Risiko $968.57 | Target $67,005.71 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #110)
+
+Trade 13 | entry candle #104 17 Nov 04:00 UTC
+  Entry $65,046.17 | Stop $64,385.99 (swing low 5 candle sblmnya) | Risiko $660.18 | Target $66,366.53 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #106)
+
+Trade 14 | entry candle #112 17 Nov 12:00 UTC
+  Entry $65,064.00 | Stop $64,079.83 (swing low 5 candle sblmnya) | Risiko $984.17 | Target $67,032.34 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #115)
+
+Trade 15 | entry candle #120 17 Nov 20:00 UTC
+  Entry $63,997.13 | Stop $63,336.00 (swing low 5 candle sblmnya) | Risiko $661.13 | Target $65,319.39 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #138)
+
+Trade 16 | entry candle #128 18 Nov 04:00 UTC
+  Entry $64,425.17 | Stop $64,136.00 (swing low 5 candle sblmnya) | Risiko $289.17 | Target $65,003.51 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #135)
+
+Trade 17 | entry candle #139 18 Nov 15:00 UTC
+  Entry $63,122.53 | Stop $63,085.00 (swing low 5 candle sblmnya) | Risiko $37.53 | Target $63,197.59 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #140)
+
+Trade 18 | entry candle #144 18 Nov 20:00 UTC
+  Entry $62,628.01 | Stop $62,279.36 (swing low 5 candle sblmnya) | Risiko $348.65 | Target $63,325.31 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #146)
+
+Trade 19 | entry candle #152 19 Nov 04:00 UTC
+  Entry $63,584.71 | Stop $62,248.83 (swing low 5 candle sblmnya) | Risiko $1,335.88 | Target $66,256.47 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #165)
+
+Trade 20 | entry candle #160 19 Nov 12:00 UTC
+  Entry $63,878.21 | Stop $63,531.67 (swing low 5 candle sblmnya) | Risiko $346.54 | Target $64,571.29 | R:R 1:2
+  Hasil: LOSS -1.00R (candle #162)
+
+==============================================================================
+RINGKASAN 20 TRADE PAPER (BTC H1, R:R 1:2, horizon 48 candle)
+==============================================================================
+  Total trade          : 20
+  Win                  : 1  | Loss: 19  | Flat: 0
+  Terselesaikan (kena stop/target): 18 | Mark-to-market (horizon habis): 2
+  Win rate             : 5.0%  (breakeven untuk R:R 1:2 = 33.3%)
+  Rata-rata win        : 0.04R
+  Rata-rata loss       : 0.96R
+  Total                : -18.22R dari 20 trade
+  EXPECTANCY           : (0.05 x 0.04) - (0.95 x 0.96) = -0.9109R per trade
+  Expectancy trade terselesaikan saja: tidak terdefinisi (semua 18 trade terselesaikan adalah loss, rata-rata win tidak ada) — expectancy terselesaikan = -1,00R/trade.
+
+==============================================================================
+KESIMPULAN JUJUR (sesuai batas materi):
+==============================================================================
+  - Expectancy di atas dihitung dari HANYA 20 trade, pada SATU aset (BTC),
+    SATU timeframe (H1), SATU periode 9 hari (12-21 Nov 2026) yang isinya
+    mayoritas downtrend (close 71.559 -> 58.309) sehingga strategi LONG
+    melawan tren besar — hasilnya bias dan TIDAK BISA dipercaya sebagai
+    gambaran strategi jangka panjang.
+  - Beberapa stop dari swing low 5 candle sangat rapat ($31-$53 dari entry)
+    sehingga langsung kena dalam 1-2 candle: stop teknikal yang terlalu
+    dekat memberi ruang napas hampir nol — pelajaran nyata tentang
+    penempatan stop, bukan sekadar angka expectancy.
+  - Materi mensyaratkan minimal 30-50 trade paper sebelum menilai strategi;
+    20 trade ini di bawah ambang itu. Slippage dan fee juga belum dihitung,
+    keduanya membuat expectancy nyata lebih rendah.
+  - Yang bisa dipelajari: cara menghitung R:R dan expectancy dengan benar,
+    dan bahwa R:R 1:2 butuh win rate > 33,3% untuk impas — bukan janji profit.
+
+KUIS PUTARAN 1 — verifikasi jawaban indeks 0:
+  Soal: Win rate 40%, rata-rata win 2R, rata-rata loss 1R.
+  Hitung: (0,40 x 2) - (0,60 x 1) = 0,8 - 0,6 = 0,2R
+  -> opsi indeks 0 '0,2R positif' BENAR.
+==============================================================================
+Semua angka di atas dihitung skrip dari data nyata; bukan karangan.
+Paper trading saja — tanpa uang asli, tanpa API key, tanpa order.

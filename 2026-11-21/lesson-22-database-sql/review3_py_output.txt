@@ -1,0 +1,31 @@
+--- Q3a: buku belum dikembalikan (JOIN tiga tabel) ---
+('Fajar', 'Algoritma & Struktur Data', '2026-11-01')
+('Gita', 'Matematika Diskrit', '2026-11-05')
+('Hadi', 'Algoritma & Struktur Data', '2026-11-15')
+('Joko', 'Algoritma & Struktur Data', '2026-11-19')
+--- Q3b-1: jumlah pinjaman per anggota (LEFT JOIN, termasuk 0) ---
+('Fajar', 2)
+('Gita', 2)
+('Hadi', 1)
+('Joko', 1)
+('Laras', 0)
+--- Q3b-2: buku yang belum pernah dipinjam (LEFT JOIN) ---
+('Statistika Terapan', 'Maya Kusuma')
+--- Q3c-1: anggota paling aktif (GROUP BY + ORDER BY DESC) ---
+('Fajar', 2)
+('Gita', 2)
+('Hadi', 1)
+('Joko', 1)
+--- Q3c-2: buku paling sering dipinjam (GROUP BY + ORDER BY DESC) ---
+('Algoritma & Struktur Data', 3)
+('Basis Data Lanjut', 1)
+('Kecerdasan Buatan', 1)
+('Matematika Diskrit', 1)
+--- Tambahan: peminjaman lewat 14 hari, belum dikembalikan ---
+('Fajar', 'Algoritma & Struktur Data', '2026-11-01', 20)
+('Gita', 'Matematika Diskrit', '2026-11-05', 16)
+--- Jumlah baris ---
+anggota 5
+buku 5
+peminjaman 6
+OK — database tersimpan di /home/hatch/workspace/brio-belajar/2026-11-21/lesson-22-database-sql/review3_perpustakaan.db

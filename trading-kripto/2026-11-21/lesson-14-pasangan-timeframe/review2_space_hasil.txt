@@ -1,0 +1,138 @@
+========================================================================
+L14 PUTARAN 2 RESMI (reviewId 28) — PASANGAN TIMEFRAME YANG KOHEREN
+ETH/USDT, paper trading. Data nyata: klines publik Binance.
+========================================================================
+
+1) PETA A — KOHEREN UNTUK DAY TRADING: H4 (bias) / H1 (struktur) / M15 (entry)
+------------------------------------------------------------------------
+   Rasio H4/H1  = 240/60 = 4x
+   Rasio H1/M15 = 60/15 = 4x
+   => Kedua rasio 4x, dalam rentang ideal materi (4-6x). KOHEREN.
+
+   4h   = BIAS      | 200 candle, terakhir 2026-11-21 07:00 WIB
+        close 1,609.23 | EMA 200 2,093.73 (DI BAWAH, -23.14%)
+        swing high: 1,836.00 (2026-11-18 03:00 WIB) -> 1,817.57 (2026-11-19 19:00 WIB) = LH
+        swing low : 1,751.39 (2026-11-17 19:00 WIB) -> 1,732.83 (2026-11-18 23:00 WIB) = LL
+        struktur: LH + LL (downtrend)  => BIAS BEARISH
+
+   1h   = STRUKTUR  | 200 candle, terakhir 2026-11-21 10:00 WIB
+        close 1,609.23 | EMA 200 1,810.53 (DI BAWAH, -11.12%)
+        swing high: 1,763.33 (2026-11-20 17:00 WIB) -> 1,759.63 (2026-11-20 21:00 WIB) = LH
+        swing low : 1,717.82 (2026-11-20 11:00 WIB) -> 1,581.47 (2026-11-21 02:00 WIB) = LL
+        struktur: LH + LL (downtrend)  => BIAS BEARISH
+
+   15m  = ENTRY     | 200 candle, terakhir 2026-11-21 10:15 WIB
+        close 1,608.94 | EMA 200 1,709.91 (DI BAWAH, -5.91%)
+        swing high: 1,629.58 (2026-11-21 06:00 WIB) -> 1,629.46 (2026-11-21 08:15 WIB) = LH
+        swing low : 1,586.50 (2026-11-21 03:30 WIB) -> 1,618.00 (2026-11-21 08:00 WIB) = HL
+        struktur: campuran (H turun, L naik)  => BIAS NETRAL-BEARISH
+
+   KESALARASAN PETA A: H4 BEARISH dan H1 BEARISH — SELARAS (keduanya LH+LL dan
+   di bawah EMA 200). M15 NETRAL-BEARISH: struktur campuran (LH tipis + HL),
+   tetapi harga di bawah EMA 200 dan close M15 terakhir sudah menembus ke bawah
+   swing low M15 terakhir 1,618.00 — pantulan M15 ke atas sejauh ini
+   hanya pullback dalam downtrend H4/H1, bukan pembalikan. Ketiganya TIDAK ada
+   yang bullish: arah besar selaras ke bawah.
+
+2) PETA B — TIDAK KOHEREN: D1 (bias) / M15 (struktur) / M1 (entry)
+------------------------------------------------------------------------
+   Rasio D1/M15 = 1440/15 = 96x  (teoritis, sesuai latihan)
+   Rasio M15/M1 = 15/1 = 15x  (teoritis, sesuai latihan)
+   => Kedua rasio JAUH di atas ideal 4-6x. TIDAK KOHEREN.
+   PENGGANTI JUJUR: M1 tidak tersedia, dipakai M5 (ethusdt_5m.json, 200 candle).
+   Rasio aktual M15/M5 = 15/5 = 3x — angka ini BUKAN rasio M15/M1 dan tidak diklaim sebagai M1.
+   Catatan waktu: file M5 terakhir 10:35 WIB, 20 menit lebih baru dari M15 (10:15 WIB),
+   jadi close M5 yang lebih rendah mencerminkan penurunan 20 menit terakhir, bukan inkonsistensi data.
+
+   1d   = BIAS                   | 120 candle, terakhir 2026-11-21 07:00 WIB
+        close 1,609.07 | EMA 200 2,162.72 (DI BAWAH, -25.60%)  [EMA 200 APROKSIMASI: hanya 120 candle < 200]
+        swing high: 2,391.55 -> 2,450.00 = HH | swing low: 2,174.08 -> 1,711.08 = LL
+        struktur: campuran (H naik, L turun)  => BIAS NETRAL-BEARISH
+
+   15m  = STRUKTUR               | 200 candle, terakhir 2026-11-21 10:15 WIB
+        close 1,608.94 | EMA 200 1,709.91 (DI BAWAH, -5.91%)
+        swing high: 1,629.58 -> 1,629.46 = LH | swing low: 1,586.50 -> 1,618.00 = HL
+        struktur: campuran (H turun, L naik)  => BIAS NETRAL-BEARISH
+
+   5m*  = ENTRY (pengganti M1)   | 200 candle, terakhir 2026-11-21 10:35 WIB
+        close 1,570.97 | EMA 200 1,649.87 (DI BAWAH, -4.78%)
+        swing high: 1,628.51 -> 1,621.29 = LH | swing low: 1,616.29 -> 1,605.00 = LL
+        struktur: LH + LL (downtrend)  => BIAS BEARISH
+
+   MASALAH YANG MUNCUL (dihitung dari data, bukan karangan):
+   (a) Sinyal M5 berlawanan dengan D1: D1 di bawah EMA 200 (-25,60%) dan struktur
+       D1 campuran (HH+LL), tetapi dalam 50 candle M5 terakhir ada 26/50 close
+       di atas EMA 20 dan 2 dari 5 perbandingan swing-low terakhir adalah HL
+       (pantulan naik). Setiap pantulan itu tampak seperti sinyal buy di M5, padahal
+       konteks D1-nya harga masih jauh di bawah EMA 200 — buy di situ melawan bias besar.
+   (b) Noise membuat struktur sulit dibaca: M5 membentuk 43 swing dalam 200
+       candle = 1 swing tiap 4.7 candle (~23 menit),
+       sedangkan D1 hanya 24 swing dalam 120 candle = 1 swing tiap 5.0 candle (~5 hari). 12 swing M5 terakhir saja sudah
+       bolak-balik H/L tiap ~10-25 menit (mis. high 1.629,46 lalu 1.628,51 lalu
+       1.621,29 dalam ~1 jam 40 menit) — tidak ada struktur yang bisa dibaca sebagai
+       kelanjutan D1. Satu candle D1 berisi 96 candle M15, jadi 'struktur' M15
+       praktis tak terlihat dari sudut D1: lompatan 96x menghilangkan konteks.
+   (c) Tambahan: D1 sendiri strukturnya campuran (HH di high, LL di low), jadi
+       'bias D1' di Peta B bahkan tidak bersih — menggabungkan bias yang kabur
+       dengan entry M1/M5 yang berisik sama dengan menebak dua kali.
+
+3) SIMULASI ENTRY PAPER TRADING — HANYA DARI PETA A
+------------------------------------------------------------------------
+   H4 dan H1 SELARAS BEARISH => ENTRY DIIZINKAN (bukan 'TIDAK ENTRY').
+   Aturan entry: short di close M15 terakhir, karena close itu sudah menembus
+   ke bawah swing low M15 terakhir (1,618.00) — konfirmasi kelanjutan,
+   bukan sekadar pantulan. SL di atas swing high M15 terakhir; TP 1,5R, yang
+   kebetulan jatuh sedikit di bawah swing low H1 terakhir (1,581.47).
+
+   Arah        : SHORT (jual)
+   Entry       : 1,608.94 USDT (close M15 terakhir, 2026-11-21 10:15 WIB)
+   Stop-loss   : 1,629.46 USDT (swing high M15 terakhir, 2026-11-21 08:15 WIB)
+   Target      : 1,578.16 USDT (1,5R di bawah entry)
+   Jarak SL    : 20.52 USDT (1.28% dari entry)
+   Jarak TP    : 30.78 USDT | Risk:Reward = 1 : 1.50
+
+   Modal simulasi : Rp10,000,000 | Risiko 0,5% = Rp50,000
+   Kurs asumsi simulasi: 1 USDT = Rp16,500 (ASUMSI, bukan kurs pasar)
+   Risiko dalam USDT: Rp50,000 / 16,500 = $3.0303
+   Ukuran posisi  : $3.0303 / 20.52 USDT = 0.1477 ETH
+   Nilai notional : 0.1477 ETH x 1,608.94 = $237.60 (~Rp3,920,419, 39.2% dari modal)
+   Verifikasi     : 0.1477 ETH x 20.52 USDT = $3.0303 = risiko $3.0303. COCOK.
+   Pembatalan     : penutupan H1 di atas swing high H1 terakhir (1,759.63) atau penutupan H4 kembali di atas EMA 200 H4 (2,093.73) membatalkan bias short Peta A.
+
+4) KESIMPULAN (3 kalimat)
+------------------------------------------------------------------------
+   (1) Pasangan timeframe yang koheren membantu saat tiap tingkat punya peran yang
+       bisa dibaca — H4 memberi bias, H1 memberi struktur, M15 memberi entry —
+       sehingga pada data ini ketiganya sepakat bearish dan satu rencana short yang
+       terukur bisa dibuat tanpa menebak.
+   (2) Pasangan yang lompat terlalu jauh menyesatkan saat timeframe entry bergerak
+       puluhan kali lebih cepat daripada timeframe bias, karena sinyal M5/M1 yang
+       berlawanan dengan D1 muncul berkali-kali dalam sehari dan struktur di
+       timeframe kecil berubah sebelum bias besar sempat bergerak.
+   (3) Jadi koherensi bukan soal jumlah timeframe, melainkan jaraknya: rasio 4x
+       membuat tiap tingkat masih 'mendengar' tingkat di atasnya, sedangkan rasio
+       96x membuat entry buta terhadap bias dan bias buta terhadap entry.
+
+KUIS RESMI (reviewId 28) — PENALARAN TERTULIS
+------------------------------------------------------------------------
+  Soal: Day trading ETH/USDT, pasangan koheren H4/H1/M15. H4 masih uptrend,
+  tetapi H1 baru saja membentuk lower high dan lower low, sementara M15
+  tiba-tiba memberi sinyal buy setelah pullback kecil. Tindakan paling tepat
+  menurut prinsip timeframe yang koheren?
+  Opsi 0: Langsung buy di M15 karena sinyal entry sudah muncul, abaikan saja struktur H1
+  Opsi 1: Tunggu H1 kembali selaras dengan H4, misalnya membentuk higher low atau
+          break struktur ke atas, sebelum mencari entry buy di M15
+  Opsi 2: Turun ke M1 untuk mencari konfirmasi buy yang lebih cepat dan mengabaikan H4/H1
+  Opsi 3: Langsung short di M15 karena H1 turun, meskipun H4 masih uptrend
+  PENALARAN: Dalam peta koheren tiap TF punya peran: H4 = bias, H1 = struktur,
+  M15 = entry. Sinyal entry M15 hanya sah bila struktur H1 selaras dengan bias H4;
+  H1 yang baru membentuk LH+LL berarti struktur menentang bias, jadi entry buy M15
+  itu melawan TF struktur — persis kesalahan yang ditunjukkan Peta B di latihan ini,
+  di mana sinyal TF kecil berlawanan dengan TF besar muncul berkali-kali dan menyesatkan.
+  Opsi 0 salah karena mengabaikan TF struktur. Opsi 2 salah karena turun ke M1 justru
+  memperbesar lompatan rasio dan mengabaikan H4/H1. Opsi 3 salah karena short melawan
+  bias H4 (uptrend) — membalik peran TF bias.
+  => JAWABAN: indeks 1
+
+Paper trading saja — tanpa uang asli, tanpa API key, tanpa order, tanpa wallet.
+Semua angka dihitung skrip ini dari data nyata; bukan karangan.

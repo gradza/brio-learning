@@ -1,0 +1,52 @@
+=================================================================
+L23 PUTARAN 3 — Backtest Freqtrade ASLI: SOL/USDT H4 + uji parameter
+Tanggal: 2026-11-21 | Variasi: minimal_roi 10%, stoploss -5%
+=================================================================
+
+DATA: SOL/USDT 4h, 200 candle, 2026-10-18 20:00 s.d. 2026-11-21 00:00 UTC
+  (klines publik Binance, data/solusdt_4h.json ->
+   freqtrade/user_data/data/binance/SOL_USDT-4h.json)
+  Stake 100 USDT/trade, saldo awal 1000 USDT, fee 0.1%, max 1 open trade.
+  Strategi: ContohStrategiEMA (EMA 9/21) dengan minimal_roi {"0": 0.10},
+  stoploss -0.05 — di-override via config runtime (review3_run_backtest.py).
+
+                                             BACKTESTING REPORT                                              
+┏━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃     Pair ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃ Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ SOL/USDT │      5 │        -2.91 │         -14.557 │        -1.46 │      8:48:00 │    0     0     5     0 │
+│    TOTAL │      5 │        -2.91 │         -14.557 │        -1.46 │      8:48:00 │    0     0     5     0 │
+└──────────┴────────┴──────────────┴─────────────────┴──────────────┴──────────────┴────────────────────────┘
+                                         LEFT OPEN TRADES REPORT                                          
+
+RINCIAN 5 TRADE (dari backtest-result-2026-11-21_03-45-50.zip):
+  1) 2026-10-28 12:00 -> 16:00 | entry 102.74 exit 101.06 | -1.833 USDT (-1.83%) | exit_signal | 240 mnt
+  2) 2026-10-28 20:00 -> 2026-10-29 04:00 | entry 103.05 exit 99.69 | -3.456 USDT (-3.45%) | exit_signal | 480 mnt
+  3) 2026-11-05 00:00 -> 12:00 | entry 95.60 exit 90.82 | -5.195 USDT (-5.19%) | stop_loss | 720 mnt <-- SL -5% KENA
+  4) 2026-11-18 12:00 -> 16:00 | entry 74.45 exit 73.49 | -1.488 USDT (-1.49%) | exit_signal | 240 mnt
+  5) 2026-11-19 08:00 -> 2026-11-20 00:00 | entry 74.94 exit 73.15 | -2.585 USDT (-2.58%) | exit_signal | 960 mnt
+
+HASIL: 5 trade, 0 menang, win rate 0%, rata-rata -2.91%,
+  total -14.557 USDT (-1.46%), saldo akhir 985.443 USDT,
+  drawdown 14.557 USDT (1.46%), Sharpe -7.48, profit factor 0.00,
+  expectancy -2.91, market change SOL -34.02%.
+  ROI 10% TIDAK PERNAH tercapai (0 exit via roi); SL -5% kena 1x (-5.19%).
+  Perbandingan 3 putaran (strategi EMA 9/21, H4, 23 Okt-21 Nov 2026):
+    R1 BTC (ROI 5%, SL -10%):  3 trade, 0% win, -11.925 USDT
+    R2 ETH (ROI 5%, SL -10%):  6 trade, 16.7% win, -10.627 USDT
+    R3 SOL (ROI 10%, SL -5%):  5 trade, 0% win, -14.557 USDT
+  Mengubah ROI/SL tidak menyelamatkan strategi: masalahnya sinyal entry
+  (EMA cross) di tren turun, bukan parameter exit. Bukti nyata peringatan
+  materi: backtest bagus belum tentu profit — di sini bahkan backtest-nya
+  sudah rugi di 3 pair sekaligus. JANGAN dipakai live.
+
+KUIS PUTARAN 3 (dirancang pekerja dari materi L23 — BUKAN dari generateReviewRound
+Space, karena aksi Space tidak tersedia di subagent; lihat laporan akhir):
+  Pertanyaan: Apa fungsi minimal_roi di IStrategy?
+  Opsi 0: "Target profit minimum: trade ditutup saat profit mencapai nilai itu" <-- BENAR
+  Opsi 1: "Stop loss maksimum yang diizinkan" (salah — itu stoploss)
+  Opsi 2: "Jumlah modal per trade" (salah — itu stake_amount)
+  Opsi 3: "Jumlah candle startup sebelum trading" (salah — itu startup_candle_count)
+  Jawaban: indeks 0. Penalaran: materi memberi contoh minimal_roi {"0": 0.05}
+  = target profit 5%; putaran 2 membuktikan: 1 trade ETH keluar via roi tepat
+  di +5.00%, sedangkan putaran 3 (ROI 10%) tidak ada trade yang mencapai 10%.

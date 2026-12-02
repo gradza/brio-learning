@@ -1,0 +1,112 @@
+Total candle H4: 200
+Rentang: 2026-10-19 03:00:00+07:00 s/d 2026-11-21 07:00:00+07:00 (WIB)
+Harga terakhir: 58307.00 USDT
+EMA20 terakhir: 61851.65 | harga vs EMA20: DI BAWAH (bias turun) | EMA20 10 candle lalu: 64357.83 -> turun
+
+=== SWING (60 candle terakhir, pivot jendela 2) ===
+11 Nov 19:00  HL (LOW)  73,390.13
+12 Nov 03:00  HH (HIGH)  74,811.45
+13 Nov 11:00  LL (LOW)  67,568.00
+13 Nov 19:00  LH (HIGH)  70,214.31
+15 Nov 07:00  LL (LOW)  62,006.00
+15 Nov 15:00  LH (HIGH)  66,132.01
+16 Nov 19:00  LH (HIGH)  65,696.16 <-- dalam 30 candle terakhir
+16 Nov 19:00  HL (LOW)  63,905.01 <-- dalam 30 candle terakhir
+17 Nov 19:00  LH (HIGH)  65,447.00 <-- dalam 30 candle terakhir
+17 Nov 19:00  LL (LOW)  63,336.00 <-- dalam 30 candle terakhir
+19 Nov 03:00  LL (LOW)  62,062.97 <-- dalam 30 candle terakhir
+19 Nov 15:00  LH (HIGH)  64,080.80 <-- dalam 30 candle terakhir
+20 Nov 07:00  LL (LOW)  61,290.58 <-- dalam 30 candle terakhir
+20 Nov 23:00  LL (LOW)  57,778.35 <-- dalam 30 candle terakhir
+
+=== BoS (penutupan candle menembus swing sebelumnya) — 30 candle terakhir ===
+17 Nov 23:00  BoS BEARISH (downtrend) menembus HL 63,905.01 | close 63,753.75 (wick high 64,483.33 / low 63,455.71) | penutupan, BUKAN wick saja | searah EMA20: YA
+    +1 candle (18 Nov 03:00): close 64,947.35 (berbalik/ragu)
+    +2 candle (18 Nov 07:00): close 64,457.96 (berbalik/ragu)
+    +3 candle (18 Nov 11:00): close 64,884.01 (berbalik/ragu)
+18 Nov 19:00  BoS BEARISH (downtrend) menembus LL 63,336.00 | close 63,122.53 (wick high 64,392.01 / low 63,000.07) | penutupan, BUKAN wick saja | searah EMA20: YA
+    +1 candle (18 Nov 23:00): close 62,747.22 (lanjut searah)
+    +2 candle (19 Nov 03:00): close 63,068.22 (lanjut searah)
+    +3 candle (19 Nov 07:00): close 63,205.64 (berbalik/ragu)
+20 Nov 03:00  BoS BEARISH (downtrend) menembus LL 62,062.97 | close 61,986.73 (wick high 62,467.25 / low 61,428.26) | penutupan, BUKAN wick saja | searah EMA20: YA
+    +1 candle (20 Nov 07:00): close 62,156.32 (berbalik/ragu)
+    +2 candle (20 Nov 11:00): close 61,858.96 (lanjut searah)
+    +3 candle (20 Nov 15:00): close 61,808.00 (lanjut searah)
+20 Nov 11:00  BoS BEARISH (downtrend) menembus LL 62,062.97 | close 61,858.96 (wick high 62,156.32 / low 61,389.05) | penutupan, BUKAN wick saja | searah EMA20: YA
+    +1 candle (20 Nov 15:00): close 61,808.00 (lanjut searah)
+    +2 candle (20 Nov 19:00): close 59,475.47 (lanjut searah)
+    +3 candle (20 Nov 23:00): close 58,558.66 (lanjut searah)
+20 Nov 19:00  BoS BEARISH (downtrend) menembus LL 61,290.58 | close 59,475.47 (wick high 62,179.45 / low 59,388.00) | penutupan, BUKAN wick saja | searah EMA20: YA
+    +1 candle (20 Nov 23:00): close 58,558.66 (lanjut searah)
+    +2 candle (21 Nov 03:00): close 58,951.51 (lanjut searah)
+    +3 candle (21 Nov 07:00): close 58,307.00 (lanjut searah)
+
+Jumlah BoS penutupan dalam 30 candle terakhir: 5
+
+=== Penembusan WICK SAJA (bukan BoS — close kembali ke dalam) ===
+17 Nov 19:00  wick low 63,336.00 menembus HL 63,905.01, close kembali 64,115.09 — BUKAN BoS
+20 Nov 07:00  wick low 61,290.58 menembus LL 62,062.97, close kembali 62,156.32 — BUKAN BoS
+Jumlah wick-only: 2
+
+=== 30 CANDLE TERAKHIR (ringkas) ===
+16 Nov 11:00  O 65,113.93  H 65,190.00  L 64,294.11  C 64,995.12
+16 Nov 15:00  O 64,995.13  H 64,995.28  L 64,128.00  C 64,448.32
+16 Nov 19:00  O 64,448.32  H 65,696.16  L 63,905.01  C 64,467.00
+16 Nov 23:00  O 64,467.00  H 65,190.08  L 64,228.01  C 65,068.01
+17 Nov 03:00  O 65,068.00  H 65,534.94  L 64,788.11  C 64,882.87
+17 Nov 07:00  O 64,882.88  H 65,200.00  L 64,385.99  C 65,056.52
+17 Nov 11:00  O 65,056.53  H 65,094.60  L 64,303.64  C 64,740.14
+17 Nov 15:00  O 64,740.13  H 65,004.98  L 64,079.83  C 64,995.54
+17 Nov 19:00  O 64,995.54  H 65,447.00  L 63,336.00  C 64,115.09
+17 Nov 23:00  O 64,115.08  H 64,483.33  L 63,455.71  C 63,753.75
+18 Nov 03:00  O 63,753.74  H 65,268.00  L 63,685.96  C 64,947.35
+18 Nov 07:00  O 64,947.36  H 65,002.00  L 64,136.00  C 64,457.96
+18 Nov 11:00  O 64,457.68  H 64,952.92  L 64,312.72  C 64,884.01
+18 Nov 15:00  O 64,884.00  H 64,884.00  L 64,120.00  C 64,231.52
+18 Nov 19:00  O 64,231.53  H 64,392.01  L 63,000.07  C 63,122.53
+18 Nov 23:00  O 63,122.53  H 63,537.89  L 62,279.36  C 62,747.22
+19 Nov 03:00  O 62,747.22  H 63,300.00  L 62,062.97  C 63,068.22
+19 Nov 07:00  O 63,068.21  H 63,299.99  L 62,388.72  C 63,205.64
+19 Nov 11:00  O 63,205.65  H 63,879.00  L 63,204.00  C 63,737.63
+19 Nov 15:00  O 63,737.62  H 64,080.80  L 63,565.52  C 63,947.59
+19 Nov 19:00  O 63,947.59  H 64,080.00  L 62,780.07  C 63,103.30
+19 Nov 23:00  O 63,103.30  H 63,408.62  L 62,227.80  C 62,372.01
+20 Nov 03:00  O 62,372.01  H 62,467.25  L 61,428.26  C 61,986.73
+20 Nov 07:00  O 61,986.73  H 62,639.52  L 61,290.58  C 62,156.32
+20 Nov 11:00  O 62,156.32  H 62,156.32  L 61,389.05  C 61,858.96
+20 Nov 15:00  O 61,858.95  H 62,341.94  L 61,552.00  C 61,808.00
+20 Nov 19:00  O 61,808.00  H 62,179.45  L 59,388.00  C 59,475.47
+20 Nov 23:00  O 59,475.47  H 60,025.24  L 57,778.35  C 58,558.66
+21 Nov 03:00  O 58,558.66  H 59,410.63  L 58,200.00  C 58,951.51
+21 Nov 07:00  O 58,951.51  H 59,248.06  L 58,144.08  C 58,307.00
+
+=== KUIS PUTARAN 1 (verifikasi) ===
+Soal: "Dalam uptrend, BoS yang valid paling tepat ditandai oleh apa?"
+Opsi 0: Penutupan candle menembus swing high sebelumnya searah tren naik
+Opsi 1: Wick menembus sebentar lalu harga kembali ke bawah level
+Opsi 2: Harga turun menembus swing low dalam uptrend
+Opsi 3: Satu candle merah kecil tanpa menembus level apa pun
+Jawaban: indeks 0 — BENAR (cocok dengan quizAnswer=0 di lessons-2026-11-21.json
+dan dengan materi: BoS = penutupan di luar level, searah tren; wick saja bukan BoS).
+
+=== KESIMPULAN PUTARAN 1 ===
+- 30 candle terakhir BTC/USDT H4 (16 Nov 11:00 s/d 21 Nov 07:00 WIB): DOWNTREND,
+  bukan uptrend. Swing: LH 65.696,16 -> LL 63.336 -> LH 65.447 -> LL 62.062,97 ->
+  LH 64.080,80 -> LL 61.290,58 -> LL 57.778,35. Harga terakhir 58.307, di bawah
+  EMA20 61.851,65 (EMA20 turun dari 64.357,83 sepuluh candle sebelumnya).
+  Karena itu TIDAK ADA contoh BoS bullish di jendela ini — yang ada BoS bearish
+  searah tren turun, dan itu tetap BoS yang valid (materi: BoS bearish = close di
+  bawah swing low sebelumnya).
+- Contoh BoS 1 (dipilih): 18 Nov 19:00 — close 63.122,53 menembus LL 63.336,00
+  (penutupan, bukan wick; wick low 63.000,07). 3 candle berikut: close 62.747,22 /
+  63.068,22 / 63.205,64 — harga bertahan di bawah level yang ditembus, kelanjutan turun.
+- Contoh BoS 2 (dipilih): 20 Nov 19:00 — close 59.475,47 menembus LL 61.290,58
+  (penutupan, bukan wick; wick low 59.388,00). 3 candle berikut: close 58.558,66 /
+  58.951,51 / 58.307,00 — kelanjutan turun yang bersih.
+- Peringatan jujur: BoS pertama di jendela ini (17 Nov 23:00, close 63.753,75
+  menembus HL 63.905,01) GAGAL — 3 candle berikut close kembali ke 64.947,35 /
+  64.457,96 / 64.884,01 di atas level. BoS = konteks kelanjutan, bukan kepastian.
+- Wick-only (bukan BoS): 17 Nov 19:00 (wick low 63.336 menembus HL 63.905,01,
+  close kembali 64.115,09) dan 20 Nov 07:00 (wick low 61.290,58 menembus LL
+  62.062,97, close kembali 62.156,32).
+- Paper only. Semua angka dari eksekusi r1_bos.py atas data/btcusdt_4h.json.

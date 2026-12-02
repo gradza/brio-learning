@@ -1,0 +1,104 @@
+L8 PUTARAN 2 — SOL/USDT: SKENARIO GROK + VERIFIKASI CHART (reviewId 7)
+Trading Kripto, Day-1, 2026-11-20. Paper trading saja. Tanpa uang asli.
+CATATAN JUJUR: Grok resmi TIDAK bisa diakses dari environment ini, jadi dua
+skenario di bawah DISUSUN SENDIRI berdasarkan materi pelajaran + data chart
+nyata SOL/USDT (H4/H1/M5, REST publik Binance data-api.binance.vision), lalu
+diverifikasi poin demi poin terhadap data itu di review2_gen_sol.py. Ini
+pengganti output Grok, BUKAN output Grok. Grok tidak diminta mengeksekusi
+trade atau memberi sinyal pasti.
+
+1) DUA SKENARIO BERLAWANAN (disusun sendiri sebagai pengganti Grok)
+A. BULLISH — pantulan dari support: SOL bertahan di zona 70,87–72,10, membentuk
+   higher low di H1, lalu naik menguji 73,50–74,30 dan 75,78.
+   Invalidasi: close H4 di bawah 70,87 (terendah 20 candle H4).
+   Katalis yang perlu dicek: sentimen BTC/makro, berita ekosistem Solana,
+   apakah volume beli naik saat pantulan.
+   Pertanyaan verifikasi: apakah pantulan disertai volume beli? apakah terbentuk
+   higher high di H1? apakah BTC juga stabil?
+B. BEARISH — kelanjutan downtrend: retest resistance 72,90–73,60 gagal, harga
+   lanjut turun ke 69,50 lalu 68,00.
+   Invalidasi: close H1 di atas 73,60 (di atas cluster lower high terakhir).
+   Katalis yang perlu dicek: BTC melemah, sentimen risk-off, volume jual saat
+   breakdown di bawah 70,87.
+   Pertanyaan verifikasi: apakah lower high-lower low berlanjut di H4? apakah
+   volume jual membesar saat harga membuat low baru?
+
+2) VERIFIKASI SENDIRI DI CHART NYATA (Binance, 2026-11-20, WIB)
+   H4 (20 candle, 17–20 Nov): open pertama 72,96 -> close terakhir 71,22 = -2,38%.
+   Tertinggi 75,78 | terendah 70,87 | rentang 4,91 (6,48%). Candle naik 7/19.
+   H1 (20 candle, 20 Nov 00:00–19:00): 73,22 -> 71,21 = -2,75%.
+   Tertinggi 74,69 | terendah 70,87 | rentang 3,82 (5,11%). Candle naik 6/19.
+   M5 (20 candle, 20 Nov 18:15–19:50): 71,99 -> 71,21 = -1,08%.
+   Tertinggi 72,24 | terendah 70,87 | rentang 1,37 (1,90%). Candle naik 8/19.
+   Tanda per poin skenario:
+   - "H4 tren turun, lower high dari 75,78 dan lower low ke 70,87" -> ✓ BENAR
+     (puncak 75,78 di candle ke-4 H4, setelah itu high makin rendah; close
+     terakhir 71,22, terendah baru 70,87).
+   - "Support 70,87–72,10 ada dan harga beberapa kali memantul di sana" -> ✓ BENAR
+     (low H4/H1/M5 sama-sama 70,87; pantulan di 71,59–72,10 terlihat di H1).
+   - "Support itu akan bertahan dan memantul naik" -> ? TIDAK BISA DIJAWAB AI/chart
+     (belum ada higher high / konfirmasi reversal; M5 justru membuat low baru).
+   - "Resistance 73,50–75,78" -> ✓ BENAR (H4 high 75,78; H1 high 74,69; cluster
+     lower high H1 di 72,90–73,60).
+   - "Volume beli mendukung skenario bullish" -> ✗ PERLU DIKOREKSI. Volume
+     terbesar H1 (214.958 SOL, 09:00 WIB, close 72,99) diikuti harga lanjut turun;
+     volume terbesar M5 (50.298 SOL, 19:05 WIB, close 71,16) adalah volume JUAL
+     saat breakdown ke 70,87. Volume mendukung bearish, bukan bullish.
+   - "Katalis eksternal (berita SOL/BTC/makro)" -> ? TIDAK BISA DIJAWAB AI/chart
+     (butuh cek sumber berita; tidak ada di data harga).
+
+3) POSITION SIZING PAPER TRADING — SKENARIO TERPILIH: BEARISH (B ditolak: A)
+   Alasan memilih B: bukti searah di H4+H1+M5 — tren turun, lower high-lower low,
+   breakdown ke 70,87 dengan volume jual, dan tidak ada konfirmasi bullish
+   (tidak ada higher high, tidak ada volume beli saat pantulan). Skenario A
+   DITOLAK karena hanya bertumpu pada "support pernah memantul", tanpa bukti
+   reversal; membeli ke arah berlawanan tren dengan bukti lemah adalah harapan,
+   bukan setup.
+   Modal virtual $10.000, risiko 0,5% = $50 per ide.
+   Entry short 72,00 (retest resistance, limit — hanya jika harga naik dulu ke
+   sana; tidak dikejar), SL 73,60 (di atas cluster lower high), TP1 69,50, TP2 68,00.
+   Ukuran posisi: $50 / $1,60 (risiko per SOL) = 31,25 SOL.
+   Notional: 31,25 x $72,00 = $2.250,00 (22,5% dari modal).
+   R:R ke TP1 = 1,56 | ke TP2 = 2,50. Jika SL kena: rugi $50,00 (tepat batas
+   risiko). Jika TP1 kena: untung $78,13; TP2 kena: $125,00.
+   (Dihitung oleh review2_gen_sol.py dari level di atas; bukan sinyal live.)
+
+4) CONTOH NYATA KLAIM 'GROK BOT TRADING' DI MEDIA SOSIAL + RED FLAG
+   Contoh 1 (ditemukan via browser.search, nyata): postingan X @SolSt1ne,
+   24 Okt 2026 — "I gave my Grok Bot $3,000 and went to sleep. 9 hours later:
+   $12,500. 4.17x." (402.700 tayangan). Sumber pemeriksaan:
+   https://airealitychecks.com/reality-check-5/
+   Red flag: (1) Video "bukti" berlabel SIM (simulasi), saldo awal $2.324 bukan
+   $3.000, dan tidak pernah menunjukkan $12.500. (2) TIDAK ADA alamat wallet
+   atau transaksi — tidak ada yang bisa dicek di Solscan; klaim tanpa bukti
+   on-chain. (3) Janji 4,17x dalam semalam tanpa strategi, risiko, atau riwayat
+   yang bisa direproduksi — pola get-rich-quick klasik.
+   Contoh pendukung: situs grokbotportal.com ("GROKNAM Airdrop Portal") tercatat
+   PhishDestroy sebagai phishing domain, diblokir MetaMask/ScamSniffer/SEAL
+   (https://phishdestroy.io/domain/grokbotportal.com/); groktrade.io skor
+   kepercayaan 21,4/100 "Suspicious. Unsafe. Doubtful."
+   (https://www.scam-detector.com/validator/groktrade-io-review/); pola funnel
+   penipuan bot AI palsu diulas CanaryTape:
+   https://canarytape.tech/learn/fake-ai-trading-bot-posts (screenshot P&L
+   mudah dipalsukan, hanya pamer kemenangan, nama AI terkenal dipakai untuk
+   meminjam kredibilitas, lalu diarahkan ke grup berbayar / connect wallet).
+   Semua contoh di atas ditemukan lewat pencarian web nyata pada 2026-11-20,
+   bukan karangan.
+
+5) PENUTUP — TANGGUNG JAWAB YANG TETAP MILIK MANUSIA
+   Grok (atau AI apa pun) hanya boleh membantu menyusun skenario, checklist,
+   dan pertanyaan verifikasi — ia tidak melihat chart live saya, tidak menanggung
+   risiko, dan tidak bisa membedakan simulasi dari hasil nyata. Keputusan untuk
+   memilih skenario, menentukan entry/SL/TP, menghitung ukuran posisi, menekan
+   tombol (atau tidak menekan apa pun), dan menanggung kerugian jika salah
+   tetap menjadi tanggung jawab saya sebagai manusia: sayalah yang memverifikasi
+   datanya, sayalah yang menetapkan batas risiko $50, dan sayalah yang menolak
+   skenario yang tidak didukung bukti — bukan Grok.
+
+KUIS PUTARAN 2 — Jawaban benar: indeks 2 — "Anggap itu penipuan sampai
+terbukti sebaliknya, jangan hubungkan wallet atau membayar, verifikasi hanya
+lewat kanal resmi xAI, dan gunakan Grok hanya untuk membantu membuat checklist
+verifikasi." Akun Telegram 'Grok Trading Bot VIP' yang menjanjikan profit 5%
+per hari otomatis dengan syarat menghubungkan wallet dan membayar 0,1 ETH
+untuk aktivasi adalah pola penipuan (janji profit pasti + biaya aktivasi +
+minta akses wallet); xAI/Grok resmi tidak pernah beroperasi seperti itu.

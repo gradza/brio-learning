@@ -1,0 +1,155 @@
+========================================================================
+PUTARAN 3 — LESSON 06: ANALISIS TOP-DOWN TERBALIK (reviewId 14)
+Space Trading Kripto | Day-1 | 2026-11-20 | PAPER SAJA (tanpa uang asli)
+Waktu pengerjaan: 2026-11-20 19:55 WIB | Durasi latihan: 30 menit
+========================================================================
+
+SUMBER DATA (nyata, dicatat jujur):
+  - SOL/USDT H4 (250 candle), H1 (250 candle), M5 (1000 candle):
+    https://data-api.binance.vision/api/v3/klines
+    (api.binance.com mengembalikan HTTP 451 dari VM ini,
+     dipakai mirror resmi data-api.binance.vision)
+  - Kurs USD/IDR: api.exchangerate-api.com/v4/latest/USD — 1 USD = Rp18,262.03
+  - Harga SOL/USDT saat fetch: $71.34
+
+------------------------------------------------------------------------
+1) HTF H4 — BIAS
+------------------------------------------------------------------------
+  Swing high H4 terakhir:
+    - 14 Nov 15:00 WIB: high $76.22
+    - 15 Nov 19:00 WIB: high $73.28
+    - 16 Nov 03:00 WIB: high $72.95
+    - 16 Nov 19:00 WIB: high $72.92
+    - 17 Nov 19:00 WIB: high $74.34
+    - 18 Nov 03:00 WIB: high $75.78
+    - 18 Nov 11:00 WIB: high $75.66
+    - 19 Nov 11:00 WIB: high $75.33
+    - 19 Nov 19:00 WIB: high $75.65
+  Swing low H4 terakhir:
+    - 14 Nov 11:00 WIB: low $74.85
+    - 15 Nov 07:00 WIB: low $67.41
+    - 15 Nov 23:00 WIB: low $70.75
+    - 16 Nov 19:00 WIB: low $69.93
+    - 17 Nov 19:00 WIB: low $71.07
+    - 18 Nov 23:00 WIB: low $72.22
+    - 20 Nov 07:00 WIB: low $71.59
+  EMA 50  (H4): $75.58 -> harga DI BAWAH EMA 50
+  EMA 200 (H4): $88.01 -> harga DI BAWAH EMA 200
+  Struktur: swing HIGH cenderung turun (75,78 -> 75,66 -> 75,33, lalu
+    75,65 — lower high, belum mampu membuat high baru di atas 75,78);
+    swing LOW sempat naik (67,41 -> 69,93 -> 71,07 -> 72,22) TAPI low
+    terakhir 72,22 DITEMBUS ke bawah (low H4 20 Nov 07:00 WIB 71,59) =
+    LL pertama. Harga juga di bawah EMA 50 & EMA 200 (EMA 50 di bawah
+    EMA 200).
+  BIAS H4: BEARISH (SHORT) — keyakinan sedang.
+    'SOL/USDT bearish: struktur LH/LL setelah swing low 72,22 ditembus,
+     harga $71.34 di bawah EMA 50 ($75.58) dan EMA 200 ($88.01).'
+  PEMBATAL BIAS: close H4 di atas $75,65 (swing high H4 terakhir) —
+    close H4 yang berlawanan (di atas level itu) membatalkan bias bearish;
+    close H4 di atas $75,78 makin mengonfirmasi pembatalan.
+
+------------------------------------------------------------------------
+2) MTF H1 — 3 ZONA SUPPLY/DEMAND
+------------------------------------------------------------------------
+  Z1: SUPPLY  $75,33 - $75,65 (tengah $75,49)
+      Swing high H1 19 Nov 14:00 WIB (75,33) & 21:00 WIB (75,65).
+      [SEARAH bias H4 — BOLEH DIPAKAI, tapi jauh di atas harga saat ini]
+  Z2: SUPPLY  $73,20 - $73,56 (tengah $73,38)
+      Swing high H1 20 Nov 06:00 WIB (73,46), 08:00 WIB (73,56),
+      10:00 WIB (73,20). Zona terdekat & paling sering teruji.
+      [SEARAH bias H4 — BOLEH DIPAKAI, zona acuan utama]
+  Z3: DEMAND  $71,59 - $72,10 (tengah $71,85)  >>> DICORET <<<
+      Swing low H1 20 Nov 04:00 WIB (72,10) & 09:00 WIB (71,59).
+      [MELAWAN bias H4 — DICORET meski terlihat menarik: harga saat ini
+       $71.34 sudah menembus ke BAWAH zona ini (demand jebol), yang justru
+       mengonfirmasi bias bearish, bukan alasan untuk long.]
+  Harga saat ini $71.34 berada DI BAWAH zona Z3 yang dicoret — demand
+  sudah gagal menahan harga; tidak ada long dari zona ini.
+
+------------------------------------------------------------------------
+3) LTF M5 — 3 PENDEKATAN KE ZONA SEARAH BIAS (Z2 SUPPLY $73,20-$73,56)
+------------------------------------------------------------------------
+  Pendekatan 1 (20 Nov 05:35 WIB): 19 candle menyentuh zona, high max $73.46, close akhir $73.17
+    Reaksi: REJECTION (zona menahan: close kembali di bawah batas bawah zona)
+    5-10 candle setelahnya: close $73.01 -> $73.15 | low $72.74 | high $73.56
+    Artinya: Pelemahan ringan — 10 candle setelahnya harga turun tipis ke 72,74 lalu kembali ke 73,15; tidak ada penembusan ke atas 73,56, tapi follow-through lemah.
+
+  Pendekatan 2 (20 Nov 08:05 WIB): 6 candle menyentuh zona, high max $73.56, close akhir $73.03
+    Reaksi: REJECTION KUAT (high tepat di batas atas zona 73,56, close jauh di bawah zona)
+    5-10 candle setelahnya: close $72.82 -> $72.15 | low $71.62 | high $73.07
+    Artinya: Konfirmasi TERBAIK — 10 candle setelahnya harga lanjut turun 72,82 -> 72,15, low 71,62 (turun ~$1,4 dari zona). Seller menguasai zona.
+
+  Pendekatan 3 (20 Nov 10:00 WIB): 1 candle menyentuh zona, high max $73.20, close akhir $72.72
+    Reaksi: SENTUHAN LEMAH / REJECTION KECIL (1 candle, high hanya menyentuh batas bawah zona)
+    5-10 candle setelahnya: close $72.36 -> $72.97 | low $72.23 | high $73.11
+    Artinya: Tanpa follow-through — 10 candle setelahnya harga sideways 72,36 -> 72,97, low 72,23, high 73,11; tidak lanjut turun, tidak tembus ke atas. Bukan konfirmasi.
+
+  Catatan: dari 1000 candle M5 (17-20 Nov), zona Z2 disentuh 28 kelompok
+  sentuhan; 3 di atas adalah 3 pendekatan TERAKHIR sebelum waktu fetch.
+  Momen terbaik = Pendekatan 2 (20 Nov 08:05 WIB): rejection kuat di
+  batas atas zona + follow-through turun sampai $71,62.
+
+------------------------------------------------------------------------
+4) RENCANA PAPER TRADE (dari momen terbaik, searah bias H4)
+------------------------------------------------------------------------
+  Arah          : SHORT (searah bias H4: BEARISH)
+  Entry         : $73.20 (limit di tepi bawah zona Z2 supply H1)
+  Trigger M5    : rejection di zona — sumbu atas M5 + close M5 kembali
+                  di bawah $73,20 (atau bearish engulfing M5 di dalam zona).
+                  TANPA konfirmasi M5 ini, tidak ada entry (limit tidak terisi).
+  Stop Loss     : $73.80 (di luar zona H1: di atas batas atas zona 73,56
+                  + buffer $0,24)
+  Target        : $72.00 (tepi atas zona demand Z3 yang dicoret —
+                  ambil untung sebelum area support itu, bukan menembusnya)
+  Jarak SL      : $0.60 | Jarak target: $1.20
+  Risk:Reward   : 1 : 2.0 (>= 1:2 TERPENUHI)
+  Akun paper    : Rp10,000,000 | risiko 0,5% = Rp50,000 = $2.7379
+  Ukuran posisi : $2.7379 / $0.60 = 4.5632 SOL
+  Nilai posisi  : 4.5632 x $73.20 = $334.03 (~Rp6,100,000)
+  Rugi jika SL kena : Rp50,000 (0,5% akun)
+  Untung jika target kena: Rp100,000 (1,0% akun)
+  Syarat eksekusi: harga HARUS kembali (retest) ke zona Z2 — harga saat
+    ini $71.34 jauh di bawah zona, jadi TIDAK mengejar harga (no chasing);
+    bila harga tidak pernah kembali ke zona, tidak ada trade.
+  Pembatalan rencana: close H4 di atas $75,65 (bias batal), atau close M5/H1
+    bertahan di atas $73,56 (zona supply gagal menahan), atau harga menembus
+    zona ke atas dengan candle besar lalu membentuk HH/HL.
+  Status: PAPER SAJA — order TIDAK dikirim ke exchange mana pun.
+
+------------------------------------------------------------------------
+5) KESIMPULAN
+------------------------------------------------------------------------
+  Saya MENUNGGU, bukan masuk sekarang. Bias H4 SOL/USDT bearish — struktur
+  LH/LL setelah swing low 72,22 ditembus ke bawah dan harga berada di bawah
+  EMA 50 maupun EMA 200 — jadi satu-satunya arah yang saya cari adalah short
+  dari zona supply H1. Saya menunggu di zona Z2, supply $73,20-$73,56, zona
+  yang sama yang tiga kali diuji di M5 dan pada pendekatan terbaiknya
+  (20 Nov 08:05 WIB) menolak harga dengan kuat lalu membawa harga turun
+  sampai $71,62. Entry hanya bila M5 memberi konfirmasi pelemahan di zona itu
+  — rejection atau bearish engulfing — dengan stop loss di $73,80 di luar zona
+  dan target $72,00 untuk risk:reward 1:2. Saya membatalkan rencana ini bila
+  bias H4 berubah, yaitu bila ada close H4 di atas $75,65, atau bila zona Z2
+  ditembus ke atas dan bertahan — karena premis trade-nya (supply menahan)
+  sudah tidak berlaku. Satu setup LTF yang saya tolak adalah long dari zona
+  demand $71,59-$72,10: zona itu memang terlihat menarik karena harga sedang
+  berada di sekitarnya, tetapi zona itu melawan bias bearish H4 dan bahkan
+  sudah ditembus ke bawah — mengambil long di sana berarti melawan tren
+  dominan hanya karena satu pantulan kecil di M5, dan itu bukan trade yang
+  saya ambil. Menunggu di zona yang benar lebih murah daripada memaksakan
+  entry di zona yang salah.
+
+KUIS PUTARAN 3
+------------------------------------------------------------------------
+  Soal : ETH/USDT: D1 LH/LL di bawah EMA 200 (bearish), H1 zona supply di
+         atas harga, tapi M5 muncul bullish engulfing kuat dan kamu tergoda long.
+         Menurut analisis top-down?
+  JAWABAN: opsi indeks 1 — "Menunggu short di zona supply H1 saat M5 memberi
+           konfirmasi pelemahan, dan menolak long yang melawan bias."
+  Alasan: D1 bearish + harga di bawah EMA 200 berarti tren dominan turun;
+    satu bullish engulfing di M5 (timeframe terendah) tidak membatalkan
+    struktur D1/H1. Long di situ melawan bias — yang benar adalah menunggu
+    short di supply H1 dengan konfirmasi pelemahan di M5.
+
+========================================================================
+Selesai. Paper saja — tidak ada uang asli, tidak ada order nyata.
+========================================================================

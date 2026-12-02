@@ -1,0 +1,54 @@
+=== 1. GET /pesanan?status=baru (filter query) ===
+[{"id":1,"item":"Kopi","jumlah":2,"status":"baru"}]
+HTTP 200
+
+=== 2. GET /pesanan/ringkasan (route statis SEBELUM :id) ===
+{"totalPesanan":2,"totalItem":3}
+HTTP 200
+
+=== 3. GET /pesanan/abc (validateId -> 400) ===
+{"error":"ID pesanan harus berupa angka"}
+HTTP 400
+
+=== 4. POST /pesanan TANPA header x-role (requireAdmin -> 403) ===
+{"error":"Forbidden: hanya admin yang boleh melakukan aksi ini"}
+HTTP 403
+
+=== 5. POST /pesanan x-role admin TAPI jumlah 0 (validasi body -> 400) ===
+{"error":"Validasi gagal: field 'jumlah' wajib berupa angka lebih dari 0"}
+HTTP 400
+
+=== 6. PUT /pesanan/99 x-role admin (id tidak ada -> 404) ===
+{"error":"Pesanan tidak ditemukan"}
+HTTP 404
+
+=== 7. GET /tidak-ada (middleware 404) ===
+{"error":"Route tidak ditemukan"}
+HTTP 404
+
+=== 8. (positif) POST /pesanan valid + admin -> 201 ===
+{"id":3,"item":"Roti","jumlah":3,"status":"baru"}
+HTTP 201
+
+=== 9. (positif) GET /pesanan/3 -> 200 ===
+{"id":3,"item":"Roti","jumlah":3,"status":"baru"}
+HTTP 200
+
+=== 10. (positif) PUT /pesanan/3 admin, ubah status -> 200 ===
+{"id":3,"item":"Roti Coklat","jumlah":5,"status":"diproses"}
+HTTP 200
+
+=== 11. GET /pesanan (semua, setelah tambah + ubah) ===
+[{"id":1,"item":"Kopi","jumlah":2,"status":"baru"},{"id":2,"item":"Teh","jumlah":1,"status":"diproses"},{"id":3,"item":"Roti Coklat","jumlah":5,"status":"diproses"}]
+HTTP 200
+
+=== 12. GET /pesanan/ringkasan (setelah tambah) ===
+{"totalPesanan":3,"totalItem":8}
+HTTP 200
+
+=== 13. BUKTI URUTAN ROUTE: server urutan SALAH (port 3003) ===
+    GET /pesanan/ringkasan pada server yang mendefinisikan :id DULUAN:
+{"error":"ID pesanan harus berupa angka"}
+HTTP 400
+    -> 400 membuktikan '/pesanan/ringkasan' tertangkap sebagai :id='ringkasan'
+       (validateId menolak karena 'ringkasan' bukan angka; handler ringkasan tak tercapai)

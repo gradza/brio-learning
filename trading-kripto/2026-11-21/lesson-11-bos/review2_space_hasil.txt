@@ -1,0 +1,254 @@
+==============================================================================
+L11 BoS (Break of Structure) — PUTARAN 2 RESMI | 2026-11-21 | reviewId 24
+ETH/USDT H1, paper trading. Data: data/ethusdt_1h.json (klines publik Binance)
+Total 200 candle: 13 Nov 03:00 WIB s/d 21 Nov 10:00 WIB
+Harga terakhir (close): 1,609.23 USDT
+Definisi kerja: swing = pivot W=2; BoS valid = PENUTUPAN di luar swing;
+wick saja bukan BoS. Lihat docstring skrip untuk definisi lengkap.
+==============================================================================
+
+--- 1. STRUKTUR 50 CANDLE TERAKHIR (19 Nov 09:00 WIB s/d 21 Nov 10:00 WIB) ---
+Close awal jendela: 1,770.10 -> close akhir: 1,609.23 (perubahan -160.87)
+  19 Nov 10:00 WIB  HL  (LOW )  1,764.11
+  19 Nov 14:00 WIB  HH  (HIGH)  1,811.44
+  19 Nov 15:00 WIB  HL  (LOW )  1,798.00
+  19 Nov 17:00 WIB  HH  (HIGH)  1,813.59
+  19 Nov 19:00 WIB  LL  (LOW )  1,793.05
+  19 Nov 21:00 WIB  HH  (HIGH)  1,817.57
+  20 Nov 00:00 WIB  LL  (LOW )  1,750.63
+  20 Nov 01:00 WIB  LH  (HIGH)  1,791.57
+  20 Nov 04:00 WIB  LL  (LOW )  1,736.28
+  20 Nov 08:00 WIB  LH  (HIGH)  1,770.55
+  20 Nov 08:00 WIB  LL  (LOW )  1,723.52
+  20 Nov 11:00 WIB  LL  (LOW )  1,717.82
+  20 Nov 17:00 WIB  LH  (HIGH)  1,763.33
+  20 Nov 21:00 WIB  LH  (HIGH)  1,759.63
+  21 Nov 02:00 WIB  LL  (LOW )  1,581.47
+  21 Nov 04:00 WIB  LH  (HIGH)  1,632.69
+Jumlah swing di 50 candle terakhir: 16
+Bacaan struktur: LH menurun (1,791.57 -> 1,770.55 -> 1,763.33 -> 1,759.63)
+dan LL menurun (1,750.63 -> 1,736.28 -> 1,723.52 -> 1,717.82 -> 1,581.47)
+= DOWNTREND dominan di jendela 50 candle, dengan satu kaki naik
+19 Nov 10:00-21:00 (HL 1,764.11 -> HH 1,811.44 -> HL 1,798.00 -> HH 1,813.59
+-> HH 1,817.57) sebagai pantulan counter-trend di dalam downtrend besar.
+
+--- 2. DETEKSI BoS (penutupan pertama) & WICK-ONLY, SELURUH 200 CANDLE ---
+  13 Nov 17:00 WIB BoS BULLISH close 1,951.60 menembus LH 1,947.69 (13 Nov 14:00 WIB) margin +3.91 | konteks TRANSISI/CAMPURAN | +5 candle: GAGAL (level direbut kembali)
+  14 Nov 09:00 WIB BoS BEARISH close 1,912.27 menembus HL 1,915.43 (14 Nov 05:00 WIB) margin -3.16 | konteks TRANSISI/CAMPURAN | +5 candle: LANJUT
+  14 Nov 16:00 WIB BoS BULLISH close 1,913.51 menembus LH 1,911.43 (14 Nov 13:00 WIB) margin +2.08 | konteks TRANSISI/CAMPURAN | +5 candle: GAGAL (level direbut kembali)
+  14 Nov 21:00 WIB BoS BEARISH close 1,853.91 menembus HL 1,889.50 (14 Nov 14:00 WIB) margin -35.59 | konteks UPTREND | +5 candle: LANJUT
+  15 Nov 03:00 WIB BoS BEARISH close 1,783.80 menembus LL 1,811.29 (14 Nov 23:00 WIB) margin -27.49 | konteks TRANSISI/CAMPURAN | +5 candle: LANJUT
+  16 Nov 06:00 WIB BoS BULLISH close 1,835.35 menembus LH 1,834.47 (16 Nov 03:00 WIB) margin +0.88 | konteks TRANSISI/CAMPURAN | +5 candle: GAGAL (level direbut kembali)
+  16 Nov 08:00 WIB BoS BEARISH close 1,805.59 menembus HL 1,814.00 (16 Nov 04:00 WIB) margin -8.41 | konteks UPTREND | +5 candle: GAGAL (level direbut kembali)
+  16 Nov 16:00 WIB BoS BEARISH close 1,798.04 menembus LL 1,803.63 (16 Nov 08:00 WIB) margin -5.59 | konteks TRANSISI/CAMPURAN | +5 candle: GAGAL (level direbut kembali)
+  16 Nov 21:00 WIB BoS BULLISH close 1,846.46 menembus LH 1,814.50 (16 Nov 18:00 WIB) margin +31.96 | konteks DOWNTREND | +5 candle: DATAR
+  17 Nov 16:00 WIB BoS BEARISH close 1,812.16 menembus HL 1,816.06 (17 Nov 13:00 WIB) margin -3.90 | konteks UPTREND | +5 candle: GAGAL (level direbut kembali)
+  17 Nov 22:00 WIB BoS BEARISH close 1,785.45 menembus LL 1,785.81 (17 Nov 17:00 WIB) margin -0.36 | konteks DOWNTREND | +5 candle: GAGAL (level direbut kembali)
+  18 Nov 04:00 WIB BoS BULLISH close 1,806.20 menembus LH 1,805.60 (18 Nov 01:00 WIB) margin +0.60 | konteks DOWNTREND | +5 candle: GAGAL (level direbut kembali)
+  18 Nov 19:00 WIB BoS BEARISH close 1,795.34 menembus HL 1,796.83 (18 Nov 09:00 WIB) margin -1.49 | konteks TRANSISI/CAMPURAN | +5 candle: LANJUT
+  19 Nov 10:00 WIB BoS BULLISH close 1,793.88 menembus LH 1,787.42 (19 Nov 00:00 WIB) margin +6.46 | konteks TRANSISI/CAMPURAN | +5 candle: LANJUT
+  19 Nov 20:00 WIB BoS BULLISH close 1,813.60 menembus HH 1,813.59 (19 Nov 17:00 WIB) margin +0.01 | konteks TRANSISI/CAMPURAN | +5 candle: GAGAL (level direbut kembali)
+  19 Nov 22:00 WIB BoS BEARISH close 1,781.89 menembus LL 1,793.05 (19 Nov 19:00 WIB) margin -11.16 | konteks TRANSISI/CAMPURAN | +5 candle: LANJUT
+  20 Nov 04:00 WIB BoS BEARISH close 1,741.60 menembus LL 1,750.63 (20 Nov 00:00 WIB) margin -9.03 | konteks DOWNTREND | +5 candle: GAGAL (level direbut kembali)
+  20 Nov 08:00 WIB BoS BEARISH close 1,735.73 menembus LL 1,736.28 (20 Nov 04:00 WIB) margin -0.55 | konteks DOWNTREND | +5 candle: GAGAL (level direbut kembali)
+  20 Nov 22:00 WIB BoS BEARISH close 1,655.57 menembus LL 1,717.82 (20 Nov 11:00 WIB) margin -62.25 | konteks DOWNTREND | +5 candle: LANJUT
+Jumlah BoS penutupan (first close) dalam 200 candle: 19
+  14 Nov 20:00 WIB WICK-DN ekstrem 1,882.97 menembus HL 1,889.50, close kembali 1,893.80 | UPTREND
+  15 Nov 08:00 WIB WICK-DN ekstrem 1,711.08 menembus LL 1,729.16, close kembali 1,730.61 | TRANSISI/CAMPURAN
+  15 Nov 16:00 WIB WICK-UP ekstrem 1,845.18 menembus LH 1,834.41, close kembali 1,822.50 | TRANSISI/CAMPURAN
+  16 Nov 07:00 WIB WICK-DN ekstrem 1,806.67 menembus HL 1,814.00, close kembali 1,814.42 | UPTREND
+  16 Nov 19:00 WIB WICK-DN ekstrem 1,787.11 menembus LL 1,791.41, close kembali 1,800.11 | DOWNTREND
+  17 Nov 12:00 WIB WICK-UP ekstrem 1,843.49 menembus LH 1,838.59, close kembali 1,834.15 | TRANSISI/CAMPURAN
+  18 Nov 18:00 WIB WICK-DN ekstrem 1,795.48 menembus HL 1,796.83, close kembali 1,801.22 | TRANSISI/CAMPURAN
+  19 Nov 08:00 WIB WICK-UP ekstrem 1,790.36 menembus LH 1,787.42, close kembali 1,778.99 | TRANSISI/CAMPURAN
+  19 Nov 17:00 WIB WICK-UP ekstrem 1,813.59 menembus HH 1,811.44, close kembali 1,803.46 | UPTREND
+  19 Nov 19:00 WIB WICK-DN ekstrem 1,793.05 menembus HL 1,798.00, close kembali 1,806.26 | UPTREND
+  20 Nov 11:00 WIB WICK-DN ekstrem 1,717.82 menembus LL 1,723.52, close kembali 1,727.31 | DOWNTREND
+Jumlah wick-only (bukan BoS) dalam 200 candle: 11
+
+--- 3. TIGA KASUS YANG DIMINTA (dicari dulu di 50 candle terakhir) ---
+
+KASUS (a) — BoS VALID DI UPTREND: 19 Nov 10:00 WIB
+  Candle penembus : 19 Nov 10:00 WIB (indeks 151, di dalam jendela 50 candle)
+  Level swing     : LH 1,787.42 (swing 19 Nov 00:00 WIB)
+  Close penembus  : 1,793.88 (margin +6.46 dari level)
+  Jenis           : PENUTUPAN candle di luar level (BoS VALID, bukan wick)
+  Konteks         : TRANSISI/CAMPURAN
+  5 candle berikut (LANJUT):
+    19 Nov 11:00 WIB  O 1,793.88 H 1,806.87 L 1,793.88 C 1,800.60
+    19 Nov 12:00 WIB  O 1,800.59 H 1,802.27 L 1,796.12 C 1,800.11
+    19 Nov 13:00 WIB  O 1,800.11 H 1,808.76 L 1,798.55 C 1,807.87
+    19 Nov 14:00 WIB  O 1,807.87 H 1,811.44 L 1,801.42 C 1,804.28
+    19 Nov 15:00 WIB  O 1,804.28 H 1,807.20 L 1,798.00 C 1,803.07
+    -> close terjauh searah: 1,807.87; level direbut kembali? TIDAK
+  Catatan jujur: di 200 candle ini TIDAK ADA BoS bullish di tengah uptrend
+  mapan HH/HL (pasar 13-21 Nov mayoritas downtrend). Kasus ini adalah BoS
+  bullish yang MENGONFIRMASI uptrend baru: sebelum break sudah terbentuk
+  HL pertama 1,748.51 (19 Nov 03:00, lebih tinggi dari LL 1,732.83), lalu
+  close 1,793.88 menembus LH 1,787.42; sesudahnya terbentuk HH 1,811.44
+  (14:00), HL 1,798.00 (15:00), HH 1,813.59 (17:00), HH 1,817.57 (21:00).
+  BoS bullish lain di 200 candle ini (semua dihitung skrip, bukan karangan):
+  13 Nov 17:00 close 1,951.60 > LH 1,947.69 margin +3.91 -> GAGAL;
+  14 Nov 16:00 close 1,913.51 > LH 1,911.43 margin +2.08 -> GAGAL;
+  16 Nov 06:00 close 1,835.35 > LH 1,834.47 margin +0.88 -> GAGAL;
+  16 Nov 21:00 close 1,846.46 > LH 1,814.50 margin +31.96, konteks
+  DOWNTREND -> DATAR (5 candle berikut max close 1,828.82, di bawah close
+  penembus; lalu LL baru 1,785.81 pada 17 Nov 17:00); 18 Nov 04:00 close
+  1,806.20 > LH 1,805.60 margin +0.60 -> GAGAL; 19 Nov 20:00 close
+  1,813.60 > HH 1,813.59 margin +0.01 -> GAGAL (contoh margin nyaris nol).
+  Jadi 19 Nov 10:00 adalah SATU-SATUNYA BoS bullish di 200 candle yang
+  tindak lanjutnya LANJUT dan membentuk HH/HL baru setelahnya.
+  Bukti wick vs close di sekitarnya: 19 Nov 08:00 high 1,790.36 sempat
+  menembus LH 1,787.42 TAPI close 1,778.99 (wick-only, bukan BoS); baru
+  2 jam kemudian close 10:00 yang mengonfirmasi.
+  BATAS BoS vs CHoCH (jujur, penting): secara ketat, penembusan pertama
+  melawan downtrend lama adalah CHoCH — 10:00 menembus LH terakhir, jadi
+  di L19 peristiwa yang sama diklasifikasikan sebagai CHoCH. Ia tetap
+  dipakai di sini sebagai kasus (a) karena HL sudah terbentuk sebelumnya
+  dan HH/HL terbentuk sesudahnya: ia berfungsi sebagai break yang
+  mengonfirmasi uptrend baru, bukan sekadar wick. Satu-satunya BoS
+  bullish 'buku teks' di data (close di atas HH dalam struktur naik)
+  adalah di bawah ini — dan ia GAGAL:
+
+KASUS (a2) — BoS BULLISH 'BUKU TEKS' (close di atas HH): 19 Nov 20:00 WIB
+  Candle penembus : 19 Nov 20:00 WIB (indeks 161, di dalam jendela 50 candle)
+  Level swing     : HH 1,813.59 (swing 19 Nov 17:00 WIB)
+  Close penembus  : 1,813.60 (margin +0.01 dari level)
+  Jenis           : PENUTUPAN candle di luar level (BoS VALID, bukan wick)
+  Konteks         : TRANSISI/CAMPURAN
+  5 candle berikut (GAGAL (level direbut kembali)):
+    19 Nov 21:00 WIB  O 1,813.60 H 1,817.57 L 1,795.11 C 1,798.55
+    19 Nov 22:00 WIB  O 1,798.55 H 1,815.87 L 1,768.23 C 1,781.89
+    19 Nov 23:00 WIB  O 1,781.88 H 1,788.54 L 1,761.96 C 1,768.28
+    20 Nov 00:00 WIB  O 1,768.27 H 1,788.67 L 1,750.63 C 1,771.28
+    20 Nov 01:00 WIB  O 1,771.27 H 1,791.57 L 1,769.08 C 1,777.71
+    -> close terjauh searah: 1,798.55; level direbut kembali? YA
+  Margin hanya +0.01 — secara definisi tetap BoS, tapi praktis bukan
+  sinyal yang bisa dipakai. Kesimpulan kasus (a): BoS bullish yang
+  bersih (margin jelas + lanjut) TIDAK DITEMUKAN di 50 candle terakhir
+  maupun di seluruh 200 candle — dicari di jendela 50, 100, dan 200;
+  ini temuan apa adanya, bukan dipaksakan.
+
+KASUS (b) — BoS VALID DI DOWNTREND: 20 Nov 22:00 WIB
+  Candle penembus : 20 Nov 22:00 WIB (indeks 187, di dalam jendela 50 candle)
+  Level swing     : LL 1,717.82 (swing 20 Nov 11:00 WIB)
+  Close penembus  : 1,655.57 (margin -62.25 dari level)
+  Jenis           : PENUTUPAN candle di luar level (BoS VALID, bukan wick)
+  Konteks         : DOWNTREND
+  5 candle berikut (LANJUT):
+    20 Nov 23:00 WIB  O 1,655.56 H 1,661.85 L 1,624.37 C 1,645.64
+    21 Nov 00:00 WIB  O 1,645.64 H 1,645.64 L 1,618.69 C 1,631.12
+    21 Nov 01:00 WIB  O 1,631.20 H 1,643.55 L 1,610.00 C 1,616.67
+    21 Nov 02:00 WIB  O 1,616.66 H 1,618.79 L 1,581.47 C 1,607.97
+    21 Nov 03:00 WIB  O 1,607.98 H 1,616.65 L 1,586.50 C 1,602.42
+    -> close terjauh searah: 1,602.42; level direbut kembali? TIDAK
+  Ini BoS paling bersih di jendela 50 candle: margin -62.25 (bukan tipis),
+  konteks DOWNTREND murni (LH 1,759.63 + LL 1,717.82), dan 5 candle
+  berikut terus mencetak low lebih rendah sampai LL 1,581.47 (21 Nov 02:00).
+  Bandingkan dua BoS bearish sebelumnya yang GAGAL meski definisinya valid:
+  20 Nov 04:00 close 1,741.60 < LL 1,750.63 (margin -9.03) — level
+  langsung direbut kembali: 05:00 close 1,760.52 > 1,750.63; dan 20 Nov
+  08:00 close 1,735.73 < LL 1,736.28 (margin hanya -0.55) — direbut lagi:
+  09:00 close 1,749.80 > 1,736.28. Pelajaran: BoS valid belum tentu
+  lanjut; margin besar + konteks tren bersih membedakan kasus (b).
+
+KASUS (c) — PENEMBUSAN PALSU (WICK-ONLY): 20 Nov 11:00 WIB
+  Level swing     : LL 1,723.52 (swing 20 Nov 08:00 WIB)
+  Wick menembus   : low 1,717.82 < level 1,723.52 (tembus 5.70 ke bawah)
+  Close candle    : 1,727.31 — KEMBALI DI ATAS level (hanya wick, BUKAN penutupan)
+  Konteks         : DOWNTREND
+  5 candle berikut:
+    20 Nov 12:00 WIB  O 1,727.31 H 1,743.21 L 1,720.26 C 1,741.54
+    20 Nov 13:00 WIB  O 1,741.50 H 1,750.89 L 1,738.01 C 1,750.06
+    20 Nov 14:00 WIB  O 1,750.06 H 1,755.14 L 1,739.17 C 1,752.78
+    20 Nov 15:00 WIB  O 1,752.77 H 1,759.91 L 1,747.69 C 1,751.28
+    20 Nov 16:00 WIB  O 1,751.29 H 1,754.24 L 1,743.10 C 1,745.98
+    -> close 5 candle berikut terendah 1,741.54, tertinggi 1,752.78; tidak ada close di bawah level 1,723.52 dalam 5 candle itu.
+    -> Level itu baru benar-benar ditembus close pada BoS berikutnya: 20 Nov 22:00 WIB close 1,655.57 < LL 1,717.82 (kasus b). Wick ini sendiri TIDAK menghasilkan kelanjutan langsung — trader yang short
+       di wick akan terjebak karena harga close kembali di atas level.
+  Wick-only lain di 50 candle terakhir (level masih hidup saat itu):
+    19 Nov 17:00 WIB WICK-UP ekstrem 1,813.59 vs HH 1,811.44, close kembali 1,803.46 | UPTREND
+    19 Nov 19:00 WIB WICK-DN ekstrem 1,793.05 vs HL 1,798.00, close kembali 1,806.26 | UPTREND
+
+--- 4. RENCANA PAPER TRADE LENGKAP — BoS TERBERSIH (kasus b, SHORT) ---
+  Arah / bias     : SHORT searah downtrend (BoS bearish valid, konteks DOWNTREND)
+  Level ditembus  : LL 1,717.82 (20 Nov 11:00) -> menjadi resistance
+  Entry           : SHORT LIMIT di retest 1,717.82 — HANYA bila harga
+                    kembali ke level itu. TIDAK entry saat breakout 22:00.
+  Stop loss       : 1,764.03 (di balik swing high terakhir LH 1,759.63
+                    20 Nov 21:00 WIB + buffer 0,25% = 4.40)
+                    Setup batal bila H1 close kembali di atas 1,759.63.
+  Target          : 1,625.40 (RR 1:2; risiko 46.21/ETH,
+                    reward 92.42/ETH)
+  Risiko          : 0,5% x $10,000 = $50 per trade
+  Ukuran posisi   : $50 / 46.21 = 1.0820 ETH
+  Nilai notional  : 1.0820 x 1,717.82 = $1,858.71 (< modal $10,000, tanpa leverage)
+  R:R             : 1 : 2,00 (risiko $50 untuk target +$100)
+  Manajemen       : bila retest tidak datang dalam 24 jam, batalkan order;
+                    bila target tercapai pertama, tutup penuh; bila SL
+                    kena pertama, rugi tetap $50.
+  HASIL DI DATA (cek jujur, 11 candle tersisa setelah 20 Nov 22:00):
+    High tertinggi setelah breakout: 1,661.85 — TIDAK PERNAH menyentuh level retest 1,717.82.
+    -> RETEST TIDAK TERJADI. Order limit tidak terisi, TIDAK ADA TRADE,
+       P/L paper $0. Ini hasil yang benar: disiplin menunggu retest
+       berarti kadang tidak dapat posisi. (Seandainya terisi, target
+       1,625.40 dilewati harga — low berikutnya 1,581.47 berada di bawah target — jadi target secara harga terjangkau, tapi
+       tanpa entry itu hanya pengamatan, bukan profit.)
+
+  MENGAPA TIDAK ENTRY LANGSUNG SAAT BREAKOUT (sebelum close jelas)?
+  1) Wick menipu. Data ini penuh wick-only: 20 Nov 11:00 low 1,717.82
+     menembus LL 1,723.52 tapi close 1,727.31 — yang short di wick itu
+     langsung floating minus saat close 12:00-16:00 di 1,741-1,753.
+     19 Nov 08:00 high 1,790.36 menembus LH 1,787.42, close 1,778.99.
+     Tanpa close, 'penembusan' belum ada — hanya harga yang sempat lewat.
+  2) Margin close bisa menipu. 20 Nov 08:00 close 1,735.73 menembus LL
+     1,736.28 dengan margin hanya 0.55 — close tipis seperti ini rapuh;
+     candle berikutnya bisa langsung merebut level. Close yang jelas
+     (margin besar, seperti -62.25 pada kasus b) jauh lebih meyakinkan.
+  3) Entry saat breakout = entry di harga terburuk sesaat + tanpa level
+     retest untuk SL yang rapat. Menunggu close lalu retest memberi
+     harga entry lebih baik, SL yang logis (di balik swing), dan
+     konfirmasi bahwa level lama benar-benar berubah fungsi (support
+     jadi resistance / sebaliknya). Inilah bedanya trading struktur vs
+     mengejar harga.
+
+--- 5. KUIS RESMI PUTARAN 2 (L11) ---
+Soal: ETH/USDT H1 downtrend jelas (LH dan LL berurutan). Harga turun
+menembus swing low terakhir $2.850 dan candle H1 DITUTUP di bawah level
+itu. Dua candle berikut mencetak low lebih rendah dan harga tidak kembali
+ke atas $2.850. Teman berkata harga 'terlalu murah', saatnya long reversal.
+Menurut konsep BoS searah tren, penilaian dan sikap paling tepat?
+  [0] Ini CHoCH pembalikan ke uptrend, langsung long sekarang.
+  [1] Ini BoS bearish valid = kelanjutan downtrend; bias tetap bearish,
+      cari short saat retest/pullback, jangan long melawan tren hanya
+      karena harga terasa murah.
+  [2] Ini bukan BoS karena BoS hanya valid bila menembus swing high.
+  [3] Penembusan ini tidak berarti apa-apa karena BoS hanya berlaku di
+      uptrend, bukan downtrend.
+JAWABAN: [1]
+Penalaran:
+  - Definisi BoS (materi L11): penembusan struktur SEARAH tren = lanjutan.
+    Di downtrend, strukturnya LH-LL; menembus swing low dengan PENUTUPAN
+    candle di bawahnya adalah BoS bearish — persis yang terjadi di soal.
+  - Bukan CHoCH: CHoCH adalah penembusan MELAWAN tren (di downtrend = close
+    di atas LH terakhir). Di sini penembusan searah tren, jadi opsi [0]
+    salah arah.
+  - Opsi [2] salah definisi: BoS berlaku dua arah — di uptrend menembus
+    swing high, di downtrend menembus swing low. Data latihan ini sendiri
+    membuktikannya: BoS bearish 20 Nov 22:00 close 1,655.57 < LL 1,717.82.
+  - Opsi [3] salah: BoS justru paling bermakna di kedua tren; di downtrend
+    BoS bearish adalah sinyal kelanjutan turun, bukan 'tidak berlaku'.
+  - 'Terlalu murah' bukan sinyal struktur: harga bisa terus membuat LL
+    baru (di data: LL 1,717.82 -> 1,581.47 dalam 15 jam). Long melawan
+    tren tanpa struktur = menangkap pisau jatuh. Sikap tepat: bias
+    bearish, tunggu retest $2.850 sebagai resistance untuk peluang short,
+    dengan SL di balik LH terakhir dan RR minimal 1:2.
+  - Konfirmasi lanjutan di soal (2 candle low lebih rendah, tidak kembali
+    ke atas $2.850) memperkuat bahwa ini kelanjutan, bukan fakeout —
+    bandingkan dengan wick-only di latihan (mis. 20 Nov 11:00) yang close-
+    nya kembali ke dalam level dan tidak lanjut.
+
+==============================================================================
+SELESAI — L11 Putaran 2 Resmi. File skrip: review2_space_bos.py
+Paper only: tidak ada uang asli, API key, order, atau wallet yang dipakai.
+==============================================================================

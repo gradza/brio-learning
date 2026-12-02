@@ -1,0 +1,6 @@
+Masukkan nama: Masukkan nilai ujian (0-100): Nama: Rani (str), Nilai: 90 (int)
+Lulus dengan baik
+Masukkan nama: Masukkan nilai ujian (0-100): Nama: Budi (str), Nilai: 70 (int)
+Lulus
+Masukkan nama: Masukkan nilai ujian (0-100): Nama: Sari (str), Nilai: 50 (int)
+Belum lulus

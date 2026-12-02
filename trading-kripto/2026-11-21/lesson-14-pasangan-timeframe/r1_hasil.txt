@@ -1,0 +1,112 @@
+======================================================================
+L14 PUTARAN 1 — PETA TIMEFRAME BTC/USDT (paper trading, data nyata)
+Data: klines publik Binance, file lokal di data/. Tanpa M1 (lihat catatan).
+======================================================================
+--- 1d (120 candle, terakhir 2026-11-21 07:00 WIB) ---
+  Close terakhir : 58,316.61
+  EMA 200        : 72,455.24 (kemiringan turun)  [APROKSIMASI: hanya 120 candle < 200]
+  EMA 50         : 73,898.96
+  Posisi harga vs EMA200: DI BAWAH (-19.51%)
+  Struktur       : LH + LL (downtrend)
+    swing HIGH terakhir: 81,971.00
+    swing HIGH terakhir: 81,196.01
+    swing LOW  terakhir: 76,325.98
+    swing LOW  terakhir: 62,006.00
+  => BIAS 1d: BEARISH
+
+--- 4h (200 candle, terakhir 2026-11-21 07:00 WIB) ---
+  Close terakhir : 58,307.00
+  EMA 200        : 72,862.98 (kemiringan turun)
+  EMA 50         : 64,849.41
+  Posisi harga vs EMA200: DI BAWAH (-19.98%)
+  Struktur       : LH + LL (downtrend)
+    swing HIGH terakhir: 65,447.00
+    swing HIGH terakhir: 64,080.80
+    swing LOW  terakhir: 63,336.00
+    swing LOW  terakhir: 62,062.97
+  => BIAS 4h: BEARISH
+
+--- 1h (200 candle, terakhir 2026-11-21 10:00 WIB) ---
+  Close terakhir : 58,309.26
+  EMA 200        : 64,458.68 (kemiringan turun)
+  EMA 50         : 61,150.06
+  Posisi harga vs EMA200: DI BAWAH (-9.54%)
+  Struktur       : LH + LL (downtrend)
+    swing HIGH terakhir: 62,179.45
+    swing HIGH terakhir: 59,410.63
+    swing LOW  terakhir: 61,290.58
+    swing LOW  terakhir: 57,778.35
+  => BIAS 1h: BEARISH
+
+--- 15m (200 candle, terakhir 2026-11-21 10:15 WIB) ---
+  Close terakhir : 58,313.98
+  EMA 200        : 61,071.42 (kemiringan turun)
+  EMA 50         : 59,313.83
+  Posisi harga vs EMA200: DI BAWAH (-4.52%)
+  Struktur       : campuran/choppy (H: turun, L: naik)
+    swing HIGH terakhir: 59,410.63
+    swing HIGH terakhir: 59,248.06
+    swing LOW  terakhir: 58,200.00
+    swing LOW  terakhir: 58,858.00
+  => BIAS 15m: NETRAL-BEARISH (harga di bawah EMA200, struktur tidak bersih)
+
+--- 5m (200 candle, terakhir 2026-11-21 10:15 WIB) ---
+  Close terakhir : 58,309.56
+  EMA 200        : 59,652.14 (kemiringan turun)
+  EMA 50         : 58,852.20
+  Posisi harga vs EMA200: DI BAWAH (-2.25%)
+  Struktur       : LH + LL (downtrend)
+    swing HIGH terakhir: 59,248.06
+    swing HIGH terakhir: 59,081.17
+    swing LOW  terakhir: 58,914.28
+    swing LOW  terakhir: 58,910.10
+  => BIAS 5m: BEARISH
+
+======================================================================
+TIGA PETA TIMEFRAME
+======================================================================
+
+### SCALPING (holding menit-1 jam)
+  15m  = BIAS                         -> bias NETRAL-BEARISH (harga di bawah EMA200, struktur tidak bersih) (close 58,313.98 vs EMA200 61,071.42; campuran/choppy (H: turun, L: naik))
+  5m   = STRUKTUR                     -> bias BEARISH (close 58,309.56 vs EMA200 59,652.14; LH + LL (downtrend))
+  5m*  = ENTRY (pengganti M1)         -> bias BEARISH (close 58,309.56 vs EMA200 59,652.14; LH + LL (downtrend))
+  => BIAS PETA (SCALPING): NETRAL-BEARISH (harga di bawah EMA200, struktur tidak bersih) (ditentukan timeframe bias: 15m)
+
+### DAY TRADING (holding intraday)
+  4h   = BIAS                         -> bias BEARISH (close 58,307.00 vs EMA200 72,862.98; LH + LL (downtrend))
+  1h   = STRUKTUR                     -> bias BEARISH (close 58,309.26 vs EMA200 64,458.68; LH + LL (downtrend))
+  15m  = ENTRY                        -> bias NETRAL-BEARISH (harga di bawah EMA200, struktur tidak bersih) (close 58,313.98 vs EMA200 61,071.42; campuran/choppy (H: turun, L: naik))
+  => BIAS PETA (DAY): BEARISH (ditentukan timeframe bias: 4h)
+
+### SWING (holding hari-minggu)
+  1d   = BIAS                         -> bias BEARISH (close 58,316.61 vs EMA200 72,455.24; LH + LL (downtrend))
+  4h   = STRUKTUR                     -> bias BEARISH (close 58,307.00 vs EMA200 72,862.98; LH + LL (downtrend))
+  1h   = ENTRY                        -> bias BEARISH (close 58,309.26 vs EMA200 64,458.68; LH + LL (downtrend))
+  => BIAS PETA (SWING): BEARISH (ditentukan timeframe bias: 1d)
+
+======================================================================
+KESALARASAN ANTAR PETA
+======================================================================
+  SCALPING     bias TF tertinggi: NETRAL-BEARISH (harga di bawah EMA200, struktur tidak bersih)
+  DAY TRADING  bias TF tertinggi: BEARISH
+  SWING        bias TF tertinggi: BEARISH
+
+KESIMPULAN: Ketiga peta SELARAS dalam arah besar — semua timeframe
+bearish atau netral-bearish (harga di bawah EMA 200 di semua TF,
+struktur LH+LL di D1/H4/H1/M5). Perbedaan hanya derajat: M15
+choppy (swing low terakhir naik) sehingga biasnya netral-bearish,
+bukan bearish bersih. Tidak ada konflik arah antar peta; pantulan
+M15/M5 ke atas adalah pullback dalam downtrend, bukan sinyal long.
+Sesuai materi L14: entry hanya searah bias HTF; jangan pindah
+timeframe untuk membenarkan keinginan entry.
+
+KUIS PUTARAN 1 — L14
+  Pertanyaan: Pasangan timeframe paling koheren untuk swing trading
+  beberapa hari adalah?
+  Opsi 0: W1 untuk bias, lalu M1 untuk entry tanpa perantara
+  Opsi 1: D1/H4/H1 dengan D1 sebagai bias dan H1 sebagai eksekusi
+  Opsi 2: Hanya memakai M1 untuk semua keputusan
+  Opsi 3: D1/M1 tanpa timeframe perantara
+  Jawaban: indeks 1 — BENAR. D1/H4/H1 rasio ~6x antar tingkat,
+  D1 bias, H4 struktur, H1 eksekusi. Opsi 0/3 melompat tanpa
+  perantara; opsi 2 memakai satu TF saja.

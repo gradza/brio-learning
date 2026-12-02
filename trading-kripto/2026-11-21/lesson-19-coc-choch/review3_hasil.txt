@@ -1,0 +1,50 @@
+BTC/USDT D1 — total 120 candle, 2026-07-25 07:00:00+07:00 s/d 2026-11-21 07:00:00+07:00 (WIB)
+Harga terakhir: 58316.61 USDT
+EMA20 terakhir: 68401.79 | harga DI BAWAH EMA20
+Jumlah swing: 31
+=== SWING 30 CANDLE TERAKHIR ===
+21 Oct 07:00  HH (HIGH)  84,898.00
+24 Oct 07:00  LL (LOW)  79,220.74
+29 Oct 07:00  LH (HIGH)  81,971.00
+30 Oct 07:00  LL (LOW)  76,325.98
+04 Nov 07:00  LH (HIGH)  81,196.01
+15 Nov 07:00  LL (LOW)  62,006.00
+
+=== CHoCH BEARISH: penutupan di bawah HL terakhir setelah HH ===
+
+Uptrend: HL 80,684.36 (18 Oct 07:00) -> HH 84,898.00 (21 Oct 07:00)
+CHoCH: 25 Oct 07:00 close 80,154.09 MENEMBUS HL 80,684.36 (wick low 79,845.86) — penutupan, bukan wick saja
+  Retest pertama: 26 Oct 07:00 high 80,844.70, close 80,150.56 -> DITOLAK (close kembali di bawah HL)
+  Setelah CHoCH: LH 81,971.00 (29 Oct 07:00) | LL 76,325.98 (30 Oct 07:00) 
+    +1 (26 Oct 07:00): close 80,150.56
+    +2 (27 Oct 07:00): close 80,909.77
+    +3 (28 Oct 07:00): close 81,343.50
+    +4 (29 Oct 07:00): close 77,991.89
+    +5 (30 Oct 07:00): close 77,368.77
+    +6 (31 Oct 07:00): close 77,582.02
+
+Jumlah CHoCH bearish di seluruh data: 1
+
+=== KUIS PUTARAN 3 (pengganti — lihat catatan Space di bawah) ===
+Soal (dari materi L19): BTC D1, uptrend HL 80.684,36 (18 Okt) -> HH 84.898,00
+(21 Okt). CHoCH 25 Okt close 80.154,09. Retest 26 Okt ditolak (high 80.844,70,
+close 80.150,56), TAPI 27-28 Okt close kembali di atas HL (80.909,77 /
+81.343,50). Apakah CHoCH-nya batal?
+Penalaran: CHoCH = penutupan di bawah HL — itu sudah terjadi 25 Okt, tidak bisa
+dibatalkan retroaktif. Tapi materi menekankan CHoCH BUKAN berarti tren langsung
+berbalik total; ia hanya peringatan dini. Close 27-28 Okt di atas HL menunjukkan
+CHoCH sempat DIRAGUKAN — penjual belum menguasai pasar. Konfirmasi akhir baru
+datang 29-30 Okt: LH 81.971,00 (29 Okt) lalu LL 76.325,98 (30 Okt), close
+77.991,89 / 77.368,77. Jawaban: CHoCH tidak batal, tapi belum terkonfirmasi
+sampai LH+LL terbentuk; trader yang entry short hanya dari CHoCH 25 Okt akan
+terguncang oleh reclaim 27-28 Okt. Pelajaran: tunggu LH+LL atau retest yang
+benar-benar ditolak sebelum mengubah bias.
+Catatan jujur: D1 hanya punya 1 CHoCH bearish dalam 120 candle — contoh ini
+dipilih karena bersih, bukan karena CHoCH sering terjadi di D1.
+
+=== KESIMPULAN PUTARAN 3 (BTC/USDT D1) ===
+- Uptrend HL 80.684,36 -> HH 84.898,00; CHoCH 25 Okt 07:00 close 80.154,09;
+  retest pertama 26 Okt ditolak; reclaim singkat 27-28 Okt; konfirmasi
+  LH 81.971,00 + LL 76.325,98 pada 29-30 Okt. Harga terakhir 58.316,61, jauh di
+  bawah EMA20 D1 68.401,79 — reversal D1 berlanjut berminggu-minggu.
+- Paper only. Semua angka dari review3_choch.py atas data/btcusdt_1d.json.

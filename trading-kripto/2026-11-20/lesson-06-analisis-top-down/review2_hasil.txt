@@ -1,0 +1,101 @@
+========================================================================
+PUTARAN 2 — LESSON 06: ANALISIS TOP-DOWN (reviewId 1)
+Space Trading Kripto | Day-1 | 2026-11-20 | PAPER SAJA (tanpa uang asli)
+Waktu pengerjaan (WIB): 2026-11-20 19:50:44 s.d. 19:50:50
+========================================================================
+
+SUMBER DATA (nyata, dicatat jujur):
+  - SOL/USDT H4 (250 candle) : https://data-api.binance.vision/api/v3/klines
+  - SOL/USDT H1 (120 candle) : https://data-api.binance.vision/api/v3/klines
+  - SOL/USDT M5 (1000 candle) : https://data-api.binance.vision/api/v3/klines
+    (api.binance.com mengembalikan HTTP 451 dari lokasi ini,
+     dipakai mirror resmi data-api.binance.vision)
+  - Ticker SOL/USDT : https://data-api.binance.vision/api/v3/ticker/price
+  - Kurs USD/IDR : api.exchangerate-api.com — 1 USD = Rp18,262.03 (2026-11-20)
+  - Harga SOL/USDT saat ini: $71.22 (setara Rp1,300,622)
+  - H4 berjalan: O $71.79 / H $71.83 / L $70.87 / C $71.22
+
+------------------------------------------------------------------------
+1) H4 — BIAS
+------------------------------------------------------------------------
+  4 swing high H4 terakhir: $73.28, $72.92, $75.78, $75.65
+  4 swing low  H4 terakhir: $67.41, $69.93, $71.07, $72.22
+  Struktur: Campuran: swing LOW naik berurutan (HL: $67.41, $69.93, $71.07, $72.22) TAPI swing HIGH tidak berurutan ($73.28, $72.92, $75.78, $75.65) — kompresi | Harga menembus ke bawah swing low terakhir $72.22 (low candle H4 berjalan $70.87) = LL pertama; didukung harga di bawah EMA 50 & EMA 200
+  EMA 50  (H4): $75.58  -> harga DI BAWAH EMA 50
+  EMA 200 (H4): $88.01  -> harga DI BAWAH EMA 200
+  EMA 50 di bawah EMA 200 (death-cross zone)
+  BIAS H4: BEARISH (SHORT) — lean, keyakinan sedang
+  LEVEL PEMBATAL BIAS: $75.65 (swing high H4 terakhir) — close H4 di atas level ini membatalkan bias bearish
+
+------------------------------------------------------------------------
+2) H1 — 3 ZONA SUPPLY/DEMAND / S/R
+------------------------------------------------------------------------
+  Z1: RESISTANCE / SUPPLY  $75.40 - $75.78 (tengah $75.59)
+         terbentuk 18 Nov 06:00 WIB — swing high H1 tertinggi (72 jam terakhir)  [SEARAH bias H4]
+  Z2: SUPPORT / DEMAND  $71.07 - $71.43 (tengah $71.25)
+         terbentuk 17 Nov 22:00 WIB — swing low H1 terendah (72 jam terakhir)  [MELAWAN bias H4]
+  Z3: RESISTANCE (ex-support / FLIP)  $71.59 - $71.95 (tengah $71.77)
+         terbentuk 20 Nov 09:00 WIB — swing H1 paling baru — support yang SUDAH DITEMBUS ke bawah, kini resistance  [SEARAH bias H4]
+  Harga saat ini $71.22 berada DI DALAM zona Z2 (SUPPORT / DEMAND $71.07-$71.43) — sedang menguji zona itu
+
+------------------------------------------------------------------------
+3) M5 — PENDEKATAN KE ZONA SEARAH BIAS H4
+------------------------------------------------------------------------
+  Zona acuan: Z3 (RESISTANCE (ex-support / FLIP)) $71.59 - $71.95
+  Pendekatan 1 (Z3, 20 Nov 09:10 WIB): low $71.62 / high $72.02 / close $72.00
+     Reaksi: TEMBUS (breakout: close bertahan di atas zona)
+  Pendekatan 2 (Z3, 20 Nov 17:20 WIB): low $71.84 / high $72.06 / close $72.06
+     Reaksi: TEMBUS (breakout: close bertahan di atas zona)
+  Pendekatan 3 (Z3, 20 Nov 18:40 WIB): low $71.90 / high $72.09 / close $71.92
+     Reaksi: REJECTION (zona menahan: tidak ada close di atas zona, harga terpantul)
+
+  Pendekatan ke zona LAWAN bias (dicatat untuk kesimpulan penolakan):
+  Lawan 1 (Z2, 17 Nov 22:45 WIB): REJECTION (zona menahan: tidak ada close di bawah zona, harga memantul)
+
+------------------------------------------------------------------------
+4) RENCANA PAPER TRADE (searah bias H4, risiko simulasi 0,5%)
+------------------------------------------------------------------------
+  Arah          : SHORT (searah bias H4: BEARISH (SHORT) — lean, keyakinan sedang)
+  Entry         : $71.52 (limit di tepi zona Z3)
+  Stop Loss     : $72.16 (di luar zona + buffer 0,3%)
+  Target        : $70.23
+  Jarak SL      : $0.65 | Jarak target: $1.29
+  Risk:Reward   : 1 : 2.0 (>= 1:2 TERPENUHI)
+  Akun paper    : Rp12,000,000 | risiko 0,5% = Rp60,000 = $3.29
+  Ukuran posisi : $3.29 / $0.65 = 5.0908 SOL
+  Nilai posisi  : 5.0908 x $71.52 = $364.08
+  Rugi jika SL kena : $3.29 (0,5% akun) | Untung jika target kena: $6.57 (1,0% akun)
+  CATATAN: target $70.23 berada di seberang zona Z2 (SUPPORT / DEMAND $71.07-$71.43) — rencana ini butuh zona itu ditembus. Bila Z2 menahan, trade kemungkinan gagal atau perlu manajemen (bukan alasan memindah SL).
+  Syarat eksekusi: entry HANYA bila M5 menunjukkan rejection di zona (sumbu atas + close kembali di bawah $71.59). Zona ini sudah ditembus ke atas 2x hari ini (20 Nov 09:10, 20 Nov 17:20 WIB, lihat bag. 3) — zona tidak murni, jadi tidak ada entry buta; bila harga tembus ke atas $71.95 dan bertahan, rencana batal.
+  Status: PAPER SAJA — order TIDAK dikirim ke exchange mana pun.
+
+------------------------------------------------------------------------
+KESIMPULAN
+------------------------------------------------------------------------
+  Setup LTF yang DITOLAK: pendekatan M5 ke zona Z2 (zona melawan bias H4). Reaksi terakhir di sana: REJECTION (zona menahan: tidak ada close di bawah zona, harga memantul).
+  Sekalipun reaksinya terlihat 'bersih', setup melawan bias H4 ditolak
+  karena trading melawan tren H4 berarti melawan arah dominan — probabilitas
+  dan RR-nya kalah dibanding setup searah, dan satu rejection di M5 tidak
+  membatalkan struktur H4.
+  Rencana DIBATALKAN dan menunggu bila: close H4 di atas $75.65 (level pembatal bias), atau M5 merebut kembali (reclaim) zona Z3 ke atas dengan candle besar lalu membentuk HH/HL, atau harga tidak pernah kembali menguji zona entry (tidak ada entry = tidak ada trade).
+  Selama pembatalan belum terjadi, rencana tetap berlaku sebagai limit order paper;
+  tidak memaksakan entry di tengah jalan (chasing) hanya karena takut ketinggalan.
+
+------------------------------------------------------------------------
+KUIS PUTARAN 2 — SOAL HIPOTETIS (terpisah dari data nyata di atas)
+------------------------------------------------------------------------
+  Soal : SOL H4 HH/HL di atas EMA 200 (bullish), H1 zona demand searah,
+         tapi M5 menembus zona demand dengan candle besar dan mulai LH/LL.
+         Langkah tepat?
+  Jawab: BATALKAN rencana long, tunggu konfirmasi baru di H1/M5,
+         jangan memaksakan entry.
+  JAWABAN: opsi indeks 2
+  Alasan: penembusan M5 + LH/LL berarti konfirmasi LTF gagal — premis entry
+  (demand menahan) sudah tidak berlaku. Bias H4 boleh tetap bullish, tapi
+  tanpa pemicu LTF yang valid tidak ada trade; menunggu konfirmasi baru
+  (mis. demand baru / reclaim zona) lebih murah daripada memaksakan entry
+  melawan bukti terbaru.
+
+========================================================================
+Selesai. Paper saja — tidak ada uang asli, tidak ada order nyata.
+========================================================================

@@ -1,0 +1,125 @@
+========================================================================
+PUTARAN 3 (reviewId 10) — L4 INDIKATOR & VOLUME — SOL/USDT H1
+Paper trading/analisis saja, tanpa uang asli. Data: Binance public
+REST API https://data-api.binance.vision/api/v3/klines (mirror resmi).
+Candle berjalan: 20 Nov 19:00 WIB, harga terakhir 71.40 USDT
+Indikator dihitung dari data mentah: SMA 100, MACD 12-26-9,
+Bollinger Bands (20,2), Volume vs MA20, Stochastic %K 14.
+========================================================================
+
+--- TAHAP 1 (10 mnt): HARGA SAJA, tanpa indikator ---
+  Struktur H1 (ZigZag 1,5%, 10 swing terakhir; terakhir = candle berjalan):
+  18 Nov 14:00 WIB  SH   75.32  -> LH
+  18 Nov 23:00 WIB  SL   72.22  -> LL
+  19 Nov 00:00 WIB  SH   74.27  -> LH
+  19 Nov 05:00 WIB  SL   72.32  -> HL
+  19 Nov 21:00 WIB  SH   75.65  -> HH
+  20 Nov 00:00 WIB  SL   72.67  -> HL
+  20 Nov 01:00 WIB  SH   74.69  -> LH
+  20 Nov 04:00 WIB  SL   72.10  -> LL
+  20 Nov 08:00 WIB  SH   73.56  -> LH
+  20 Nov 19:00 WIB  SL   70.87  -> LL  <-- candle berjalan (pending)
+  Tren dari struktur saja: RANGING dengan bias TURUN / melemah.
+  Satu HH sempat terbentuk (75,65, 19 Nov 21:00 WIB) dan HL
+  (72,67), tapi keduanya gagal bertahan: high berikutnya LH
+  74,69 -> 73,56 dan low berikutnya LL 72,10 -> 71,59. Harga gagal
+  menembus 75,65 dan terus membuat low lebih rendah.
+  Support terdekat : S1 71,59 (swing low 20 Nov 09:00 WIB),
+                     S2 71,07 (swing low 17 Nov).
+  Resistance terdekat: R1 73,56 (swing high 20 Nov 08:00 WIB),
+                      R2 75,65 (swing high 19 Nov 21:00 WIB).
+  CATATAN LIVE: harga terakhir 71.40 sudah di bawah S1
+  71,59 secara intraday (low candle berjalan 70,87) — S1 sedang
+  diuji/ditembus; butuh konfirmasi CLOSE H1 di bawah 71,59 untuk
+  menyatakan breakdown valid, sesuai pelajaran M6 (volume kecil).
+
+--- TAHAP 2 (15 mnt): SATU INDIKATOR PER FUNGSI — 6 MOMEN ---
+  (1)=arah struktur harga | (2)=harga vs SMA100 + lebar BB |
+  (3)=arah MACD | (4)=volume membesar searah tren?
+
+  M1 — 19 Nov 21:00 WIB — ujung leg naik 72,67 -> 75,65
+    Close 74.95 | SMA100 72.96 (DI ATAS SMA100)
+    BB: 72.52 – 75.76, lebar 4.36% (normal)
+    MACD +0.322 NAIK (+), di atas sinyal (sinyal +0.240)
+    Stochastic %K 74.6 | Volume 150,638 (2.17x MA20 MEMBESAR)
+
+  M2 — 19 Nov 22:00 WIB — candle merah besar, harga jatuh dari 75,65
+    Close 73.57 | SMA100 72.97 (DI ATAS SMA100)
+    BB: 72.59 – 75.73, lebar 4.24% (normal)
+    MACD +0.213 TURUN (-), di bawah sinyal (sinyal +0.235)
+    Stochastic %K 24.6 | Volume 187,339 (2.47x MA20 MEMBESAR)
+
+  M3 — 20 Nov 04:00 WIB — MACD cross negatif, low baru 72,24
+    Close 72.24 | SMA100 73.06 (DI BAWAH SMA100)
+    BB: 72.61 – 75.77, lebar 4.26% (normal)
+    MACD -0.221 TURUN (-), di bawah sinyal (sinyal +0.016)
+    Stochastic %K 3.9 | Volume 126,182 (1.41x MA20 MEMBESAR)
+
+  M4 — 20 Nov 08:00 WIB — breakdown, low baru 71,59
+    Close 72.11 | SMA100 73.11 (DI BAWAH SMA100)
+    BB: 72.07 – 75.80, lebar 5.04% (MELEBAR)
+    MACD -0.367 TURUN (-), di bawah sinyal (sinyal -0.169)
+    Stochastic %K 9.2 | Volume 148,043 (1.53x MA20 MEMBESAR)
+
+  M5 — 20 Nov 09:00 WIB — bounce +1,2% melawan tren
+    Close 72.99 | SMA100 73.11 (DI BAWAH SMA100)
+    BB: 72.01 – 75.64, lebar 4.92% (MELEBAR)
+    MACD -0.361 NAIK (+), di bawah sinyal (sinyal -0.208)
+    Stochastic %K 34.5 | Volume 214,958 (2.04x MA20 MEMBESAR)
+
+  M6 — 20 Nov 18:00 WIB — harga mendekati S1 71,59, volume kecil
+    Close 71.80 | SMA100 73.18 (DI BAWAH SMA100)
+    BB: 71.65 – 74.02, lebar 3.26% (menyempit)
+    MACD -0.450 TURUN (-), di bawah sinyal (sinyal -0.383)
+    Stochastic %K 10.7 | Volume 46,632 (0.46x MA20 kecil)
+
+--- TAHAP 3 (10 mnt): + STOCHASTIC SEMENTARA, LALU DIHAPUS ---
+  Stochastic %K bergerak 3,9 – 93,4 dalam 24 jam terakhir dan
+  berbalik arah tajam: 93,4 (M1) -> 24,6 (M2, 1 jam kemudian)
+  -> 3,9 (M3, oversold) -> 34,5 (M5) -> 10,7 (M6). Setiap
+  belokan Stochastic sudah tercermin di MACD (M2: MACD mulai
+  turun +0,322 -> +0,213; M3: MACD cross negatif; M5: MACD tetap
+  negatif -0,361 meski harga bounce). Stochastic TIDAK memberi
+  informasi baru: ia hanya versi MACD yang lebih cepat/noisy,
+  dengan whipsaw (oversold 3,9 padahal harga masih turun ke 71,59).
+  Keputusan: Stochastic DIHAPUS kembali. MACD dipertahankan.
+
+--- KESIMPULAN ---
+  SALING MENDUKUNG (harga + indikator searah): M1 — harga naik ke
+  75,65 dengan MACD +0,322 naik, Stochastic 74,6, volume 2,17x MA20
+  dan harga di atas SMA100: tren naik jangka pendek terkonfirmasi;
+  M3/M4 — harga breakdown ke low baru 72,24 lalu 71,59 dengan MACD
+  negatif dan membesar (-0,221 -> -0,367), harga di bawah SMA100
+  73,11, BB melebar ke 5,04% (volatilitas naik saat breakdown) dan
+  volume 1,4–1,5x MA20: tren turun terkonfirmasi volume.
+  BERTENTANGAN (harga vs indikator): M2 — harga jatuh 74,95 -> 73,57
+  dalam 1 jam dengan volume 2,47x MA20, padahal MACD masih positif
+  (+0,213): MACD lagging, harga lebih dulu. Prioritas: HARGA —
+  candle merah bervolume besar itu sinyal penolakan di 75,65, bukan
+  MACD yang masih hijau. M5 — harga bounce +1,2% ke 72,99 dengan
+  volume TERBESAR (2,04x MA20) tapi MACD tetap negatif (-0,361) dan
+  harga di bawah SMA100: bounce melawan tren, bukan reversal;
+  prioritas: STRUKTUR (masih LH/LL) + SMA100 di atas harga. M6 —
+  harga turun ke 71,80 (mendekati S1) tapi volume hanya 0,46x MA20:
+  turun tanpa volume = momentum jual melemah; waspada false
+  breakdown, jangan kejar short di S1 tanpa konfirmasi.
+  PALING MEMBANTU: struktur harga + SMA 100 — keduanya konsisten
+  menunjukkan harga di bawah tren (SMA100 ~73,18, harga 71.40) dan
+  LH/LL berurutan; Bollinger membantu membaca volatilitas (melebar
+  saat breakdown M4, menyempit ke 3,26% di M6 = kompresi). MACD
+  berguna sebagai konfirmasi momentum, tapi lagging (M2). Volume
+  berguna membedakan breakdown valid (M4, volume besar) vs lemah
+  (M6, volume kecil).
+  REDUNDAN / DIBUANG: Stochastic — menduplikasi MACD dengan noise
+  lebih besar (whipsaw 93,4 -> 24,6 -> 3,9 dalam 7 jam) tanpa satu
+  pun sinyal baru. Setup final: struktur harga + SMA 100 + MACD +
+  Bollinger Bands + Volume. Stochastic dihapus.
+
+--- KUIS PUTARAN 3 (reviewId 10) ---
+  Soal: ETH/USDT H1, HH dan HL jelas, tapi RSI(14) sudah 82 dan
+  MACD mulai melemah. Prinsip 'harga dulu baru indikator', langkah
+  paling tepat untuk trader pemula?
+  JAWABAN: indeks 0 — "Menunggu harga menunjukkan tanda pelemahan,
+  misalnya lower high atau penembusan support, sebelum
+  mempertimbangkan keluar — karena harga adalah sumber utama dan
+  RSI tinggi saja bukan sinyal jual otomatis."

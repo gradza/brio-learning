@@ -1,0 +1,58 @@
+L7 PUTARAN 2 — PEMILIHAN BOT (reviewId 8) | Trading Kripto, Day-1, 2026-11-20
+Paper/testnet saja. Tanpa uang asli, tanpa API key live.
+CATATAN JUJUR: CCXT TIDAK tersedia di env ini (ModuleNotFoundError, terverifikasi).
+Data diambil lewat padanan REST publik Binance (data-api.binance.vision, tanpa
+key) di review2_gen_pemilihan_bot.py — format klines sama dengan CCXT fetch_ohlcv.
+
+1) SIMULASI PEMILIHAN BOT — TIGA PROFIL
+(1) Market-maker BTC/USDT, banyak order kecil -> HUMMINGBOT.
+    Alasan: dirancang khusus untuk market-making (strategi pure market making /
+    Avellaneda bawaan) dengan konektor exchange terpusat siap pakai, jadi tidak
+    perlu membangun konektor/logika dari nol.
+    Keterbatasan: butuh setup dan pemantauan aktif; inventory risk besar saat
+    harga trending kuat satu arah (sisi bid/ask menumpuk).
+(2) Swing trader trend-following, butuh backtest cepat + dry-run -> FREQTRADE.
+    Alasan: backtest, dry-run, dan live dalam satu alat berbasis strategi Python,
+    dengan unduhan data historis dan hyperopt bawaan.
+    Keterbatasan: hasil backtest rawan overfitting dan belum termasuk slippage /
+    biaya nyata; kustomisasi di luar pola strateginya butuh coding sendiri.
+(3) Peneliti, uji ide strategi baru dengan data historis di Python -> JESSE.
+    Alasan: framework backtesting Python yang memang dibuat untuk riset strategi
+    (indikator, optimasi, dan pengujian ide baru dengan data historis).
+    Keterbatasan: butuh menyiapkan data dan lingkungan sendiri, ekosistem dan
+    komunitas lebih kecil daripada Freqtrade; backtest tetap wajib divalidasi
+    out-of-sample sebelum dipercaya.
+    Tidak dipilih: OctoBot (bot serba-bisa ber-UI, tapi kurang spesifik untuk
+    ketiga kebutuhan di atas) dan CCXT (library konektor/data, bukan mesin
+    backtest — dipakai di bawah hanya sebagai sumber data).
+
+2) DATA NYATA — ETH/USDT 1H, 20 CANDLE (REST publik Binance, tanpa key)
+   Periode: 2026-11-20 00:00 s/d 19:00 WIB. Candle pertama open 1768,27 /
+   close 1771,28. Candle terakhir open 1749,01 / close 1739,75.
+   - Perubahan harga close-ke-close: -1,78%  (open pertama -> close terakhir: -1,61%)
+   - Tertinggi 1791,57 | Terendah 1717,82 | Rentang 73,75 USDT (= 4,12% dari tertinggi)
+   - Volume total 286.351,70 ETH; rata-rata 14.317,59 ETH/candle.
+   - Arah: mayoritas candle melemah, lower high-lower low (puncak 1791,57 di 01:00 WIB).
+   Cukup untuk menguji profil (2)? TIDAK CUKUP sendirian. 20 jam data hanya
+   menangkap satu rezim pasar (melemah), tanpa tren naik/sideways, tanpa biaya,
+   slippage, dan likuiditas order book. Data ini hanya layak sebagai smoke test:
+   memastikan pipeline data jalan dan logika strategi tidak error. Backtest yang
+   bisa dipercaya butuh data berbulan-bulan, multi-rezim, plus biaya dan validasi
+   out-of-sample.
+
+3) RENCANA DRY-RUN PERTAMA
+   - Alat: Freqtrade mode dry-run. Modal virtual Rp5.000.000.
+   - Risiko simulasi maksimal 1% per trade = Rp50.000.
+   - Aturan sizing: ukuran posisi = Rp50.000 / jarak entry-ke-SL (rupiah per koin);
+     tidak ada trade tanpa SL tertulis sebelum entry; satu strategi trend-following,
+     satu pair dulu (BTC/USDT); semua trade dicatat di jurnal (entry/SL/TP/alasan).
+   - Evaluasi setelah minimal 20 trade paper atau 2 minggu, baru putuskan lanjut.
+   Risiko nyata jika dry-run dilewati: strategi yang belum teruji (bug logika,
+   sizing salah, overfit backtest) langsung menghantam modal nyata; emosi dan
+   eksekusi live (slippage, order gagal, API key bocor) belum pernah dilatih —
+   kerugian nyata terjadi sebelum strategi terbukti bekerja.
+
+KUIS PUTARAN 2 — Jawaban benar: indeks 0 — "Hummingbot (dirancang khusus
+untuk market-making)". Trader pemula yang ingin market-making di exchange
+terpusat tanpa membangun konektor/logika dari nol paling tepat memakai
+Hummingbot.

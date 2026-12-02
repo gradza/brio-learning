@@ -1,0 +1,51 @@
+# Pelajaran 7 — Putaran 2: Hasil uji endpoint 24 jam + order book
+Space: Trading Kripto · 2026-11-20 · ~19:46 WIB (12:46 UTC)
+File uji: review2_endpoint.py (endpoint: /ticker/24hr dan /depth,
+via data-api.binance.vision — api.binance.com mengembalikan HTTP 451
+dari environment ini, sama seperti putaran 1).
+
+## BTC/USDT — statistik 24 jam
+- lastPrice    : 61.630,10 USDT
+- priceChange  : −2.221,48 USDT (−3,479%)
+- high / low   : 64.080,00 / 61.230,00
+- volume       : 23.355,30 BTC (quoteVolume 1.453.521.022,18 USDT)
+- weightedAvg  : 62.235,18 USDT | jumlah trade: 3.829.839
+- Order book (5 level): best bid 61.647,60 | best ask 61.647,61 |
+  spread 0,01 USDT (0,0000%) — pasar sangat likuid.
+- Total bid qty 5 level: 6,6719 BTC | total ask qty 5 level: 0,0486 BTC
+  (snapshot sesaat saat fetch; bukan sinyal — angka order book berubah
+  tiap milidetik dan tidak boleh dibaca sebagai sentimen).
+
+## ETH/USDT — statistik 24 jam
+- lastPrice    : 1.741,75 USDT
+- priceChange  : −56,93 USDT (−3,165%)
+- high / low   : 1.817,57 / 1.717,82
+- volume       : 358.635,88 ETH (quoteVolume 630.614.100,70 USDT)
+- weightedAvg  : 1.758,37 USDT | jumlah trade: 2.450.896
+- Order book (5 level): best bid 1.741,47 | best ask 1.741,48 |
+  spread 0,01 USDT (0,0006%) — sangat likuid.
+- Total bid qty 5 level: 0,9868 ETH | total ask qty 5 level: 226,1824 ETH
+  (snapshot sesaat; sama seperti BTC, bukan sinyal).
+
+## Yang dipelajari dari putaran 2
+1. Endpoint /ticker/24hr memberi konteks yang tidak ada di /ticker/price:
+   bukan hanya harga sekarang, tapi ke mana harga bergerak dalam 24 jam
+   (−3,5% BTC, −3,2% ETH) dan berapa volume yang menggerakkan harga itu
+   (1,45 miliar USDT di BTC saja). Ini data yang sama yang dipakai
+   CCXT.fetch_ticker lengkap dan fetch_ohlcv — bedanya CCXT membungkusnya
+   dalam format seragam antar-exchange.
+2. Spread 0,01 di BTC dan ETH menunjukkan biaya spread hampir nol di
+   pair besar — jadi dalam backtest, fee exchange dan slippage jauh lebih
+   penting daripada spread.
+3. Volume 24 jam BTC 1,45 miliar USDT vs ETH 631 juta USDT: likuiditas
+   BTC ~2,3× ETH — relevan kalau bot harus keluar-masuk posisi besar.
+4. Angka order book 5 level TIDAK saya pakai sebagai sinyal apa pun:
+   itu snapshot satu milidetik dan bisa berubah total sebelum order
+   sempat dikirim. Membaca "bid lebih besar = harga mau naik" dari satu
+   snapshot adalah kesalahan pemula.
+
+## Kuis putaran 2
+Kuis BARU putaran 2 dibuat oleh generateReviewRound di Space (saya tidak
+bisa memanggil aksi Space dari subagent ini — lihat laporan akhir).
+Latihan di atas dikerjakan sesuai pola variasi yang diminta tugas
+(endpoint + sudut backtesting yang berbeda dari putaran 1).

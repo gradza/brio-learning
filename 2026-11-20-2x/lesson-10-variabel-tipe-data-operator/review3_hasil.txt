@@ -1,0 +1,7 @@
+Nama pelanggan: Jumlah buku: Harga satuan buku: Member? (ya/tidak): --- Struk: Alya ---
+Subtotal: Rp300,000
+Diskon: 25% = Rp75,000
+Ongkir: Rp0
+Total bayar: Rp225,000
+Kategori: Reguler
+Tipe data: jumlah_buku=int, harga_satuan=float, is_member=bool

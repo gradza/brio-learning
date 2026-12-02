@@ -1,0 +1,39 @@
+==============================================================================
+PELAJARAN 6 — PUTARAN 3 (reviewId 14) | ANALISIS TOP-DOWN TERBALIK SOL/USDT
+Space Trading Kripto | Day-1 | 2026-11-20 | PAPER SAJA (tanpa uang asli)
+Harga SOL/USDT saat fetch: $71.12 (close H4 terakhir 2026-11-20 12:00 UTC)
+Sumber: Binance public REST data-api.binance.vision, tanpa API key.
+==============================================================================
+
+=== (1) HTF H4 — BIAS ===
+Swing high H4 terakhir: $73.28 (2026-11-15 12:00 UTC), $72.92 (2026-11-16 12:00 UTC), $75.78 (2026-11-17 20:00 UTC), $75.65 (2026-11-19 12:00 UTC)
+Swing low H4 terakhir:  $67.41 (2026-11-15 00:00 UTC), $69.93 (2026-11-16 12:00 UTC), $71.07 (2026-11-17 12:00 UTC), $72.22 (2026-11-18 16:00 UTC)
+Struktur swing: campuran / choppy (tidak ada HH/HL atau LH/LL yang bersih). EMA 50 H4 $75.57 | EMA 200 H4 $87.40 | harga $71.12 DI BAWAH EMA 50 dan DI BAWAH EMA 200.
+BIAS (satu kalimat): BEARISH — harga di bawah EMA 50 dan EMA 200; struktur swing campuran / choppy (tidak ada HH/HL atau LH/LL yang bersih) tidak mengonfirmasi dengan bersih, jadi EMA yang menjadi penentu.
+Pembatalan bias: close H4 di atas EMA 50 ($75.57) dan membentuk HH baru di atas swing high terakhir ($75.65) — sampai itu terjadi, hanya setup SHORT searah bias yang boleh diambil.
+
+=== (2) MTF H1 — 3 ZONA (supply/demand), hanya yang searah bias boleh dipakai ===
+SUPPLY $73.56-$74.27 (pusat $73.56, 2026-11-20 01:00 UTC) -> BOLEH DIPAKAI (searah bias BEARISH)
+SUPPLY $73.98-$74.69 (pusat $73.98, 2026-11-18 23:00 UTC) -> BOLEH DIPAKAI (searah bias BEARISH)
+DEMAND $70.36-$71.07 (pusat $71.07, 2026-11-17 15:00 UTC) -> DICORET (melawan bias BEARISH)
+
+=== (3) LTF M5 — 3x harga mendekati zona searah bias ===
+Zona yang diamati: SUPPLY $73.98-$74.69 (13 kelompok pendekatan dalam 1000 candle M5 terakhir — terbanyak di antara zona searah bias).
+Momen 1 (2026-11-19 08:10 UTC): harga masuk zona SUPPLY $73.98-$74.69; close grup $74.83 -> PENEMBUSAN (close keluar zona, melawan arah pantulan). 10 candle setelahnya: close $75.17 (+0.45%) — tidak melanjutkan searah bias.
+Momen 2 (2026-11-19 15:15 UTC): harga masuk zona SUPPLY $73.98-$74.69; close grup $73.85 -> KONFIRMASI REJECTION (close kembali searah bias setelah menyentuh zona). 10 candle setelahnya: close $73.61 (-0.32%) — bergerak searah bias.
+Momen 3 (2026-11-19 16:40 UTC): harga masuk zona SUPPLY $73.98-$74.69; close grup $73.82 -> KONFIRMASI REJECTION (close kembali searah bias setelah menyentuh zona). 10 candle setelahnya: close $73.32 (-0.68%) — bergerak searah bias.
+
+=== (4) RENCANA PAPER TRADE LENGKAP (dari momen terbaik) ===
+Arah: SHORT (searah bias H4 BEARISH) | Trigger entry M5: rejection di zona SUPPLY $73.98-$74.69 — candle M5 close kembali ke bawah setelah menyentuh zona (bukan wick saja).
+Entry: $74.69 | Stop-loss: $75.44 (di luar zona H1 + buffer 1%) | Target: $73.20 (R:R 1:2.0, minimal 1:2 terpenuhi).
+Ukuran posisi: modal paper Rp10.000.000, risiko 0,5% = Rp50,000 (= $2.74 pada kurs Rp18,262.03/USD, sumber: api.exchangerate-api.com); jarak SL $0.75/SOL -> 3.666 SOL (notional ~$273.79).
+  Jika SL tersentuh: rugi Rp50.000 (0,5% akun). Jika TP tersentuh: cuan ~Rp100.000 (1,0%).
+
+=== (5) KESIMPULAN (setengah halaman) ===
+Saya MENUNGGU di zona SUPPLY $73.98-$74.69 — zona searah bias H4 BEARISH yang paling sering diuji di M5. Saya tidak entry sekarang karena harga ($71.12) belum berada di zona itu, dan entry di tengah jalan melawan bias adalah cara tercepat kehilangan uang. Rencana batal bila: (a) close H4 berbalik di atas EMA 50 ($75.57) dan membentuk HH baru (bias berubah), (b) harga close menembus zona dan bertahan di luarnya, atau (c) dua retest berturut-turut gagal memberi konfirmasi M5. Satu setup LTF yang saya TOLAK: sinyal long M5 yang muncul saat harga memantul dari zona demand H1 — meski M5 terlihat bullish, zona demand itu melawan bias H4 bearish, jadi long di sana sama dengan melawan tren besar demi sinyal kecil. Disiplin di sini bukan soal berani entry, tapi soal berani menunggu zona yang benar.
+
+=== KUIS PUTARAN 3 (reviewId 14) ===
+Soal: ETH D1 LH/LL di bawah EMA 200 (bearish), H1 zona supply di atas harga, tapi M5 muncul bullish engulfing yang kuat.
+Jawaban: indeks 1 — menunggu short di zona supply H1 saat M5 memberi konfirmasi pelemahan, dan menolak long yang melawan bias. (Bukan long di M5, bukan long ukuran besar, bukan mengabaikan D1/H1.)
+==============================================================================
+Selesai. Paper saja — tidak ada uang asli, tidak ada order nyata.

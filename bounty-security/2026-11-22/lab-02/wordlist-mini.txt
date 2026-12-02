@@ -1,0 +1,19 @@
+# Wordlist kecil lab Lesson 02 — 16 kata umum (sama dengan bawaan script)
+# Sumber konsep: HackTricks "53 - DNS" + SecLists/Discovery/DNS.
+# Satu kata per baris. HANYA untuk domain contoh/publik di lab ini.
+www
+mail
+api
+dev
+staging
+test
+blog
+shop
+support
+admin
+ftp
+m
+products
+ns1
+ns2
+vpn

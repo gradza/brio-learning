@@ -1,0 +1,90 @@
+==============================================================================
+L1 PUTARAN 3 (reviewId 11) — ANATOMI CANDLE: ANALISIS MULTI-TIMEFRAME
+Pasangan: ETH/USDT | Timeframe utama: H4 | Verifikasi: H1
+Sumber data: Binance public REST API (data-api.binance.vision/api/v3/klines)
+Waktu pengambilan data (server Binance): 2026-11-20 12:52:30 UTC = 2026-11-20 19:52:30 WIB
+Mode: DEMO/CHART SAJA — tanpa trade uang asli, tanpa API key live.
+Candle H4 yang masih berjalan saat pengambilan data TIDAK dipakai.
+==============================================================================
+
+(1) TABEL 12 CANDLE H4 TERAKHIR YANG SUDAH TUTUP
+------------------------------------------------------------------------------
+No  Buka (UTC)            Open      High       Low     Close    Body  UpWick  LoWick   Range  Body%  Klasifikasi
+ 1  2026-11-18 12:00 UTC   1801.22   1805.89   1756.00   1768.59   32.63    4.67   12.59   49.89  65.4%  BODY DOMINAN (Turun (bearish))
+ 2  2026-11-18 16:00 UTC   1768.59   1787.42   1732.83   1756.02   12.57   18.83   23.19   54.59  23.0%  WICK DOMINAN (Turun (bearish))
+ 3  2026-11-18 20:00 UTC   1756.01   1784.00   1748.51   1777.19   21.18    6.81    7.50   35.49  59.7%  SEIMBANG (Naik (bullish))
+ 4  2026-11-19 00:00 UTC   1777.19   1794.46   1764.11   1793.88   16.69    0.58   13.08   30.35  55.0%  SEIMBANG (Naik (bullish))
+ 5  2026-11-19 04:00 UTC   1793.88   1811.44   1793.88   1804.28   10.40    7.16    0.00   17.56  59.2%  SEIMBANG (Naik (bullish))
+ 6  2026-11-19 08:00 UTC   1804.28   1813.59   1798.00   1807.34    3.06    6.25    6.28   15.59  19.6%  WICK DOMINAN (Naik (bullish))
+ 7  2026-11-19 12:00 UTC   1807.34   1817.57   1768.23   1781.89   25.45   10.23   13.66   49.34  51.6%  SEIMBANG (Turun (bearish))
+ 8  2026-11-19 16:00 UTC   1781.88   1791.57   1750.63   1770.82   11.06    9.69   20.19   40.94  27.0%  WICK DOMINAN (Turun (bearish))
+ 9  2026-11-19 20:00 UTC   1770.82   1770.82   1736.28   1757.32   13.50    0.00   21.04   34.54  39.1%  SEIMBANG (Turun (bearish))
+10  2026-11-20 00:00 UTC   1757.31   1770.55   1723.52   1746.17   11.14   13.24   22.65   47.03  23.7%  WICK DOMINAN (Turun (bearish))
+11  2026-11-20 04:00 UTC   1746.18   1755.14   1717.82   1752.78    6.60    2.36   28.36   37.32  17.7%  WICK DOMINAN (Naik (bullish))
+12  2026-11-20 08:00 UTC   1752.77   1763.33   1743.10   1749.02    3.75   10.56    5.92   20.23  18.5%  WICK DOMINAN (Turun (bearish))
+
+    Rumus: Body = |Close-Open| | Range = High-Low | Upper wick = High-max(O,C)
+           Lower wick = min(O,C)-Low | Body% = Body / Range x 100%
+
+(2) CANDLE H4 PALING MENARIK + PEMBUKTIAN DENGAN 4 CANDLE H1
+------------------------------------------------------------------------------
+    Dipilih candle H4 #11: buka 2026-11-20 04:00 UTC (2026-11-20 11:00 WIB), tutup 2026-11-20 07:59 UTC.
+    Alasan dipilih: lower wick TERPANJANG dari 12 candle (28.36 USDT) dengan body hanya 17.7% dari range — candle penolakan bawah yang ekstrem.
+    H4: O=1746.18  H=1755.14  L=1717.82  C=1752.78  Body=6.60  UpWick=2.36  LoWick=28.36  Range=37.32
+
+    4 candle H1 pembentuknya (periode yang sama, 04:00-08:00 UTC 20 Nov 2026):
+    Jam (UTC)             Open      High       Low     Close
+    2026-11-20 04:00 UTC   1746.18   1746.42   1717.82   1727.31  (Turun (bearish))
+    2026-11-20 05:00 UTC   1727.31   1743.21   1720.26   1741.54  (Naik (bullish))
+    2026-11-20 06:00 UTC   1741.50   1750.89   1738.01   1750.06  (Naik (bullish))
+    2026-11-20 07:00 UTC   1750.06   1755.14   1739.17   1752.78  (Naik (bullish))
+
+    PEMBUKTIAN (perbandingan H4 vs agregat 4 candle H1):
+    High tertinggi 4xH1 = 1755.14  vs  High H4 = 1755.14  -> SAMA (TERBUKTI)
+    Low terendah  4xH1 = 1717.82  vs  Low  H4 = 1717.82  -> SAMA (TERBUKTI)
+    Open H1 pertama   = 1746.18  vs  Open H4 = 1746.18  -> SAMA (TERBUKTI)
+    Close H1 terakhir = 1752.78  vs  Close H4 = 1752.78  -> SAMA (TERBUKTI)
+    Kesimpulan: satu candle H4 memang persis agregat dari 4 candle H1-nya —
+    High/Low/Close H4 terbukti sama. Timeframe besar hanya 'meringkas' timeframe kecil.
+
+(3) KLASIFIKASI & WICK TERPANJANG
+------------------------------------------------------------------------------
+    Body dominan (body >60% range): candle #1 -> 1 candle
+    Wick dominan (body <30% range): candle #2, #6, #8, #10, #11, #12 -> 6 candle
+    Seimbang (30-60%): candle #3, #4, #5, #7, #9 -> 5 candle
+
+    UPPER WICK TERPANJANG: candle #2 — 2026-11-18 16:00 UTC (2026-11-18 23:00 WIB)
+      O=1768.59 H=1787.42 L=1732.83 C=1756.02 | Upper wick=18.83 | Lower wick=23.19 | Body=12.57 (23.0% dari range 54.59)
+    LOWER WICK TERPANJANG: candle #11 — 2026-11-20 04:00 UTC (2026-11-20 11:00 WIB)
+      O=1746.18 H=1755.14 L=1717.82 C=1752.78 | Upper wick=2.36 | Lower wick=28.36 | Body=6.60 (17.7% dari range 37.32)
+
+    UPPER WICK TERPANJANG — candle #2 (2026-11-18 16:00 UTC, upper wick 18.83 USDT):
+      (a) Pembeli sempat mendominasi dengan mendorong harga hingga $1787.42, tetapi gagal mempertahankannya dan penjual merebut kembali kendali sehingga candle ditutup di $1756.02, jauh di bawah titik tertinggi.
+      (b) Trader pemula tidak boleh langsung entry short hanya karena melihat wick atas ini: satu wick panjang tidak membuktikan tren berbalik — harga bisa saja hanya menguji resistance lalu melanjutkan naik, dan tanpa konfirmasi (misalnya candle berikutnya ditutup di bawah body candle ini) entry short di tengah area yang masih ramai pembeli berisiko tertangkap pullback.
+
+    LOWER WICK TERPANJANG — candle #11 (2026-11-20 04:00 UTC, lower wick 28.36 USDT):
+      (a) Penjual sempat mendominasi dengan menekan harga hingga $1717.82, tetapi gagal mempertahankannya dan pembeli merebut kembali kendali sehingga candle ditutup di $1752.78, jauh di atas titik terendah.
+      (b) Trader pemula tidak boleh langsung entry long hanya karena melihat wick bawah ini: satu lower wick panjang hanya menunjukkan penolakan sesaat di level itu, bukan jaminan support kuat — tanpa konfirmasi (misalnya candle berikutnya ditutup di atas body candle ini atau retest yang tertahan) harga bisa kembali turun dan menembus level tersebut pada percobaan berikutnya.
+
+    KESIMPULAN — kapan body panjang lebih meyakinkan daripada wick panjang:
+    1. Body panjang lebih meyakinkan saat candle ditutup jauh dari titik ekstremnya
+       (misalnya candle #1, body 65,4%): penutupan menunjukkan pihak yang menang
+       benar-benar memegang kendali sampai akhir periode, bukan sekadar sentuhan sesaat.
+    2. Body panjang lebih meyakinkan saat muncul setelah breakout level kunci, karena
+       close yang kuat di luar zona menandakan penerimaan harga baru oleh pasar,
+       sedangkan wick panjang justru menandakan penolakan terhadap level itu.
+    3. Body panjang lebih meyakinkan saat dikonfirmasi candle berikutnya yang searah
+       (follow-through), karena wick panjang tanpa kelanjutan sering kali hanya noise
+       atau liquidity grab, sementara body panjang yang berlanjut membuktikan momentum nyata.
+
+==============================================================================
+KUIS PUTARAN 3 (reviewId 11)
+Soal: candle ETH 1 jam dibuka $3.200, ditutup $3.210, tertinggi $3.280,
+      terendah $3.150. Kesimpulan?
+Hitungan verifikasi: Body = |3210-3200| = $10 | Range = 3280-3150 = $130
+      Upper wick = 3280-3210 = $70 | Lower wick = 3200-3150 = $50
+      Body = 10/130 = 7,7% dari range -> wick dominan, kedua wick panjang.
+JAWABAN: indeks 1
+  "Pasar ragu-ragu (indecision), karena body hanya $10 dari range $130 dan
+   kedua wick panjang."
+==============================================================================

@@ -1,0 +1,24 @@
+== RONDE 1: tiga temuan lab ==
+  Stored XSS (lab L11)
+    CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N
+    -> 8.6 (High) | AV:N (lewat jaringan) PR:N (tanpa akun) UI:A (korban buka halaman) VC/VI/VA:H (sesi korban)
+  BOLA baca profil (lab L13)
+    CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N
+    -> 7.1 (High) | AV:N PR:L (butuh akun user biasa — token valid) UI:N (tanpa interaksi korban) VC:H (data orang lain)
+  IDOR baca pesanan (lab L12)
+    CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N
+    -> 5.3 (Medium) | AV:N PR:L UI:N VC:L (satu pesanan per ID — dampak terbatas per objek)
+  verifikasi codeExample L16: 8.6 High — COCOK
+== RONDE 2: satu temuan, asumsi berbeda ==
+  Analis A (UI:A, PR:N) — korban klik link: 8.6 (High)
+  Analis B (UI:N, PR:N) — XSS tereksekusi otomatis tanpa klik: 9.3 (Critical)
+  Analis C (UI:A, PR:L) — butuh akun penyerang: 8.5 (High)
+  rentang: 8.5–9.3 — triager memilih skenario yang TERBUKTI di lab: stored XSS L11 dieksekusi otomatis saat admin membuka halaman (UI:N) -> skor 9.3; UI:A hanya bila butuh klik.
+== RONDE 3: CVSS vs severity program ==
+  Reflected XSS (butuh klik): 8.5 (High)
+  BFLA promote ke admin (lab L13): 8.7 (High)
+  Self-XSS (korban menempel sendiri): 2.1 (Low)
+  Stored XSS 8.6 (High) di konteks 'data pelanggan + pembayaran' -> Critical (program)
+  Stored XSS 8.6 (High) di konteks 'blog statis tanpa data pengguna' -> Medium (program)
+  Kesimpulan: skor CVSS sama, severity program berbeda — CVSS mengukur keparahan teknis, program menambahkan konteks bisnis.
+== selesai, exit 0 ==

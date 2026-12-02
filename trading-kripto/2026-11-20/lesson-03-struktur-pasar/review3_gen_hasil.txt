@@ -1,0 +1,105 @@
+========================================================================
+PUTARAN 3 (reviewId 9) — L3 STRUKTUR PASAR — ETH/USDT
+Paper trading, tanpa uang asli. Data: Binance public REST API
+https://data-api.binance.vision/api/v3/klines (mirror resmi).
+Candle berjalan: 20 Nov 19:00 WIB, harga terakhir 1742.44 USDT
+  (candle 12:00 UTC masih berjalan; close di atas adalah harga live
+   saat fetch, bukan close final)
+Metode swing: ZigZag deviasi 1,5% (H4) / 1,2% (H1), close konfirmasi.
+========================================================================
+
+--- 1) ETH/USDT H4 — 6 SWING HIGH TERAKHIR (berurutan) ---
+  14 Nov 15:00 WIB  SH   1919.76  -> LH
+  15 Nov 15:00 WIB  SH   1845.18  -> LH
+  16 Nov 03:00 WIB  SH   1842.85  -> LH
+  17 Nov 11:00 WIB  SH   1843.49  -> HH
+  18 Nov 03:00 WIB  SH   1836.00  -> LH
+  19 Nov 19:00 WIB  SH   1817.57  -> LH
+  (pending, belum final) 20 Nov 15:00 WIB  SH   1763.33  -> LH
+
+--- 2) ETH/USDT H4 — 6 SWING LOW TERAKHIR (berurutan) ---
+  15 Nov 07:00 WIB  SL   1711.08  -> LL
+  15 Nov 19:00 WIB  SL   1794.43  -> HL
+  16 Nov 19:00 WIB  SL   1787.11  -> LL
+  17 Nov 19:00 WIB  SL   1751.39  -> LL
+  18 Nov 23:00 WIB  SL   1732.83  -> LL
+  20 Nov 11:00 WIB  SL   1717.82  -> LL
+
+--- 3) TITIK TRANSISI STRUKTUR (INVALIDATION) ---
+  Sejak HH terakhir 2.450,00 (04 Nov 19:00 WIB) semua swing high
+  berikutnya LH dan semua swing low berikutnya LL: downtrend H4.
+  Transisi penegas leg turun saat ini: 15 Nov 07:00 WIB, SL 1.711,08
+  (LL, -8,9% dari low sebelumnya 1.878,00) — menembus area low
+  1.878,00–1.895,95 tempat relief rally 13–14 Nov sempat tertahan.
+  Sejak itu tidak ada lagi HH yang bertahan: high 1.843,49 (17 Nov)
+  hanya HH marjinal +0,03% vs 1.842,85 (praktis double top), lalu
+  LH berurutan 1.836,00 -> 1.817,57 -> 1.763,33 (pending).
+  GARIS INVALIDATION: 1.817,57 (swing high H4 terakhir, 19 Nov
+  19:00 WIB). Close H4 DI ATAS 1.817,57 = HH pertama setelah
+  rangkaian LH/LL -> bias turun batal.
+
+--- 4) PERBANDINGAN ETH/USDT H1 ---
+  H1 (12 swing terakhir; baris terakhir = candle berjalan):
+  17 Nov 22:00 WIB  SL   1751.39  -> LL
+  18 Nov 06:00 WIB  SH   1836.00  -> HH
+  18 Nov 23:00 WIB  SL   1732.83  -> LL
+  19 Nov 00:00 WIB  SH   1787.42  -> LH
+  19 Nov 03:00 WIB  SL   1748.51  -> HL
+  19 Nov 21:00 WIB  SH   1817.57  -> HH
+  20 Nov 00:00 WIB  SL   1750.63  -> HL
+  20 Nov 01:00 WIB  SH   1791.57  -> LH
+  20 Nov 04:00 WIB  SL   1736.28  -> LL
+  20 Nov 08:00 WIB  SH   1770.55  -> LH
+  20 Nov 11:00 WIB  SL   1717.82  -> LL
+  20 Nov 17:00 WIB  SH   1763.33  -> LH  <-- candle berjalan
+  KESIMPULAN: H1 MENGONFIRMASI bias H4. Setelah HH 1.817,57
+  (19 Nov), H1 mencetak LH berurutan (1.791,57 -> 1.770,55 ->
+  1.763,33) dan LL berurutan (1.736,28 -> 1.717,82).
+  Satu-satunya HH di H1, 1.817,57 (19 Nov), adalah bounce
+  counter-trend yang gagal bertahan dan langsung diikuti LL —
+  di skala H4 ia tetap LH. Jadi tidak ada pertentangan: H1
+  hanya menunjukkan noise pantulan di dalam downtrend H4.
+
+--- 5) RENCANA PAPER TRADE (berdasarkan struktur) ---
+  Arah       : SHORT (searah bias turun H4 + H1)
+  Entry      : 1791.57 — retest level LH H1 1.791,57
+                 (ex-support yang menjadi resistance; HANYA jika
+                 harga naik kembali ke sana & tertolak. Harga saat
+                 ini 1742.44 — JANGAN kejar/chase.)
+  Stop-loss  : 1822.00 (di atas garis invalidation 1.817,57 + buffer)
+  Target     : 1717.82 (swing low terakhir 20 Nov 11:00 WIB)
+  Risiko     : 30.43 USDT | Reward: 73.75 USDT
+  Risk:Reward: 1 : 2.42  (>= 1:2, syarat terpenuhi)
+  Batal      : close H4 di atas 1.817,57 -> rencana dibatalkan,
+                 tidak ada entry short lagi dari level ini.
+
+--- 6) KESIMPULAN (dua paragraf) ---
+  Paragraf 1 — Bias tren utama saat ini adalah TURUN di ETH/USDT,
+  baik di H4 maupun H1. Sejak puncak 2.450,00 pada 4 November, harga
+  mencetak rangkaian Lower High dan Lower Low yang konsisten: enam
+  swing high terakhir H4 semuanya LH (kecuali satu HH marjinal
+  +0,03% yang praktis double top), enam swing low terakhir semuanya
+  LL kecuali satu HL kecil, dan harga saat ini 1742.44 berada di
+  bawah swing high terakhir 1.817,57 serta di bawah swing low
+  1.732,83. Pantulan-pantulan intraday di H1, termasuk ke 1.817,57
+  pada 19 November, selalu gagal membentuk higher high yang bertahan
+  dan langsung diikuti lower low baru — ciri klasik downtrend, bukan
+  reversal. Selama harga di bawah 1.817,57, setiap retest ke atas
+  adalah peluang short, bukan sinyal beli.
+  Paragraf 2 — Agar bias turun ini batal, harga harus mencetak close
+  H4 di atas garis invalidation 1.817,57 (swing high 19 November),
+  yang akan menjadi Higher High pertama setelah rangkaian LH/LL,
+  lalu dikonfirmasi dengan Higher Low di atas 1.717,82 — barulah
+  struktur berbalik ke HH/HL dan rencana short di atas gugur.
+  Sebaliknya, selama penembusan itu belum terjadi, penembusan ke
+  bawah 1.717,82 justru memperkuat bias turun dan membuka jalan ke
+  level psikologis 1.700. Karena itu paper trade hanya dieksekusi
+  sebagai short on retest 1.791,57 dengan stop-loss di atas
+  1.817,57; tanpa retest, tanpa trade.
+
+--- KUIS PUTARAN 3 (reviewId 9) ---
+  Soal: harga mencetak puncak baru lebih tinggi, lalu turun tetapi
+  berhenti DI ATAS lembah sebelumnya, kemudian naik dan menembus
+  puncak tersebut. Label lembah saat koreksi + bias?
+  JAWABAN: indeks 2 — "Higher Low (HL) — bias uptrend"
+  (lembah koreksi lebih tinggi dari lembah sebelumnya = HL).

@@ -1,0 +1,79 @@
+{
+  "A": {
+    "headers": {
+      "Date": "Mon, 23 Nov 2026 09:27:28 GMT",
+      "Server": "Apache/2.4.52 (Ubuntu)",
+      "X-Powered-By": "PHP/8.1.2",
+      "Set-Cookie": "PHPSESSID=abc123; path=/",
+      "Content-Length": "64"
+    },
+    "status": 200,
+    "favicon_hash": -1881893429,
+    "favicon_match": "php-app",
+    "favicon_sha256": "a74350248b633e1f",
+    "err404": [
+      404,
+      "<h1>404 Not Found</h1><p>Laravel 10.x - route [GET /tidak-ada] not defined.</p>"
+    ],
+    "err500": [
+      500,
+      "<h1>500 Internal Server Error</h1><pre>PHP Fatal error: Uncaught Exception in /var/www/html/app/Controllers/Home.php:42\nStack trace:\n#0 /var/www/html/vendor/laravel/framework/src/Illuminate/Routing/Ro"
+    ],
+    "wappalyzer_sim": [
+      "Apache",
+      "PHP",
+      "PHP (cookie)",
+      "Laravel (error page)"
+    ]
+  },
+  "B": {
+    "headers": {
+      "Date": "Mon, 23 Nov 2026 09:27:28 GMT",
+      "Server": "nginx/1.18.0",
+      "X-Powered-By": "ASP.NET",
+      "Set-Cookie": "session=py-xyz; path=/",
+      "Content-Length": "64"
+    },
+    "status": 200,
+    "favicon_hash": 968354706,
+    "favicon_match": "python-app",
+    "favicon_sha256": "3aceedf350fa50e8",
+    "err404": [
+      404,
+      "<h1>404 Not Found</h1><p>Flask 3.0 - The requested URL was not found on the server.</p>"
+    ],
+    "err500": [
+      500,
+      "<h1>500 Internal Server Error</h1><pre>Traceback (most recent call last):\n  File \"/srv/app/main.py\", line 17, in index\nValueError: boom</pre>"
+    ],
+    "wappalyzer_sim": [
+      "nginx",
+      "ASP.NET",
+      "Python/Flask? (cookie)",
+      "Flask (error page)",
+      "Python (traceback)"
+    ]
+  },
+  "C": {
+    "headers": {
+      "Date": "Mon, 23 Nov 2026 09:27:28 GMT",
+      "Content-Length": "64"
+    },
+    "status": 200,
+    "favicon_hash": -1054809893,
+    "favicon_match": "generic",
+    "favicon_sha256": "de32c08ed94937f4",
+    "err404": [
+      404,
+      "<h1>Something went wrong</h1>"
+    ],
+    "err500": [
+      500,
+      "<h1>Something went wrong</h1>"
+    ],
+    "wappalyzer_sim": []
+  }
+}
+
+RONDE 2 TERBUKTI: header App B berbohong (nginx/ASP.NET); cookie+favicon+error page = Python/Flask
+RONDE 3 keyakinan: A=PHP/Laravel TINGGI (4 sumber sepakat); B=Python/Flask TINGGI (3 sumber vs 1 header bohong); C=RENDAH (hanya favicon generik + tanpa header — tidak bisa disimpulkan)

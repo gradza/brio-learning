@@ -1,0 +1,46 @@
+=================================================================
+L23 PUTARAN 2 — Backtest Freqtrade ASLI: ETH/USDT H4 (strategi sama)
+Tanggal: 2026-11-21 | Strategi: ContohStrategiEMA (ROI 5%, SL -10%)
+=================================================================
+
+DATA: ETH/USDT 4h, 200 candle, 2026-10-18 20:00 s.d. 2026-11-21 00:00 UTC
+  (klines publik Binance, data/ethusdt_4h.json ->
+   freqtrade/user_data/data/binance/ETH_USDT-4h.json)
+  Stake 100 USDT/trade, saldo awal 1000 USDT, fee 0.1%, max 1 open trade.
+  Perintah: review2_run_backtest.py (timerange 20261018-20261121).
+
+                                             BACKTESTING REPORT                                              
+┏━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃     Pair ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃ Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ ETH/USDT │      6 │        -1.77 │         -10.627 │        -1.06 │     11:20:00 │    1     0     5  16.7 │
+│    TOTAL │      6 │        -1.77 │         -10.627 │        -1.06 │     11:20:00 │    1     0     5  16.7 │
+└──────────┴────────┴──────────────┴─────────────────┴──────────────┴──────────────┴────────────────────────┘
+                                         LEFT OPEN TRADES REPORT                                          
+
+RINCIAN 6 TRADE (dari backtest-result-2026-11-21_03-45-24.zip):
+  1) 2026-10-28 12:00 -> 16:00 | entry 2361.65 exit 2334.86 | -1.332 USDT (-1.33%) | exit_signal | 240 mnt
+  2) 2026-10-28 20:00 -> 2026-10-29 04:00 | entry 2371.52 exit 2309.03 | -2.828 USDT (-2.83%) | exit_signal | 480 mnt
+  3) 2026-11-02 12:00 -> 20:00 | entry 2286.62 exit 2254.17 | -1.616 USDT (-1.62%) | exit_signal | 480 mnt
+  4) 2026-11-03 20:00 -> 2026-11-04 04:00 | entry 2287.03 exit 2249.34 | -1.845 USDT (-1.84%) | exit_signal | 480 mnt
+  5) 2026-11-04 08:00 -> 12:00 | entry 2303.61 exit 2423.63 | +5.004 USDT (+5.00%) | roi | 240 mnt <-- SATU-SATUNYA MENANG
+  6) 2026-11-04 16:00 -> 2026-11-06 04:00 | entry 2426.00 exit 2236.26 | -8.009 USDT (-8.01%) | exit_signal | 2160 mnt
+
+HASIL: 6 trade, 1 menang / 5 kalah, win rate 16.7%, rata-rata -1.77%,
+  total -10.627 USDT (-1.06%), saldo akhir 989.373 USDT,
+  drawdown 10.627 USDT (1.06%), Sharpe -1.91, profit factor 0.32,
+  expectancy -1.77, market change ETH -32.60%.
+  Satu-satunya trade menang keluar via ROI 5% (+5.004 USDT); sisanya exit_signal.
+  vs R1 (BTC): BTC 3 trade 0% win; ETH 6 trade 16.7% win — keduanya tetap rugi.
+  Kesimpulan sama: EMA 9/21 tanpa filter tren gagal di pasar turun Okt-Nov 2026.
+
+KUIS PUTARAN 2 (dirancang pekerja dari materi L23 — BUKAN dari generateReviewRound
+Space, karena aksi Space tidak tersedia di subagent; lihat laporan akhir):
+  Pertanyaan: Apa perbedaan backtesting dan dry-run di Freqtrade?
+  Opsi 0: "Backtesting memakai data historis, dry-run memakai data live saat ini tanpa uang asli" <-- BENAR
+  Opsi 1: "Dry-run memakai data historis" (salah)
+  Opsi 2: "Backtesting memakai uang asli" (salah)
+  Opsi 3: "Keduanya sama persis" (salah)
+  Jawaban: indeks 0. Penalaran: materi menyatakan backtesting memakai data
+  historis sedangkan dry-run memakai data yang berjalan saat ini; putaran 1
+  membuktikan keduanya — backtest 28 hari historis vs dry-run live 75 dtk.

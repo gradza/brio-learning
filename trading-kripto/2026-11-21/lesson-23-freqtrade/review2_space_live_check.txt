@@ -1,0 +1,11 @@
+candle terakhir (belum tutup): ts=1795233600000 close=65.78
+EMA12=68.31  EMA26=69.69  RSI14=26.7
+cross_up=False  cross_down=False
+enter_long (cross_up & RSI<65): False
+exit_long  (cross_down | RSI>70): False
+5 candle terakhir (close, ema12, ema26, rsi14):
+  1795219200000  C=68.99  EMA12=69.43  EMA26=70.57  RSI14=39.6
+  1795222800000  C=68.84  EMA12=69.34  EMA26=70.44  RSI14=38.8
+  1795226400000  C=68.57  EMA12=69.22  EMA26=70.30  RSI14=37.4
+  1795230000000  C=66.28  EMA12=68.77  EMA26=70.00  RSI14=28.3
+  1795233600000  C=65.78  EMA12=68.31  EMA26=69.69  RSI14=26.7

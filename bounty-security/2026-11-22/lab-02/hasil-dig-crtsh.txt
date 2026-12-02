@@ -1,0 +1,7 @@
+www.example.com              -> 198.18.93.41 
+dev.example.com              -> 198.18.93.44 
+m.example.com                -> 198.18.93.52 
+products.example.com         -> 198.18.93.53 
+support.example.com          -> 198.18.93.49 
+emudhra-lab.example.com      -> 198.18.93.57 
+example.com                  -> 198.18.93.58 

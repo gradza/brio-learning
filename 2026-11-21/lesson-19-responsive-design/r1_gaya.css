@@ -1,0 +1,76 @@
+/* r1_gaya.css — L19 Responsive Design dan Media Query (Putaran 1)
+   Pendekatan mobile-first: gaya dasar untuk HP, lalu breakpoint untuk layar besar. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+  line-height: 1.5;
+}
+
+header, footer {
+  text-align: center;
+  padding: 24px 16px;
+}
+
+/* Gaya dasar (HP): grid satu kolom */
+.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* Gambar tidak meluber keluar kartu di layar kecil */
+.card img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin: 12px 0 4px;
+}
+
+.harga {
+  font-weight: bold;
+  margin: 4px 0 12px;
+}
+
+/* Target sentuh cukup besar untuk jari di HP */
+.card button {
+  min-height: 44px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.card button:hover { background: #1d4ed8; }
+
+/* Tablet: dua kolom mulai 768px */
+@media (min-width: 768px) {
+  .container { grid-template-columns: 1fr 1fr; }
+}
+
+/* Laptop: tiga kolom mulai 1024px */
+@media (min-width: 1024px) {
+  .container { grid-template-columns: repeat(3, 1fr); }
+}

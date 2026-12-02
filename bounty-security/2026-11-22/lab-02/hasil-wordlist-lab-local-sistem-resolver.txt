@@ -1,0 +1,44 @@
+Domain   : lab.local
+Wordlist : file wordlist-mini.txt (16 kata)
+Metode   : socket.getaddrinfo — DNS lookup saja, tanpa HTTP
+------------------------------------------------------------
+[RESOLVE] www.lab.local -> 198.18.93.65
+[RESOLVE] mail.lab.local -> 198.18.93.69
+[RESOLVE] api.lab.local -> 198.18.93.68
+[RESOLVE] dev.lab.local -> 198.18.93.70
+[RESOLVE] staging.lab.local -> 198.18.93.71
+[RESOLVE] test.lab.local -> 198.18.93.72
+[RESOLVE] blog.lab.local -> 198.18.93.73
+[RESOLVE] shop.lab.local -> 198.18.93.74
+[RESOLVE] support.lab.local -> 198.18.93.75
+[RESOLVE] admin.lab.local -> 198.18.93.76
+[RESOLVE] ftp.lab.local -> 198.18.93.77
+[RESOLVE] m.lab.local -> 198.18.93.78
+[RESOLVE] products.lab.local -> 198.18.93.79
+[RESOLVE] ns1.lab.local -> 198.18.93.80
+[RESOLVE] ns2.lab.local -> 198.18.93.81
+[RESOLVE] vpn.lab.local -> 198.18.93.82
+------------------------------------------------------------
+Dicoba   : 16 kandidat
+Resolve  : 16
+  - www.lab.local -> 198.18.93.65
+  - mail.lab.local -> 198.18.93.69
+  - api.lab.local -> 198.18.93.68
+  - dev.lab.local -> 198.18.93.70
+  - staging.lab.local -> 198.18.93.71
+  - test.lab.local -> 198.18.93.72
+  - blog.lab.local -> 198.18.93.73
+  - shop.lab.local -> 198.18.93.74
+  - support.lab.local -> 198.18.93.75
+  - admin.lab.local -> 198.18.93.76
+  - ftp.lab.local -> 198.18.93.77
+  - m.lab.local -> 198.18.93.78
+  - products.lab.local -> 198.18.93.79
+  - ns1.lab.local -> 198.18.93.80
+  - ns2.lab.local -> 198.18.93.81
+  - vpn.lab.local -> 198.18.93.82
+Tidak ada: 0
+Catatan  : 'resolve' hanya berarti nama ada di DNS publik,
+           bukan berarti ada celah. Validasi lanjutan (apakah
+           host masih hidup, layanan apa, takeover?) hanya
+           boleh dilakukan di dalam scope yang mengizinkan.

@@ -1,0 +1,25 @@
+PELAJARAN 4 — PUTARAN 2 (REVIEW): INDIKATOR DI TIMEFRAME D1
+Sumber: Binance public klines (https://data-api.binance.vision/api/v3/klines), BTCUSDT 1d
+Rentang: 2026-03-16 s/d 2026-11-20 (250 candle)
+Indikator: EMA 50 & EMA 200 (TREND), RSI(14) (MOMENTUM), volume vs rata-rata 20 (KONFIRMASI).
+
+No Tanggal            Close       EMA50      EMA200EMA50 vs 200      RSI       Vol Vol rata2Arah   Dukungan?
+1  2026-10-01      84880.05    78080.59    71360.02di ATAS         64.82  16766.06  16154.07naik   YA (tren+arah+vol)
+2  2026-10-14      81682.01    80296.69    72860.94di ATAS         46.80  18307.57  14573.10turun  vol naik, lawan tren
+3  2026-10-27      80909.77    80803.01    73927.77di ATAS         45.49  13230.65  13563.31naik   tidak (vol tipis)
+4  2026-11-08      74851.44    79481.14    74327.54di ATAS         35.59   9457.66  14418.51turun  tidak (vol tipis)
+5  2026-11-20      61612.10    74644.97    73527.95di ATAS         19.94  11456.87  18359.55turun  tidak (vol tipis)
+
+BACAAN PER MOMEN:
+1. 2026-10-01: close 84,880.05, EMA 50 di atas EMA 200 (tren naik); RSI 64.82 (momentum menguat); volume di atas rata-rata 20 candle.
+2. 2026-10-14: close 81,682.01, EMA 50 di atas EMA 200 (tren naik); RSI 46.80 (momentum netral); volume di atas rata-rata 20 candle.
+3. 2026-10-27: close 80,909.77, EMA 50 di atas EMA 200 (tren naik); RSI 45.49 (momentum netral); volume di bawah rata-rata 20 candle.
+4. 2026-11-08: close 74,851.44, EMA 50 di atas EMA 200 (tren naik); RSI 35.59 (momentum condong turun); volume di bawah rata-rata 20 candle.
+5. 2026-11-20: close 61,612.10, EMA 50 di atas EMA 200 (tren naik); RSI 19.94 (oversold — rawan pantulan, bukan sinyal beli); volume di bawah rata-rata 20 candle.
+
+KESIMPULAN (ditulis dari angka di atas, bukan asumsi):
+EMA 50 di atas EMA 200 di 5/5 momen — rezim D1 menurut persilangan EMA masih 'tren naik' (5/5). TAPI harga pada momen 5 (61,612.10) sudah jauh di BAWAH kedua EMA (EMA 50 74,644.97, EMA 200 73,527.95) dan RSI 19.94 alias oversold dalam. Ini BUKAN kontradiksi data, melainkan pelajaran utamanya: persilangan EMA 200 di D1 itu LAGGING — ia belum berbalik karena penurunan -28% baru berjalan sebulan, sementara harga (struktur LL di pelajaran 3) dan RSI sudah lebih dulu menunjukkan tekanan jual. Membaca 'EMA 50 masih di atas EMA 200 = masih uptrend, aman beli' di sini adalah kesalahan 'indikator dulu, harga belakangan'.
+Indikator saling mendukung di momen 1 (1 Okt: EMA 50 di atas EMA 200 + harga naik + RSI 64,82 + volume di atas rata-rata — tren naik yang sehat). Bertentangan di momen 4–5: EMA cross masih 'naik', tapi harga turun, RSI 35,59 lalu 19,95, dan volume menipis — momentum dan harga melawan sinyal tren yang lagging. Di momen 2, volume naik saat harga turun melawan EMA: volume mengonfirmasi tekanan jual, bukan tren naiknya.
+BANDINGKAN DENGAN PUTARAN 1 (H4, 10 Okt–20 Nov 2026): R1 H4 menunjukkan EMA 50 selalu di bawah EMA 200 di 5 momen dan RSI 23–39 — rezim H4 jelas turun. D1 di sini menunjukkan EMA cross yang belum berbalik. Jadi antar-timeframe pun indikator bisa bertentangan: H4 bearish, D1-lagging masih bullish. Yang paling membantu tetap HARGA itu sendiri (posisi harga vs EMA + struktur LL), lalu volume sebagai konfirmasi; RSI paling sering menyesatkan di tren kuat karena bisa lama oversold (19,95 di momen 5) tanpa harga langsung memantul.
+KUIS REVIEW 2: dijawab dari isi soal yang dikembalikan generateReviewRound (tidak dapat dibaca subagent ini — lihat laporan).
+Catatan: paper/chart demo saja — bukan sinyal trading, bukan uang asli.

@@ -1,0 +1,67 @@
+ETH/USDT H4 — total 200 candle, 2026-10-19 03:00:00+07:00 s/d 2026-11-21 07:00:00+07:00 (WIB)
+Harga terakhir: 1609.23 USDT
+EMA20 terakhir: 1732.40 | harga DI BAWAH EMA20 | EMA20 10 candle lalu 1810.14 -> turun
+
+=== SWING (60 candle terakhir) ===
+11 Nov 23:00  HH (HIGH)  2,103.78
+12 Nov 03:00  HL (LOW)  2,035.83
+12 Nov 19:00  LL (LOW)  1,983.82
+13 Nov 11:00  LL (LOW)  1,895.95
+13 Nov 19:00  LH (HIGH)  1,989.11
+14 Nov 07:00  LL (LOW)  1,878.00
+15 Nov 07:00  LL (LOW)  1,711.08
+15 Nov 15:00  LH (HIGH)  1,845.18
+16 Nov 03:00  LH (HIGH)  1,842.85
+16 Nov 19:00  HH (HIGH)  1,866.89 <-- 30 terakhir
+16 Nov 19:00  HL (LOW)  1,787.11 <-- 30 terakhir
+17 Nov 11:00  LH (HIGH)  1,843.49 <-- 30 terakhir
+17 Nov 19:00  LL (LOW)  1,751.39 <-- 30 terakhir
+18 Nov 03:00  LH (HIGH)  1,836.00 <-- 30 terakhir
+18 Nov 23:00  LL (LOW)  1,732.83 <-- 30 terakhir
+19 Nov 19:00  LH (HIGH)  1,817.57 <-- 30 terakhir
+20 Nov 23:00  LL (LOW)  1,581.47 <-- 30 terakhir
+
+=== BoS penutupan — 30 candle terakhir ===
+17 Nov 19:00  BoS BEARISH menembus HL 1,787.11 | close 1,785.45 (wick low 1,751.39) | penutupan, BUKAN wick saja | searah EMA20: YA
+    +1 (17 Nov 23:00): close 1,791.14
+    +2 (18 Nov 03:00): close 1,824.88
+    +3 (18 Nov 07:00): close 1,805.16
+20 Nov 19:00  BoS BEARISH menembus LL 1,732.83 | close 1,655.57 (wick low 1,650.00) | penutupan, BUKAN wick saja | searah EMA20: YA
+    +1 (20 Nov 23:00): close 1,607.97
+    +2 (21 Nov 03:00): close 1,623.09
+    +3 (21 Nov 07:00): close 1,609.23
+Jumlah BoS penutupan dalam 30 candle terakhir: 2
+
+=== Wick-only (bukan BoS) ===
+16 Nov 19:00 wick high 1,866.89 menembus LH 1,842.85, close kembali 1,820.00
+17 Nov 15:00 wick low 1,785.81 menembus HL 1,787.11, close kembali 1,822.29
+17 Nov 23:00 wick low 1,767.30 menembus HL 1,787.11, close kembali 1,791.14
+18 Nov 23:00 wick low 1,732.83 menembus LL 1,751.39, close kembali 1,756.02
+19 Nov 03:00 wick low 1,748.51 menembus LL 1,751.39, close kembali 1,777.19
+20 Nov 07:00 wick low 1,723.52 menembus LL 1,732.83, close kembali 1,746.17
+20 Nov 11:00 wick low 1,717.82 menembus LL 1,732.83, close kembali 1,752.78
+Jumlah wick-only: 7
+
+=== KUIS PUTARAN 2 (pengganti — lihat catatan Space di bawah) ===
+Soal (dari materi L11): ETH H4 17 Nov 19:00 close 1.785,45 menembus HL 1.787,11
+— selisih hanya 1,66. Apakah ini BoS bearish yang valid dan bisa langsung
+dipakai sebagai sinyal kelanjutan turun?
+Penalaran: definisi BoS di materi = PENUTUPAN di luar swing sebelumnya. Close
+1.785,45 memang di bawah HL 1.787,11, jadi secara definisi ini BoS. TAPI margin
+1,66 (0,09%) praktis noise — materi juga menekankan BoS bukan kepastian dan
+sering gagal di ranging/volatilitas. Bukti: 3 candle berikut close 1.791,14 /
+1.824,88 / 1.805,16 — harga kembali ke ATAS level. Jadi jawaban: ya BoS secara
+definisi, TIDAK layak dipakai mentah-mentah; butuh konfirmasi (mis. candle
+berikut bertahan di bawah level). Bandingkan BoS kedua: 20 Nov 19:00 close
+1.655,57 menembus LL 1.732,83 dengan margin 77,26 — 3 candle berikut
+1.607,97 / 1.623,09 / 1.609,23 bertahan di bawah: kelanjutan terkonfirmasi.
+Jawaban: BoS tipis = valid definisi, gagal praktik — jangan entry dari margin noise.
+
+=== KESIMPULAN PUTARAN 2 (ETH/USDT H4) ===
+- Tren: downtrend. LH 1.989,11 -> LL 1.878 -> LL 1.711,08 -> LH 1.845,18 ->
+  LH 1.866,89 -> HL 1.787,11 -> LL 1.751,39 -> LL 1.732,83 -> LL 1.581,47.
+  Harga terakhir 1.609,23 di bawah EMA20 1.732,40 (EMA20 turun dari 1.810,14).
+- 2 BoS penutupan dalam 30 candle terakhir, keduanya bearish searah tren.
+- Wick-only: 7 contoh (mis. 17 Nov 15:00 wick low 1.785,81 menembus HL 1.787,11,
+  close kembali 1.822,29) — bukti wick saja bukan BoS.
+- Paper only. Semua angka dari review2_bos.py atas data/ethusdt_4h.json.

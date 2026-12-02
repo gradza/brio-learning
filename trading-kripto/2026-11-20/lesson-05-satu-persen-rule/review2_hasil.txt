@@ -1,0 +1,104 @@
+========================================================================
+PUTARAN 2 — LESSON 05: 1% RULE (reviewId 2)
+Space Trading Kripto | Day-1 | 2026-11-20 | PAPER SAJA (tanpa uang asli)
+Waktu pengerjaan (WIB): 2026-11-20 19:48:08 s.d. 19:48:12 (~35 mnt)
+========================================================================
+
+SUMBER DATA (nyata, dicatat jujur):
+  - Ticker BTC/USDT : https://data-api.binance.vision/api/v3/ticker/price
+  - Klines BTC/USDT H4 (50 candle) : https://data-api.binance.vision/api/v3/klines
+    (api.binance.com mengembalikan HTTP 451 dari lokasi ini,
+     dipakai mirror resmi data-api.binance.vision)
+  - Kurs USD/IDR : api.exchangerate-api.com/v4/latest/USD
+    1 USD = Rp18,262.03 (tanggal 2026-11-20)
+
+KONTEKS PASAR NYATA SAAT LATIHAN (bukan karangan):
+  - BTC/USDT terakhir : $61,573.45
+  - Setara IDR         : Rp1,124,456,191 (kurs di atas)
+  - H4 terakhir tutup : $61,808.00
+  - H4 berjalan        : O $61,808.00 / H $61,844.72 / L $61,230.00 / C $61,573.79
+  - 5 close H4 terakhir: $61,987, $62,156, $61,859, $61,808, $61,574
+  - CATATAN JUJUR: entry latihan Rp1.000.000.000/BTC adalah HARGA
+    HIPOTETIS untuk latihan hitung. Harga pasar nyata saat ini
+    sekitar Rp1,124,456,191/BTC, jadi entry hipotetis berada
+    DI BAWAH harga pasar. Semua hitungan ukuran posisi di bawah
+    memakai angka latihan yang diberikan, bukan harga pasar.
+
+------------------------------------------------------------------------
+PARAMETER LATIHAN
+------------------------------------------------------------------------
+  Akun paper      : Rp12,000,000
+  Risiko max      : 1%  = Rp120,000 / trade
+  Entry hipotetis : Rp1,000,000,000 / BTC
+  Rumus: ukuran posisi (BTC) = risiko Rp / jarak entry-stop (Rp)
+         kerugian jika stop kena = ukuran posisi x jarak stop
+
+------------------------------------------------------------------------
+SKENARIO: UKURAN POSISI DIHITUNG DARI JARAK STOP (cara 1% Rule)
+------------------------------------------------------------------------
+  Skenario 1: stop Rp990,000,000
+    Jarak entry-stop : Rp10,000,000
+    Ukuran posisi    : Rp120,000 / Rp10,000,000 = 0.012000 BTC
+    Nilai posisi     : 0.012000 x Rp1,000,000,000 = Rp12,000,000 (100% akun)
+    Rugi jika stop kena: 0.012000 x Rp10,000,000 = Rp120,000 (1.00% akun)  <-- tetap 1%
+
+  Skenario 2: stop Rp980,000,000
+    Jarak entry-stop : Rp20,000,000
+    Ukuran posisi    : Rp120,000 / Rp20,000,000 = 0.006000 BTC
+    Nilai posisi     : 0.006000 x Rp1,000,000,000 = Rp6,000,000 (50% akun)
+    Rugi jika stop kena: 0.006000 x Rp20,000,000 = Rp120,000 (1.00% akun)  <-- tetap 1%
+
+  Skenario 3: stop Rp960,000,000
+    Jarak entry-stop : Rp40,000,000
+    Ukuran posisi    : Rp120,000 / Rp40,000,000 = 0.003000 BTC
+    Nilai posisi     : 0.003000 x Rp1,000,000,000 = Rp3,000,000 (25% akun)
+    Rugi jika stop kena: 0.003000 x Rp40,000,000 = Rp120,000 (1.00% akun)  <-- tetap 1%
+
+------------------------------------------------------------------------
+PEMBANDING: UKURAN POSISI TETAP YANG SAMA UNTUK KETIGANYA
+(pakai ukuran Skenario 1 = 0,012 BTC untuk semua stop)
+------------------------------------------------------------------------
+  Skenario 1: stop Rp990,000,000 (jarak Rp10,000,000)
+    Rugi jika stop kena: 0.012000 x Rp10,000,000 = Rp120,000 (1.00% akun)
+  Skenario 2: stop Rp980,000,000 (jarak Rp20,000,000)
+    Rugi jika stop kena: 0.012000 x Rp20,000,000 = Rp240,000 (2.00% akun)
+  Skenario 3: stop Rp960,000,000 (jarak Rp40,000,000)
+    Rugi jika stop kena: 0.012000 x Rp40,000,000 = Rp480,000 (4.00% akun)
+
+  Perbandingan (risiko % akun):
+    Stop      | Ukuran dari jarak stop | Ukuran tetap 0,012 BTC
+    Rp990jt   | 1,00%                  | 1,00%
+    Rp980jt   | 1,00%                  | 2,00%  (2x lipat)
+    Rp960jt   | 1,00%                  | 4,00%  (4x lipat)
+
+  Bonus cek: kalau ukuran tetap diambil dari Skenario 3 (0,003 BTC),
+  risikonya jadi 0,25% / 0,50% / 1,00% — stop ketat jadi under-risk
+  (untung kecil padahal setup-nya valid). Ukuran tetap selalu salah
+  di salah satu ujung: terlalu besar saat stop lebar, terlalu kecil
+  saat stop ketat.
+
+------------------------------------------------------------------------
+KESIMPULAN (2-3 kalimat)
+------------------------------------------------------------------------
+  Stop yang lebih lebar TIDAK otomatis berarti risiko lebih besar,
+  karena risiko ditentukan oleh ukuran posisi dikali jarak stop, bukan
+  oleh jarak stop saja. Dengan 1% Rule, stop Rp960jt (jarak 4x lipat
+  dari Rp990jt) cukup diimbangi ukuran posisi 4x lebih kecil (0,003
+  vs 0,012 BTC) sehingga kerugian maksimal tetap Rp120.000 (1%).
+  Yang berbahaya justru ukuran posisi tetap: stop lebar yang sama
+  dengan ukuran 0,012 BTC mengubah rugi dari 1% menjadi 4% akun.
+
+------------------------------------------------------------------------
+KUIS PUTARAN 2 — VERIFIKASI HITUNGAN
+------------------------------------------------------------------------
+  Soal : Akun Rp20.000.000, beli ETH Rp2.000.000/koin, SL Rp1.900.000.
+         Berapa koin max agar rugi tetap max 1%?
+  Hitung: 1% x Rp20.000.000 = Rp200.000 (risiko max)
+         Jarak entry-SL = Rp2.000.000 - Rp1.900.000 = Rp100.000
+         Koin max = Rp200.000 / Rp100.000 = 2 koin
+         Cek: 2 koin x Rp100.000 = Rp200.000 = tepat 1% akun. BENAR.
+  JAWABAN: 2 koin (opsi indeks 0)
+
+========================================================================
+Selesai. Paper saja — tidak ada uang asli, tidak ada order nyata.
+========================================================================

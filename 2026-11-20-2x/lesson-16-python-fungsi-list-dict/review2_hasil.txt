@@ -1,0 +1,12 @@
+=== Laporan akhir (urut rata-rata tertinggi) ===
+Gita: rata-rata 94.00 — Lulus (hadir 30 hari)
+Intan: rata-rata 91.00 — Lulus (hadir 29 hari)
+Eka: rata-rata 88.00 — Lulus (hadir 28 hari)
+Hadi: rata-rata 78.00 — Lulus (hadir 27 hari)
+Fajar: rata-rata 72.67 — Belum Lulus (hadir 25 hari)
+
+Siswa terbaik: Gita
+Daftar lulus (>=75): ['Eka', 'Gita', 'Hadi', 'Intan']
+Daftar lulus (>=85): ['Eka', 'Gita', 'Intan']
+
+TES L16 R2: semua pemeriksaan lulus (terbaik=Gita, lulus 5/5, kuis=70).

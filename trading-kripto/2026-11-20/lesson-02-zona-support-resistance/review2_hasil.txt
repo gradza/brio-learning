@@ -1,0 +1,27 @@
+Harga acuan: $68,314.00 (close H4 2026-11-13 20:00 UTC)
+Data: H4 60 candle (2026-11-04 00:00 s.d. 2026-11-13 20:00)
+
+=== 3 ZONA SUPPORT TERDEKAT HARGA (irisan H4 awal) ===
+1. $67,568.00 – $68,103.00 (lebar $535.00)
+   Swing pembentuk: 2 (2026-11-13 04:00, 2026-11-13 12:00)
+   Sentuhan H4 irisan: 3x
+2. $63,684.76 – $64,647.25 (lebar $962.49)
+   Swing pembentuk: 1 (2026-08-07 00:00)
+   Sentuhan D1-200 (s.d. 13 Nov): 16x
+3. $61,824.97 – $62,742.47 (lebar $917.50)
+   Swing pembentuk: 8 (2026-07-13 00:00, 2026-06-18 00:00, 2026-08-01 00:00, 2026-08-03 00:00, 2026-08-14 00:00, 2026-07-17 00:00, 2026-08-16 00:00, 2026-07-28 00:00)
+   Sentuhan D1-200 (s.d. 13 Nov): 16x
+
+=== 3 ZONA RESISTANCE TERDEKAT HARGA (irisan H4 awal) ===
+1. $69,687.70 – $70,740.92 (lebar $1,053.21)
+   Swing pembentuk: 1 (2026-11-13 12:00)
+   Sentuhan H4 irisan: 1x
+2. $74,055.71 – $74,811.45 (lebar $755.74)
+   Swing pembentuk: 2 (2026-11-10 20:00, 2026-11-11 20:00)
+   Sentuhan H4 irisan: 7x
+3. $75,442.01 – $76,416.24 (lebar $974.23)
+   Swing pembentuk: 7 (2026-11-10 00:00, 2026-11-09 12:00, 2026-11-08 12:00, 2026-11-06 20:00, 2026-11-07 08:00, 2026-11-06 12:00, 2026-11-06 00:00)
+   Sentuhan H4 irisan: 23x
+
+ZONA TERPENTING PADA IRISAN INI: RESISTANCE $75,442.01 – $76,416.24 (23x sentuhan).
+Bandingkan dengan putaran 1: zona-zona ini sudah jauh ditinggalkan harga (BTC kini ~$61.600) — bukti zona S/R bersifat sementara dan harus digambar ulang tiap periode; zona lama yang jebol berubah menjadi resistance di atas harga.

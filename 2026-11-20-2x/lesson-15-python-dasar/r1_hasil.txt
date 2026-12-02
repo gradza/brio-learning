@@ -1,0 +1,27 @@
+--- umur 10 ---
+Umur 10 tahun: kamu termasuk kategori anak.
+Hitung mundur:
+5
+4
+3
+2
+1
+Mulai!
+--- umur 16 ---
+Umur 16 tahun: kamu termasuk kategori remaja.
+Hitung mundur:
+5
+4
+3
+2
+1
+Mulai!
+--- umur 25 ---
+Umur 25 tahun: kamu termasuk kategori dewasa.
+Hitung mundur:
+5
+4
+3
+2
+1
+Mulai!

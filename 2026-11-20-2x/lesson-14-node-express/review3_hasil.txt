@@ -1,0 +1,17 @@
+GET / :
+{"pesan":"Selamat datang di API Toko Buku!","jumlahBuku":5} HTTP:200
+GET /buku?kategori=Fiksi (harus 3):
+3 ['Sang Pemimpi', 'Ronggeng Dukuh Paruk', 'Ayat-Ayat Cinta']
+GET /buku?penulis=Andrea (harus 1):
+1 ['Sang Pemimpi']
+GET /buku/999:
+{"error":"Buku tidak ditemukan"} HTTP:404
+GET /buku/2:
+{"id":2,"judul":"Ronggeng Dukuh Paruk","penulis":"Ahmad Tohari","kategori":"Fiksi","harga":75000} HTTP:200
+--- log middleware (harus mencatat tiap request) ---
+Server toko-buku-api berjalan di http://localhost:3000
+[LOG] GET /
+[LOG] GET /buku?kategori=Fiksi
+[LOG] GET /buku?penulis=Andrea
+[LOG] GET /buku/999
+[LOG] GET /buku/2

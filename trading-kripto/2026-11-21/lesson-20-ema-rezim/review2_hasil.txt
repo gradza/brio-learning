@@ -1,0 +1,55 @@
+Data: ETH/USDT H4, 200 candle, 2026-10-18 20:00:00+00:00 s/d 2026-11-21 00:00:00+00:00 (UTC)
+Close pertama: 2410.31 | Close terakhir: 1609.23
+
+--- Posisi akhir (candle terakhir) ---
+  Harga 1609.23 DI BAWAH EMA 9 1680.43 (deviasi -4.24%)
+  Harga 1609.23 DI BAWAH EMA 21 1735.88 (deviasi -7.30%)
+  Harga 1609.23 DI BAWAH EMA 50 1825.19 (deviasi -11.83%)
+  Harga 1609.23 DI BAWAH EMA 200 2093.73 (deviasi -23.14%)
+Susunan EMA dari atas ke bawah: EMA 200 2094 > EMA 50 1825 > EMA 21 1736 > EMA 9 1680
+
+--- Sepanjang 200 candle: % waktu harga di atas tiap EMA ---
+  EMA 9: 52/200 candle (26%) di atas
+  EMA 21: 38/200 candle (19%) di atas
+  EMA 50: 27/200 candle (14%) di atas
+  EMA 200: 21/200 candle (10%) di atas
+
+--- Persilangan EMA 9/21 ---
+Total persilangan EMA 9/21: 13
+  2026-10-19 16:00 UTC | DEATH (9 ke bawah 21) | close 2395.04 | EMA9 2409.21 | EMA21 2410.61 | EMA200 2410.43
+  2026-10-20 16:00 UTC | GOLDEN (9 ke atas 21) | close 2437.92 | EMA9 2415.49 | EMA21 2412.48 | EMA200 2410.59
+  2026-10-22 16:00 UTC | DEATH (9 ke bawah 21) | close 2387.20 | EMA9 2425.28 | EMA21 2430.08 | EMA200 2414.59
+  2026-10-28 08:00 UTC | GOLDEN (9 ke atas 21) | close 2361.64 | EMA9 2348.01 | EMA21 2347.03 | EMA200 2396.31
+  2026-10-28 12:00 UTC | DEATH (9 ke bawah 21) | close 2334.87 | EMA9 2345.38 | EMA21 2345.92 | EMA200 2395.70
+  2026-10-28 16:00 UTC | GOLDEN (9 ke atas 21) | close 2371.51 | EMA9 2350.60 | EMA21 2348.25 | EMA200 2395.46
+  2026-10-29 00:00 UTC | DEATH (9 ke bawah 21) | close 2309.03 | EMA9 2343.74 | EMA21 2345.63 | EMA200 2394.24
+  2026-11-02 08:00 UTC | GOLDEN (9 ke atas 21) | close 2286.62 | EMA9 2277.92 | EMA21 2276.82 | EMA200 2365.59
+  2026-11-02 16:00 UTC | DEATH (9 ke bawah 21) | close 2254.18 | EMA9 2272.45 | EMA21 2274.48 | EMA200 2363.57
+  2026-11-03 16:00 UTC | GOLDEN (9 ke atas 21) | close 2287.04 | EMA9 2274.78 | EMA21 2273.55 | EMA200 2358.13
+  2026-11-04 00:00 UTC | DEATH (9 ke bawah 21) | close 2249.34 | EMA9 2269.69 | EMA21 2271.45 | EMA200 2356.22
+  2026-11-04 04:00 UTC | GOLDEN (9 ke atas 21) | close 2303.60 | EMA9 2276.47 | EMA21 2274.37 | EMA200 2355.70
+  2026-11-06 00:00 UTC | DEATH (9 ke bawah 21) | close 2236.26 | EMA9 2302.44 | EMA21 2310.64 | EMA200 2354.78
+
+--- 3 momen persilangan pertama: searah EMA 200? Hasil 5 candle berikut? ---
+  2026-10-19 16:00 UTC | DEATH (9 ke bawah 21)
+    Harga 2395.04 vs EMA200 2410.43 -> di bawah EMA 200 -> SEARAH EMA 200
+    5 candle berikut: close 2441.16 (+1.93%), high 2441.16, low 2384.68 -> BERBALIK / gagal lanjut
+  2026-10-20 16:00 UTC | GOLDEN (9 ke atas 21)
+    Harga 2437.92 vs EMA200 2410.59 -> di atas EMA 200 -> SEARAH EMA 200
+    5 candle berikut: close 2512.54 (+3.06%), high 2512.54, low 2444.30 -> lanjut searah cross
+  2026-10-22 16:00 UTC | DEATH (9 ke bawah 21)
+    Harga 2387.20 vs EMA200 2414.59 -> di bawah EMA 200 -> SEARAH EMA 200
+    5 candle berikut: close 2407.85 (+0.87%), high 2410.73, low 2389.14 -> BERBALIK / gagal lanjut
+
+--- Statistik semua persilangan EMA 9/21 (hasil 5 candle berikut) ---
+  SEARAH: 8 cross, 3 lanjut searah setelah 5 candle (38%), rata-rata return 5 candle +1.62%
+  MELAWAN: 5 cross, 2 lanjut searah setelah 5 candle (40%), rata-rata return 5 candle +1.56%
+
+--- Kuis latihan (data nyata) ---
+Q: Pada ETH H4 ini, rezim pasar di akhir periode itu bullish atau bearish menurut EMA 200, dan buktinya?
+A: BEARISH. Harga akhir 1609.23 berada -23.1% di bawah EMA 200 (2093.73), dan susunan EMA terbalik (200 > 50 > 21 > 9).
+   Penalaran: materi — harga di bawah EMA 200 = rezim bearish jangka panjang;
+   susunan EMA dari atas ke bawah 200/50/21/9 adalah susunan bearish selaras.
+
+Catatan jujur: EMA 200 awal periode masih pemanasan (seed = close pertama);
+cross 9/21 di hari pertama jangan dibaca sebagai sinyal rezim.

@@ -1,0 +1,3 @@
+File: review2_artikel.html
+  h1=1, main=1, lang=id, img tanpa alt=0, field=3, tanpa label=0, skip link=ya, nav aria-label=1
+  LULUS: struktur semantik + aksesibilitas dasar terpenuhi.

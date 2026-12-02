@@ -1,0 +1,73 @@
+Data: ETH/USDT H4, 200 candle, 2026-10-18 20:00:00+00:00 s/d 2026-11-21 00:00:00+00:00
+Harga terakhir: 1609.23 USDT
+
+Total swing low: 31, swing high: 29
+Swing low (10 terakhir):
+  idx 136 | 2026-11-10 12:00 | low 2006.00
+  idx 144 | 2026-11-11 20:00 | low 2035.83
+  idx 148 | 2026-11-12 12:00 | low 1983.82
+  idx 152 | 2026-11-13 04:00 | low 1895.95
+  idx 157 | 2026-11-14 00:00 | low 1878.00
+  idx 163 | 2026-11-15 00:00 | low 1711.08
+  idx 172 | 2026-11-16 12:00 | low 1787.11
+  idx 178 | 2026-11-17 12:00 | low 1751.39
+  idx 185 | 2026-11-18 16:00 | low 1732.83
+  idx 197 | 2026-11-20 16:00 | low 1581.47
+
+=== TRENDLINE NAIK (A) — sentuhan terbanyak sebelum jebol ===
+Titik 1: idx 34 | 2026-10-24 12:00 | low 2282.46
+Titik 2: idx 43 | 2026-10-26 00:00 | low 2293.09
+Kemiringan: +1.18 USDT per candle H4
+Sentuhan garis bawah SEBELUM garis jebol: 9x (pantulan close 9x, hanya wick 0x)
+    -> idx 44 2026-10-26 04:00 low 2302.14 (garis 2294.27) close 2318.71 | pantulan close
+    -> idx 45 2026-10-26 08:00 low 2304.44 (garis 2295.45) close 2334.05 | pantulan close
+    -> idx 46 2026-10-26 12:00 low 2295.88 (garis 2296.63) close 2328.26 | pantulan close
+    -> idx 47 2026-10-26 16:00 low 2308.41 (garis 2297.81) close 2318.20 | pantulan close
+    -> idx 48 2026-10-26 20:00 low 2302.22 (garis 2299.00) close 2324.55 | pantulan close
+    -> idx 49 2026-10-27 00:00 low 2309.48 (garis 2300.18) close 2314.88 | pantulan close
+    -> idx 50 2026-10-27 04:00 low 2300.84 (garis 2301.36) close 2314.90 | pantulan close
+    -> idx 51 2026-10-27 08:00 low 2297.44 (garis 2302.54) close 2316.04 | pantulan close
+    -> idx 52 2026-10-27 12:00 low 2312.93 (garis 2303.72) close 2347.18 | pantulan close
+GARIS JEBOL (close pertama di bawah garis): idx 61 2026-10-29 00:00 close 2309.03 (garis 2314.35)
+
+=== TRENDLINE NAIK (B) — pasangan naik TERAKHIR (paling baru) ===
+Titik 1: idx 163 | 2026-11-15 00:00 | low 1711.08
+Titik 2: idx 185 | 2026-11-18 16:00 | low 1732.83
+Kemiringan: +0.99 USDT per candle H4
+Sentuhan garis bawah SEBELUM garis jebol: 2x (pantulan close 2x, hanya wick 0x)
+    -> idx 192 2026-11-19 20:00 low 1736.28 (garis 1739.75) close 1757.32 | pantulan close
+    -> idx 195 2026-11-20 08:00 low 1743.10 (garis 1742.72) close 1749.02 | pantulan close
+GARIS JEBOL (close pertama di bawah garis): idx 196 2026-11-20 12:00 close 1655.57 (garis 1743.70)
+
+=== CHANNEL (garis atas paralel, dari trendline A) ===
+Jangkar garis atas: swing high idx 46 | 2026-10-26 12:00 | high 2344.72
+Lebar channel (offset vertikal): 48.09 USDT
+Sentuhan garis atas SETELAH jangkar, sebelum jebol: 4x (pantulan close 4x, hanya wick 0x)
+    -> idx 47 2026-10-26 16:00 high 2336.66 (garis 2345.90) close 2318.20 | pantulan close
+    -> idx 52 2026-10-27 12:00 high 2355.48 (garis 2351.81) close 2347.18 | pantulan close
+    -> idx 53 2026-10-27 16:00 high 2358.38 (garis 2352.99) close 2347.98 | pantulan close
+    -> idx 54 2026-10-27 20:00 high 2364.35 (garis 2354.17) close 2350.36 | pantulan close
+GARIS ATAS JEBOL (close pertama di atas garis): idx 55 2026-10-28 00:00 close 2360.63 (garis 2355.35)
+
+=== RENCANA JIKA HARGA MENUTUP DI LUAR GARIS BAWAH ===
+1. Penutupan H4 di bawah garis bawah = trendline naik GAGAL (wick saja belum cukup).
+2. Jangan langsung short: tunggu retest garis dari bawah — bila retest ditolak
+   (close tetap di bawah garis), garis berubah jadi resistance dinamis.
+3. Batalkan bias naik; acu ke support horizontal berikutnya (L10: zona
+   1575.93-1587.01; di bawah itu tidak ada zona teruji dalam data H4 ini).
+Paper only — tanpa order nyata, tanpa uang asli.
+
+=== KUIS PUTARAN 1 (verifikasi) ===
+Pertanyaan: Trendline uptrend yang valid umumnya ditarik dengan cara apa?
+Opsi 0: Menghubungkan dua atau lebih swing low yang makin tinggi
+Opsi 1: Menghubungkan harga penutupan acak tanpa pola
+Opsi 2: Hanya memakai satu titik harga
+Opsi 3: Menggambar garis horizontal saja
+Jawaban: indeks 0 — BENAR. Sesuai materi: trendline naik menghubungkan dua
+atau lebih swing low yang makin tinggi; makin banyak titik sentuh, makin diperhatikan.
+
+=== KESIMPULAN JUJUR PUTARAN 1 ===
+- Trendline (A) 24-26 Okt: 9 sentuhan pantulan close sebelum jebol pada 29 Okt 00:00 UTC (close 2309.03 di bawah garis 2314.35). Channel atasnya: 4 sentuhan pantulan close, lalu jebol ke atas pada 28 Okt 00:00 (close 2360.63 di atas garis 2355.35) — harga keluar channel ke atas, lalu trendline bawahnya jebol sehari kemudian. Channel sempit (lebar 48.09 USDT) dan berumur pendek.
+- Trendline (B) TERAKHIR 15-18 Nov: hanya 2 sentuhan (19 Nov 20:00 dan 20 Nov 08:00, keduanya pantulan close), lalu JEBOL pada 20 Nov 12:00 UTC (close 1655.57, jauh di bawah garis 1743.70) — bersamaan dengan jebolnya support horizontal L10. Rencana: bias naik batal; tunggu retest garis dari bawah, bila ditolak garis jadi resistance dinamis.
+- CATATAN KEJUJURAN: kedua trendline nyaris DATAR (kemiringan +1.18 dan +0.99 USDT per candle H4, vs harga 1700-2300) — secara praktis berperilaku seperti support horizontal, bukan trendline naik yang curam. Tidak ada trendline naik curam yang valid dalam 200 candle H4 ini karena pasar didominasi penurunan sejak awal Nov. Ini dilaporkan apa adanya, bukan dipaksakan.
+- Paper only. Tidak ada order, tidak ada uang asli.

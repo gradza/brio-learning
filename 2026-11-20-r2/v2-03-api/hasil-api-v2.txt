@@ -1,0 +1,9 @@
+OK: GET /users -> (200, 10)
+OK: GET /users/1 -> (200, 'Leanne Graham')
+OK: GET /users/999999 (404) -> (404, 'ditangani dengan benar')
+OK: POST /posts -> (201, 101)
+OK: PUT /posts/1 -> (200, 'Judul Baru V2')
+OK: PATCH /posts/1 -> (200, 'Judul Patch V2')
+OK: DELETE /posts/1 -> (200, 'ok')
+
+Semua 7/7 panggilan API lulus.

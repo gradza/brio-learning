@@ -1,0 +1,117 @@
+Data ETH/USDT M15: 200 candle, 2026-11-19 01:30:00+00:00 s.d. 2026-11-21 03:15:00+00:00 (UTC)
+Close terakhir: $1,608.94
+
+=== PEMINDAIAN — DOJI GRAVESTONE / DRAGONFLY YANG LOLOS KRITERIA PENUH ===
+Kriteria: doji (body<=10% range) + jenis gravestone/dragonfly + |net 5 candle sebelum|>=0,5%
++ jarak close doji ke level swing (100 candle sebelum) <=1,0%.
+
+Doji gravestone/dragonfly total di 200 candle M15: 11 | yang lolos kriteria penuh: 3
+  - idx  13 2026-11-19 04:45 UTC gravestone  net5 +1.25% (naik) dekat resistance $1,804.13 (0.20%)
+  - idx  59 2026-11-19 16:15 UTC dragonfly   net5 -1.05% (turun) dekat support $1,768.23 (0.62%)
+  - idx 110 2026-11-20 05:00 UTC dragonfly   net5 -1.31% (turun) dekat support $1,726.55 (0.01%)
+
+=== RENCANA PAPER TRADE + HASIL 3 CANDLE BERIKUTNYA — 3 DOJI (target resmi 6; TIDAK TERPENUHI — lihat catatan kejujuran data) ===
+
+Akun hipotetis $10.000 -> risiko $50 per trade (0,5%). R:R target minimal 1:1,5.
+
+1. 2026-11-19 04:45 UTC — gravestone | O $1,800.78 H $1,806.87 L $1,798.31 C $1,800.60 | body $0.18 (2.1% range) | sumbu atas $6.09 bawah $2.29
+   Konteks: 5 candle sebelum net +1.25% (naik); doji 0.20% dari resistance $1,804.13
+   Support terdekat ['$1,764.11'] | Resistance terdekat ['$1,804.13']
+   RENCANA PAPER: arah yang diantisipasi TURUN (SHORT) — gravestone di resistance setelah naik = penolakan atas (upper shadow panjang), potensi turun.
+   Level konfirmasi : close candle+1 di bawah low doji $1,798.31
+   Entry $1,798.31 | Stop-loss (ujung shadow doji) $1,806.87 | Target $1,785.47 (R:R 1:1,50)
+   Risiko/unit $8.56 -> ukuran 5.8411 ETH (risiko $50 = 0,5% akun hipotetis)
+   3 candle berikut: +1 05:00 close $1,797.43 (-0.18% vs close doji; level konfirmasi TERTEMBUS) | +2 05:15 close $1,798.25 | +3 05:30 close $1,799.67 (-0.05% vs close doji)
+   NILAI: TERKONFIRMASI
+
+2. 2026-11-19 16:15 UTC — dragonfly | O $1,779.73 H $1,781.10 L $1,775.00 C $1,779.16 | body $0.57 (9.3% range) | sumbu atas $1.37 bawah $4.16
+   Konteks: 5 candle sebelum net -1.05% (turun); doji 0.62% dari support $1,768.23
+   Support terdekat ['$1,768.23', '$1,764.11'] | Resistance terdekat ['$1,804.13', '$1,806.87']
+   RENCANA PAPER: arah yang diantisipasi NAIK (LONG) — dragonfly di support setelah turun = penolakan bawah (lower shadow panjang), potensi naik.
+   Level konfirmasi : close candle+1 di atas high doji $1,781.10
+   Entry $1,781.10 | Stop-loss (ujung shadow doji) $1,775.00 | Target $1,790.25 (R:R 1:1,50)
+   Risiko/unit $6.10 -> ukuran 8.1967 ETH (risiko $50 = 0,5% akun hipotetis)
+   3 candle berikut: +1 16:30 close $1,781.30 (+0.12% vs close doji; level konfirmasi TERTEMBUS) | +2 16:45 close $1,768.28 | +3 17:00 close $1,755.39 (-1.34% vs close doji)
+   NILAI: GAGAL
+
+3. 2026-11-20 05:00 UTC — dragonfly | O $1,727.31 H $1,730.45 L $1,720.26 C $1,726.76 | body $0.55 (5.4% range) | sumbu atas $3.14 bawah $6.50
+   Konteks: 5 candle sebelum net -1.31% (turun); doji 0.01% dari support $1,726.55
+   Support terdekat ['$1,726.55', '$1,723.52'] | Resistance terdekat ['$1,751.28', '$1,755.86']
+   RENCANA PAPER: arah yang diantisipasi NAIK (LONG) — dragonfly di support setelah turun = penolakan bawah (lower shadow panjang), potensi naik.
+   Level konfirmasi : close candle+1 di atas high doji $1,730.45
+   Entry $1,730.45 | Stop-loss (ujung shadow doji) $1,720.26 | Target $1,745.74 (R:R 1:1,50)
+   Risiko/unit $10.19 -> ukuran 4.9068 ETH (risiko $50 = 0,5% akun hipotetis)
+   3 candle berikut: +1 05:15 close $1,729.88 (+0.18% vs close doji; level konfirmasi TIDAK tertembus close+1) | +2 05:30 close $1,730.83 | +3 05:45 close $1,741.54 (+0.86% vs close doji)
+   NILAI: BELUM JELAS
+
+Rekap nilai 3 doji: {'TERKONFIRMASI': 1, 'GAGAL': 1, 'BELUM JELAS': 1}
+
+=== CATATAN KEJUJURAN DATA — KENAPA HANYA 3 DARI 6 ===
+Dari 11 doji gravestone/dragonfly di 200 candle M15, hanya 3 yang lolos SEMUA kriteria
+(jenis jelas + pergerakan kuat >=0,5% + jarak ke level <=1,0%). Yang lain gugur karena:
+  - idx 5 gravestone 19 Nov 02:45: net -0,32% (di bawah 0,5%) — gugur pergerakan kuat.
+  - idx 17 dragonfly 19 Nov 05:45: net 5 candle hanya +0,20% (pergerakan LEMAH, bukan kuat)
+    walau 0,22% dari resistance — tidak dipakai, karena tanpa pergerakan kuat doji itu
+    hanya keraguan di ranging.
+  - idx 30 gravestone 19 Nov 09:00: net +0,02% (nyaris datar) — gugur pergerakan kuat.
+  - idx 54 gravestone 19 Nov 15:00: net -0,41% (di bawah 0,5%) — gugur pergerakan kuat.
+  - idx 131 dragonfly 20 Nov 10:15: net +0,03% — gugur pergerakan kuat.
+  - idx 194 gravestone 21 Nov 02:00: net +0,04% — gugur pergerakan kuat.
+  - idx 154 dragonfly 20 Nov 16:00: net -4,54% (kuat) TAPI 3,69% dari level terdekat —
+    gugur karena jauh dari S/R (tengah ranging).
+  - idx 167 dragonfly 20 Nov 19:15: net -2,10% (kuat) TAPI 1,34% dari level terdekat —
+    gugur karena di luar ambang 1,0% (hanya selisih 0,34 poin persen).
+Kekurangan 3 slot TIDAK dipaksakan: melonggarkan ambang diam-diam demi angka 6 akan
+mengajarkan kebiasaan buruk — doji tanpa pergerakan kuat / jauh dari level memang
+seharusnya diabaikan, bukan dihitung.
+
+=== 3 DOJI DI TENGAH RANGING YANG SENGAJA DIABAIKAN ===
+1. idx 154 2026-11-20 16:00 UTC — dragonfly | O $1,655.56 H $1,661.85 L $1,624.37 C $1,654.51 | jarak level terdekat 3.69% | net5 -4.54%
+   Alasan diabaikan: Jauh 3,69% dari level swing terdekat — di tengah ranging, bukan di support/resistance. Meski lower shadow panjang setelah turun -4,54%, tidak ada level yang menahan harga di bawahnya, jadi tidak ada alasan struktural harga harus berbalik di titik itu.
+
+2. idx 167 2026-11-20 19:15 UTC — dragonfly | O $1,597.01 H $1,601.58 L $1,581.47 C $1,596.99 | jarak level terdekat 1.34% | net5 -2.10%
+   Alasan diabaikan: 1,34% dari level terdekat — di luar ambang 1,0% dan masih di tengah ranging setelah turun -2,10%. Dragonfly tanpa level = penolakan tanpa lantai; abaikan sampai harga benar-benar menyentuh support yang teruji.
+
+3. idx 17 2026-11-19 05:45 UTC — dragonfly | O $1,799.67 H $1,801.18 L $1,796.43 C $1,800.11 | jarak level terdekat 0.22% | net5 +0.20%
+   Alasan diabaikan: Memang 0,22% dari resistance, TAPI net 5 candle sebelum hanya +0,20% — tidak ada pergerakan kuat sebelumnya, jadi ini doji di tengah ranging yang datar, bukan doji di puncak pergerakan. Tanpa momentum sebelum, doji hanya mencerminkan pasar yang ragu-ragu tanpa arah.
+
+=== KESIMPULAN ===
+Dari 3 doji yang lolos penuh: 1 terkonfirmasi (gravestone di resistance, tapi hanya -0,05%
+pada candle+3 — konfirmasi lemah), 1 gagal (dragonfly di support yang +1-nya sempat menembus
+high doji lalu candle+3 jatuh -1,34%), 1 belum jelas (dragonfly di support yang close+1-nya
+tidak menembus high doji walau +3 naik +0,86%). Pelajaran L17: doji di level + pergerakan
+kuat + konfirmasi close candle berikut adalah TIGA syarat yang harus bersamaan — satu syarat
+hilang saja (seperti 8 doji lain di data ini) maka doji itu abaikan, dan bahkan ketiganya
+terpenuhi pun hasilnya tetap 1-1-1, jadi ukuran posisi kecil dan stop-loss wajib.
+
+=== KUIS RESMI PUTARAN 3 — L17 (server Space, reviewId 31) ===
+Pertanyaan: "ETH turun tajam selama tiga hari hingga menyentuh support kuat, lalu muncul
+dragonfly doji dengan lower shadow sangat panjang dan candle berikutnya ditutup hijau
+menembus high doji. Apa keputusan paling tepat bagi trader pemula?"
+Opsi [0]: "Langsung beli besar-besaran karena dragonfly doji pasti membalikkan tren"
+Opsi [1]: "Langsung short karena harga masih dalam tren turun"
+Opsi [2]: "Menganggapnya sebagai sinyal awal pembalikan yang terkonfirmasi, lalu mempertimbangkan
+           beli bertahap dengan stop-loss di bawah low doji dan risiko kecil"
+Opsi [3]: "Mengabaikan support dan membeli hanya karena candle berwarna hijau"
+PENALARAN (ditulis, bukan tebak):
+- Konteksnya memenuhi SEMUA syarat L17 sekaligus: (a) turun tajam 3 hari = pergerakan kuat
+  sebelum doji; (b) support KUAT yang disentuh = level yang teruji; (c) dragonfly doji =
+  lower shadow sangat panjang berarti penjual sempat menekan jauh ke bawah lalu pembeli
+  menolak dan menutup dekat high — penolakan bawah yang jelas; (d) candle berikutnya hijau
+  dan menutup DI ATAS high doji = konfirmasi yang disyaratkan L17 (penutupan menembus
+  high doji). Ini sinyal awal pembalikan yang TERKONFIRMASI — bukan sekadar doji mentah.
+- Opsi [2] benar karena: "sinyal awal" (bukan kepastian), "beli bertahap" (bukan all-in),
+  "stop-loss di bawah low doji" (ujung shadow = level invalidasi yang benar — jika low
+  doji jebol, penolakan itu gagal), dan "risiko kecil" (manajemen risiko pemula). Setiap
+  kata di opsi ini proporsional dengan kekuatan sinyal.
+- Opsi [0] salah: kata "pasti" dan "besar-besaran" — doji yang terkonfirmasi pun hanya
+  menaikkan probabilitas, tidak menjamin; data latihan ini sendiri menunjukkan dragonfly
+  di support yang terkonfirmasi +1 bisa gagal di +3 (idx 59: -1,34%).
+- Opsi [1] salah: short ke dalam support kuat yang baru saja menolak harga dengan konfirmasi
+  hijau = melawan sinyal; tren turun memang belum resmi berakhir, tapi entry short di titik
+  penolakan bawah adalah lokasi terburuk.
+- Opsi [3] salah: membeli "hanya karena hijau" mengabaikan support, jenis doji, dan
+  konfirmasi — warna hijau saja tanpa konteks adalah kesalahan dasar L9/L17.
+JAWABAN: indeks 2
+
+Paper only. Semua angka dihitung skrip ini dari klines publik Binance, bukan dikarang.

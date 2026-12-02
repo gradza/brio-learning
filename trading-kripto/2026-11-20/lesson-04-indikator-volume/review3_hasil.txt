@@ -1,0 +1,25 @@
+PELAJARAN 4 — PUTARAN 3 (REVIEW): INDIKATOR DI ETHUSDT H4
+Sumber: Binance public klines (https://data-api.binance.vision/api/v3/klines), ETHUSDT 4h
+Rentang: 2026-10-10 00:00 UTC s/d 2026-11-20 12:00 UTC (250 candle)
+Indikator: EMA 50 & EMA 200 (TREND), RSI(14) (MOMENTUM), volume vs rata-rata 20 (KONFIRMASI).
+
+No Waktu (UTC)             Close      EMA50     EMA200EMA50 vs 200      RSI        Vol  Vol rata2Arah   Dukungan?
+1  2026-11-12 04:00      2051.53    2165.44    2339.55di BAWAH        34.52   15473.59   43395.27turun  tidak (vol tipis)
+2  2026-11-14 08:00      1910.49    2077.49    2292.43di BAWAH        31.36   27768.01   45945.82naik   tidak (vol tipis)
+3  2026-11-16 12:00      1820.00    1971.80    2234.44di BAWAH        37.66   95037.67   65379.09naik   vol naik, lawan tren
+4  2026-11-18 12:00      1768.59    1909.63    2186.44di BAWAH        35.37   69134.62   53386.36turun  YA (tren+arah+vol)
+5  2026-11-20 12:00      1740.75    1855.55    2139.27di BAWAH        35.04   11975.46   53191.49turun  tidak (vol tipis)
+
+BACAAN PER MOMEN:
+1. 2026-11-12 04:00: close 2,051.53, EMA 50 di bawah EMA 200; RSI 34.52 (momentum condong turun); volume di bawah rata-rata 20.
+2. 2026-11-14 08:00: close 1,910.49, EMA 50 di bawah EMA 200; RSI 31.36 (momentum condong turun); volume di bawah rata-rata 20.
+3. 2026-11-16 12:00: close 1,820.00, EMA 50 di bawah EMA 200; RSI 37.66 (momentum condong turun); volume di atas rata-rata 20.
+4. 2026-11-18 12:00: close 1,768.59, EMA 50 di bawah EMA 200; RSI 35.37 (momentum condong turun); volume di atas rata-rata 20.
+5. 2026-11-20 12:00: close 1,740.75, EMA 50 di bawah EMA 200; RSI 35.04 (momentum condong turun); volume di bawah rata-rata 20.
+
+KESIMPULAN (dari angka di atas):
+EMA 50 di bawah EMA 200 di 5/5 momen; dukungan penuh (tren + arah harga + volume) di 1/5 momen.
+Rezim ETH H4: TREN TURUN, sejalan dengan BTC H4 di putaran 1 — penurunan ini menyeluruh di pasar kripto. RSI yang lama di bawah 40 di tren turun seperti ini sekali lagi membuktikan RSI oversold bukan sinyal beli: ia hanya mengukur kecepatan jatuh.
+BANDINGKAN DENGAN PUTARAN 1 & 2 (BTC): R1 BTC H4 — EMA 50 selalu di bawah EMA 200, RSI 23–39, dukungan penuh 1/5 momen. R2 BTC D1 — EMA cross lagging masih 'naik' sementara harga -28% dan RSI 19,95. R3 ETH H4 ini menutup lingkaran: indikator yang sama, dibaca dengan cara yang sama, di aset berbeda — dan yang paling membantu tetap HARGA (posisi harga vs EMA + struktur), dengan volume sebagai konfirmasi dan RSI hanya sebagai pengukur kecepatan. Satu indikator per fungsi membuat konflik antar indikator mudah dilacak sumbernya: tren vs momentum vs konfirmasi.
+KUIS REVIEW 3: dijawab dari isi soal yang dikembalikan generateReviewRound (tidak dapat dibaca subagent ini — lihat laporan).
+Catatan: paper/chart demo saja — bukan sinyal trading, bukan uang asli.

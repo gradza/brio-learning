@@ -1,0 +1,16 @@
+=== Laporan awal ===
+Joko (10A): rata-rata 82.00 — Lulus
+Kirana (10A): rata-rata 93.67 — Lulus
+Lukman (10B): rata-rata 70.00 — Remedial
+Maya (10B): rata-rata 85.67 — Lulus
+
+=== Laporan setelah tambah Nadia ===
+Joko (10A): rata-rata 82.00 — Lulus
+Kirana (10A): rata-rata 93.67 — Lulus
+Lukman (10B): rata-rata 70.00 — Remedial
+Maya (10B): rata-rata 85.67 — Lulus
+Nadia (10A): rata-rata 89.67 — Lulus
+
+Juara kelas: Kirana dengan rata-rata 93.67
+Uji nilai kosong: rata-rata 0, status Remedial — tidak error.
+TES L16 R3: semua pemeriksaan lulus (juara=Kirana 93.67, Lukman Remedial, kuis=[80,90,100]).

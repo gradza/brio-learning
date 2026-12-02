@@ -1,0 +1,102 @@
+Total candle H4: 200
+Rentang: 2026-10-19 03:00:00+07:00 s/d 2026-11-21 07:00:00+07:00 (WIB)
+Harga terakhir: 58307.00 USDT
+EMA20 terakhir: 61851.65 | harga DI BAWAH EMA20
+
+Jumlah swing terdeteksi: 55
+=== SWING 30 CANDLE TERAKHIR (konteks saat ini) ===
+16 Nov 19:00  LH (HIGH)  65,696.16
+16 Nov 19:00  HL (LOW)  63,905.01
+17 Nov 19:00  LH (HIGH)  65,447.00
+17 Nov 19:00  LL (LOW)  63,336.00
+19 Nov 03:00  LL (LOW)  62,062.97
+19 Nov 15:00  LH (HIGH)  64,080.80
+20 Nov 07:00  LL (LOW)  61,290.58
+20 Nov 23:00  LL (LOW)  57,778.35
+CATATAN: 30 candle terakhir didominasi LH/LL (downtrend) — tidak ada uptrend
+HH/HL yang bersih di jendela ini. Contoh CHoCH dicari di seluruh data di bawah.
+
+=== CHoCH BEARISH: penutupan di bawah HL terakhir setelah HH ===
+
+Uptrend: HL 81,200.00 (20 Oct 07:00) -> HH 83,439.00 (20 Oct 19:00)
+CHoCH: 24 Oct 03:00 close 81,189.43 MENEMBUS HL 81,200.00 (wick low 80,513.00) — penutupan, bukan wick saja
+  Retest pertama: 24 Oct 07:00 high 81,213.64 (menyentuh HL 81,200.00), close 80,977.92 -> DITOLAK (close kembali di bawah HL)
+  Setelah CHoCH: LH 81,033.69 (37); LL 79,220.74; 
+    +1 (24 Oct 07:00): close 80,977.92
+    +2 (24 Oct 11:00): close 80,732.01
+    +3 (24 Oct 15:00): close 80,599.41
+    +4 (24 Oct 19:00): close 79,803.75
+    +5 (24 Oct 23:00): close 80,489.11
+    +6 (25 Oct 03:00): close 80,888.16
+
+Uptrend: HL 81,322.22 (20 Oct 19:00) -> HH 84,898.00 (21 Oct 23:00)
+CHoCH: 23 Oct 23:00 close 81,282.33 MENEMBUS HL 81,322.22 (wick low 81,250.01) — penutupan, bukan wick saja
+  Retest pertama: 24 Oct 03:00 high 81,500.00 (menyentuh HL 81,322.22), close 81,189.43 -> DITOLAK (close kembali di bawah HL)
+  Setelah CHoCH: LH 81,033.69 (37); LL 80,513.00; 
+    +1 (24 Oct 03:00): close 81,189.43
+    +2 (24 Oct 07:00): close 80,977.92
+    +3 (24 Oct 11:00): close 80,732.01
+    +4 (24 Oct 15:00): close 80,599.41
+    +5 (24 Oct 19:00): close 79,803.75
+    +6 (24 Oct 23:00): close 80,489.11
+
+Uptrend: HL 79,506.00 (27 Oct 15:00) -> HH 81,300.00 (28 Oct 03:00)
+CHoCH: 30 Oct 03:00 close 77,991.89 MENEMBUS HL 79,506.00 (wick low 77,910.00) — penutupan, bukan wick saja
+  Retest: TIDAK ADA dalam 12 candle berikutnya — harga langsung menjauh ke bawah HL
+  Setelah CHoCH: LH 78,285.00 (81); LL 76,500.11; 
+    +1 (30 Oct 07:00): close 78,235.15
+    +2 (30 Oct 11:00): close 78,185.38
+    +3 (30 Oct 15:00): close 77,382.01
+    +4 (30 Oct 19:00): close 77,622.00
+    +5 (30 Oct 23:00): close 76,942.57
+    +6 (31 Oct 03:00): close 77,368.77
+
+Uptrend: HL 77,620.00 (02 Nov 03:00) -> HH 78,878.01 (02 Nov 07:00)
+CHoCH: 02 Nov 19:00 close 77,519.24 MENEMBUS HL 77,620.00 (wick low 77,298.28) — penutupan, bukan wick saja
+  Retest pertama: 02 Nov 23:00 high 77,685.74 (menyentuh HL 77,620.00), close 77,096.29 -> DITOLAK (close kembali di bawah HL)
+  Setelah CHoCH: LH 76,378.00 (112); LL 76,388.88; 
+    +1 (02 Nov 23:00): close 77,096.29
+    +2 (03 Nov 03:00): close 76,816.00
+    +3 (03 Nov 07:00): close 76,937.05
+    +4 (03 Nov 11:00): close 76,829.55
+    +5 (03 Nov 15:00): close 77,108.37
+    +6 (03 Nov 19:00): close 77,688.47
+
+Jumlah CHoCH bearish (uptrend HH/HL -> close di bawah HL): 4
+
+=== WICK-ONLY di bawah HL (bukan CHoCH) — contoh ===
+22 Oct 23:00 wick low 80,939.54 menembus HL 81,200.00, close kembali 81,494.39 — BUKAN CHoCH
+22 Oct 23:00 wick low 80,939.54 menembus HL 81,322.22, close kembali 81,494.39 — BUKAN CHoCH
+03 Nov 19:00 wick low 77,002.44 menembus HL 77,620.00, close kembali 77,688.47 — BUKAN CHoCH
+Contoh wick-only ditampilkan: 3
+
+=== KUIS PUTARAN 1 (verifikasi) ===
+Soal: "CHoCH dalam uptrend terjadi ketika apa?"
+Opsi 0: Harga menembus swing high baru ke atas
+Opsi 1: Harga menembus ke bawah swing low terakhir yang menandai higher low, melawan arah tren naik
+Opsi 2: Harga bergerak sideways tanpa menembus level apa pun
+Opsi 3: EMA 9 memotong EMA 21 ke atas
+Jawaban: indeks 1 — BENAR (cocok dengan quizAnswer=1 di lessons-2026-11-21.json
+dan dengan materi: CHoCH = penutupan di bawah HL terakhir, melawan tren).
+
+=== KESIMPULAN PUTARAN 1 ===
+- JUJUR: 30 candle terakhir BTC/USDT H4 (16-21 Nov) adalah downtrend LH/LL,
+  tidak ada uptrend HH/HL yang bersih di jendela itu. Contoh CHoCH diambil dari
+  data H4 yang sama tetapi di jendela sebelumnya (Okt-Nov), sesuai latihan yang
+  meminta "satu uptrend dengan HH dan HL" — bukan dipaksakan dari jendela turun.
+- Contoh utama: uptrend HL 81.200,00 (20 Okt 07:00) -> HH 83.439,00 (20 Okt 19:00).
+  CHoCH: 24 Okt 03:00, close 81.189,43 menembus HL 81.200,00 (penutupan, bukan
+  wick; wick low 80.513,00). Catatan jujur: penembusan hanya 10,57 di bawah HL —
+  tipis, sehingga konfirmasi retest penting.
+  Retest: 24 Okt 07:00, high 81.213,64 menyentuh HL, close 80.977,92 — DITOLAK,
+  close kembali di bawah HL (HL lama menjadi resistance). Setelah itu terbentuk
+  LH 81.033,69 dan LL 79.220,74 — reversal terkonfirmasi, harga TIDAK kembali naik
+  di atas HH. 6 close berikut: 80.977,92 / 80.732,01 / 80.599,41 / 79.803,75 /
+  80.489,11 / 80.888,16.
+- Contoh kedua (penguat): HL 79.506,00 (27 Okt 15:00) -> HH 81.300,00 (28 Okt 03:00);
+  CHoCH 30 Okt 03:00 close 77.991,89; TIDAK ADA retest dalam 12 candle berikut
+  (harga langsung menjauh ke bawah); lalu LH 78.285,00 dan LL 76.500,11.
+- Wick-only (bukan CHoCH): 22 Okt 23:00 wick low 80.939,54 menembus HL 81.200,00
+  tapi close kembali 81.494,39.
+- Total CHoCH bearish yang ditemukan di seluruh data H4: 4.
+- Paper only. Semua angka dari eksekusi r1_choch.py atas data/btcusdt_4h.json.

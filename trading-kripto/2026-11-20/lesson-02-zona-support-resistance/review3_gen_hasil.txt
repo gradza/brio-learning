@@ -1,0 +1,195 @@
+==============================================================================
+L2 PUTARAN 3 (reviewId 12) — ZONA SUPPORT & RESISTANCE: H4 -> H1
+Pasangan: ETH/USDT | Timeframe utama: H4 | Perhalusan: H1
+Sumber data: Binance public REST API (data-api.binance.vision/api/v3/klines)
+Waktu pengambilan data (server Binance): 2026-11-20 12:56:50 UTC = 2026-11-20 19:56:50 WIB
+Harga terakhir (close H4 terakhir yang sudah tutup, 2026-11-20 08:00 UTC): $1749.02
+Mode: DEMO/CHART SAJA — paper trading/analisis, tanpa uang asli, tanpa API key live.
+==============================================================================
+
+LANGKAH 1 — SWING HIGH/LOW H4 (fractal 2-candle, 20 hari terakhir)
+------------------------------------------------------------------------------
+Swing high H4:
+    2026-11-01 08:00 UTC  $2278.00
+    2026-11-02 00:00 UTC  $2317.84
+    2026-11-03 12:00 UTC  $2309.00
+    2026-11-04 12:00 UTC  $2450.00
+    2026-11-06 20:00 UTC  $2254.26
+    2026-11-07 08:00 UTC  $2251.54
+    2026-11-08 12:00 UTC  $2246.00
+    2026-11-09 12:00 UTC  $2151.90
+    2026-11-11 16:00 UTC  $2103.78
+    2026-11-13 12:00 UTC  $1989.11
+    2026-11-15 08:00 UTC  $1845.18
+    2026-11-15 20:00 UTC  $1842.85
+    2026-11-16 12:00 UTC  $1866.89
+    2026-11-17 04:00 UTC  $1843.49
+    2026-11-17 20:00 UTC  $1836.00
+    2026-11-19 12:00 UTC  $1817.57
+Swing low H4:
+    2026-11-01 20:00 UTC  $2247.84
+    2026-11-02 16:00 UTC  $2237.38
+    2026-11-03 04:00 UTC  $2241.15
+    2026-11-04 00:00 UTC  $2226.44
+    2026-11-05 20:00 UTC  $2206.28
+    2026-11-06 12:00 UTC  $2210.00
+    2026-11-07 20:00 UTC  $2223.15
+    2026-11-08 20:00 UTC  $2060.00
+    2026-11-10 12:00 UTC  $2006.00
+    2026-11-11 20:00 UTC  $2035.83
+    2026-11-12 12:00 UTC  $1983.82
+    2026-11-13 04:00 UTC  $1895.95
+    2026-11-14 00:00 UTC  $1878.00
+    2026-11-15 00:00 UTC  $1711.08
+    2026-11-16 12:00 UTC  $1787.11
+    2026-11-17 12:00 UTC  $1751.39
+    2026-11-18 16:00 UTC  $1732.83
+
+LANGKAH 2 — 4 ZONA H4 (kotak dari swing high/low, memperhatikan body & ekor)
+------------------------------------------------------------------------------
+  R2 RESISTANCE $1836 - $1867  (lebar $31)
+      Klaster swing high 1836.00/1842.85/1843.49/1845.18/1866.89 (15-17 Nov).
+  R1 RESISTANCE $1805 - $1818  (lebar $13)
+      Swing high 1817.57 + high 1805.89/1811.44/1813.59 (18-19 Nov). JUGA FLIP ZONE.
+  S1 SUPPORT    $1743 - $1756  (lebar $13)
+      Klaster swing low 1743.10/1748.51/1750.63/1751.39/1756.00 (17-20 Nov).
+  S2 SUPPORT    $1717 - $1736  (lebar $19)
+      Klaster swing low 1717.82/1723.52/1732.83/1736.28 (18-20 Nov). Low lama 1711.08 (15 Nov) tepat di bawah zona.
+
+ZONA R2 — RESISTANCE $1836-$1867
+------------------------------------------------------------------------------
+  Sentuhan ketat H4 (rejection, candle berurutan = 1 sentuhan): 5x
+    - 2026-11-14 16:00 s/d 2026-11-14 20:00 UTC (2 candle) ekstrem $1858.25 | pantulan 2 candle berikut: $76.0
+    - 2026-11-15 08:00 s/d 2026-11-15 12:00 UTC (2 candle) ekstrem $1845.18 | pantulan 2 candle berikut: $20.8
+    - 2026-11-15 20:00 s/d 2026-11-16 00:00 UTC (2 candle) ekstrem $1842.85 | pantulan 2 candle berikut: $36.7
+    - 2026-11-16 12:00 s/d 2026-11-17 04:00 UTC (5 candle) ekstrem $1866.89 | pantulan 2 candle berikut: $81.4
+    - 2026-11-17 20:00 s/d 2026-11-17 20:00 UTC (1 candle) ekstrem $1836.00 | pantulan 2 candle berikut: $30.8
+  Perhalusan H1 (sejak 17 Nov 2026): 2 sentuhan ketat; sub-zona paling sering bereaksi: $1836-$1840 (bin 4 USDT terbanyak: $1836-1840 (4x), $1840-1844 (1x))
+  BATAS ATAS ($1867) lebih dihormati: hanya 0 close H1 di atasnya (dari candle H1 yang menyentuh zona), vs 5 close H1 yang kembali di bawah batas bawah ($1836) = rejection penuh.
+  Volume rata-rata candle sentuhan H1: 11245 vs rata-rata semua H1 sejak 17 Nov: 13378 (-16%)
+  Pantulan MELEMAH: pertama $76.0 -> terakhir $30.8 (<50% pantulan pertama).
+
+ZONA R1 — RESISTANCE $1805-$1818
+------------------------------------------------------------------------------
+  Sentuhan ketat H4 (rejection, candle berurutan = 1 sentuhan): 6x
+    - 2026-11-14 20:00 s/d 2026-11-14 20:00 UTC (1 candle) ekstrem $1839.68 | pantulan 2 candle berikut: $57.4
+    - 2026-11-15 04:00 s/d 2026-11-15 04:00 UTC (1 candle) ekstrem $1823.56 | pantulan 2 candle berikut: $12.8
+    - 2026-11-17 12:00 s/d 2026-11-17 16:00 UTC (2 candle) ekstrem $1833.08 | pantulan 2 candle berikut: $27.9
+    - 2026-11-18 08:00 s/d 2026-11-18 12:00 UTC (2 candle) ekstrem $1817.50 | pantulan 2 candle berikut: $61.5
+    - 2026-11-19 04:00 s/d 2026-11-19 04:00 UTC (1 candle) ekstrem $1811.44 | pantulan 2 candle berikut: $29.5
+    - 2026-11-19 12:00 s/d 2026-11-19 12:00 UTC (1 candle) ekstrem $1817.57 | pantulan 2 candle berikut: $60.2
+  Perhalusan H1 (sejak 17 Nov 2026): 10 sentuhan ketat; sub-zona paling sering bereaksi: $1812-$1816 (bin 4 USDT terbanyak: $1812-1816 (7x), $1816-1820 (7x), $1804-1808 (6x))
+  BATAS ATAS ($1818) lebih dihormati: hanya 0 close H1 di atasnya (dari candle H1 yang menyentuh zona), vs 8 close H1 yang kembali di bawah batas bawah ($1805) = rejection penuh.
+  Volume rata-rata candle sentuhan H1: 14862 vs rata-rata semua H1 sejak 17 Nov: 13378 (+11%)
+  Pantulan MENGUAT: pertama $57.4 -> terakhir $60.2.
+
+ZONA S1 — SUPPORT $1743-$1756
+------------------------------------------------------------------------------
+  Sentuhan ketat H4 (rejection, candle berurutan = 1 sentuhan): 4x
+    - 2026-11-14 20:00 s/d 2026-11-15 00:00 UTC (2 candle) ekstrem $1711.08 | pantulan 2 candle berikut: $112.6
+    - 2026-11-17 12:00 s/d 2026-11-17 12:00 UTC (1 candle) ekstrem $1751.39 | pantulan 2 candle berikut: $73.5
+    - 2026-11-18 12:00 s/d 2026-11-18 20:00 UTC (3 candle) ekstrem $1732.83 | pantulan 2 candle berikut: $71.5
+    - 2026-11-19 16:00 s/d 2026-11-19 20:00 UTC (2 candle) ekstrem $1736.28 | pantulan 2 candle berikut: $16.5
+  Perhalusan H1 (sejak 17 Nov 2026): 9 sentuhan ketat; sub-zona paling sering bereaksi: $1748-$1752 (bin 4 USDT terbanyak: $1748-1752 (6x), $1744-1748 (4x), $1736-1740 (4x))
+  BATAS BAWAH ($1743) lebih dihormati: hanya 4 close H1 di bawahnya (dari candle H1 yang menyentuh zona), vs 12 close H1 yang kembali di atas batas atas ($1756) = pantulan penuh.
+  Volume rata-rata candle sentuhan H1: 18027 vs rata-rata semua H1 sejak 17 Nov: 13378 (+35%)
+  Pantulan MELEMAH: pertama $112.6 -> terakhir $16.5 (<50% pantulan pertama).
+
+ZONA S2 — SUPPORT $1717-$1736
+------------------------------------------------------------------------------
+  Sentuhan ketat H4 (rejection, candle berurutan = 1 sentuhan): 3x
+    - 2026-11-14 20:00 s/d 2026-11-15 00:00 UTC (2 candle) ekstrem $1711.08 | pantulan 2 candle berikut: $112.6
+    - 2026-11-18 16:00 s/d 2026-11-18 16:00 UTC (1 candle) ekstrem $1732.83 | pantulan 2 candle berikut: $61.1
+    - 2026-11-20 00:00 s/d 2026-11-20 04:00 UTC (2 candle) ekstrem $1717.82 | pantulan 2 candle berikut: $31.2
+  Perhalusan H1 (sejak 17 Nov 2026): 3 sentuhan ketat; sub-zona paling sering bereaksi: $1732-$1736 (bin 4 USDT terbanyak: $1732-1736 (2x), $1720-1724 (2x), $1724-1728 (1x))
+  BATAS BAWAH ($1717) lebih dihormati: hanya 0 close H1 di bawahnya (dari candle H1 yang menyentuh zona), vs 4 close H1 yang kembali di atas batas atas ($1736) = pantulan penuh.
+  Volume rata-rata candle sentuhan H1: 23291 vs rata-rata semua H1 sejak 17 Nov: 13378 (+74%)
+  Pantulan MELEMAH: pertama $112.6 -> terakhir $31.2 (<50% pantulan pertama).
+
+LANGKAH 3 — FLIP ZONE: R1 $1805-$1818 (support lama -> resistance)
+------------------------------------------------------------------------------
+  FASE A — sebagai SUPPORT (5 kelompok sentuhan, harga di atas zona):
+    - 2026-11-14 16:00 s/d 2026-11-14 16:00 UTC: low $1811.29, close kembali $1835.09 (di atas batas atas $1818) -> support menahan.
+    - 2026-11-15 00:00 s/d 2026-11-15 00:00 UTC: low $1711.08, close kembali $1818.81 (di atas batas atas $1818) -> support menahan.
+    - 2026-11-15 08:00 s/d 2026-11-15 08:00 UTC: low $1777.45, close kembali $1823.69 (di atas batas atas $1818) -> support menahan.
+    - 2026-11-15 16:00 s/d 2026-11-16 04:00 UTC: low $1803.05, close kembali $1821.50 (di atas batas atas $1818) -> support menahan.
+    - 2026-11-16 12:00 s/d 2026-11-17 08:00 UTC: low $1785.81, close kembali $1822.29 (di atas batas atas $1818) -> support menahan.
+  FASE B — PENEMBUSAN (breakdown):
+    - 2026-11-17 12:00 UTC: O$1822.30 H$1833.08 L$1751.39 C$1785.45 — close di bawah batas bawah zona ($1805).
+    - 2026-11-17 16:00 UTC: O$1785.44 H$1805.60 L$1767.30 C$1791.14 — close di bawah batas bawah zona ($1805).
+  FASE B2 — PERCOBAAN RECLAIM YANG GAGAL:
+    - 2026-11-17 20:00 UTC: O$1791.13 H$1836.00 L$1788.81 C$1824.88 — harga sempat
+      close KEMBALI di atas $1818, tetapi keesokan harinya close H4 kembali masuk
+      zona (18 Nov 00:00 C$1805.16; 04:00 C$1817.24, keduanya DI DALAM zona) lalu
+      18 Nov 08:00 C$1801.22 kembali di bawah $1805 — reclaim gagal, zona resmi
+      bertukar peran.
+  FASE C — sebagai RESISTANCE (3 retest ketat sejak 18 Nov 08:00 UTC):
+    - 2026-11-18 08:00 s/d 2026-11-18 12:00 UTC: high $1817.50, close kembali $1768.59 (di bawah $1805), pantulan $61.5 -> resistance menolak.
+    - 2026-11-19 04:00 s/d 2026-11-19 04:00 UTC: high $1811.44, close kembali $1804.28 (di bawah $1805), pantulan $29.5 -> resistance menolak.
+    - 2026-11-19 12:00 s/d 2026-11-19 12:00 UTC: high $1817.57, close kembali $1781.89 (di bawah $1805), pantulan $60.2 -> resistance menolak.
+    - Penetrasi parsial 2026-11-19 08:00 UTC: high $1813.59 tetapi close $1807.34 (DI DALAM zona) — pembeli sempat masuk zona, gagal close di atasnya.
+  BUKTI FLIP LENGKAP: 5 kelompok support menahan (14-17 Nov) -> breakdown
+  + close di bawah zona (17 Nov) -> 1 reclaim gagal (17 Nov malam) -> 3 retest
+  ketat sebagai resistance + 1 penetrasi parsial (18-19 Nov), dan sejak
+  harga kembali ke bawah zona (18 Nov 08:00 UTC) hanya ada 0 close H1 di atas
+  $1818 (batas atas zona).
+
+LANGKAH 4 — PERINGKAT KEKUATAN ZONA (terkuat -> paling rapuh)
+------------------------------------------------------------------------------
+  1. R1 resistance $1805-$1818 — TERKUAT. 5 kelompok support + 3 retest ketat sebagai
+     resistance (+1 penetrasi parsial, +1 reclaim gagal) = interaksi terbanyak;
+     pantulan retest tetap besar ($61.5 / $29.5 / $60.2); 0 close H1 di atas $1818
+     sejak 18 Nov 08:00 UTC; flip terkonfirmasi dua arah. Zona acuan utama saat ini.
+  2. S2 support $1717-$1736 — KUAT. 3 sentuhan ketat; pantulan terakhir $31.2 (low
+     $1717.82 -> close $1752.78); volume reaksi H1 +74% di atas rata-rata; 0 close H1
+     di bawah $1717 sejak 17 Nov. Catatan: pantulan mengecil (112.6 -> 61.1 -> 31.2),
+     jadi kekuatannya perlu dipantau, belum rapuh.
+  3. R2 resistance $1836-$1867 — KUAT HISTORIS, TAPI JAUH. 5 sentuhan ketat, pantulan
+     terakhir $30.8, tetapi terakhir diuji 17 Nov 20:00 dan harga kini ~$95 di bawahnya;
+     sub-zona tersibuk $1836-$1840. Relevan hanya bila harga reli besar ke atas.
+  4. S1 support $1743-$1756 — PALING RAPUH. 4 sentuhan ketat, tapi pantulan terakhir
+     hanya $16.5 (dari $71.5-$73.5 sebelumnya) DAN 3 candle H4 terakhir (20 Nov 00:00,
+     04:00, 08:00 UTC) close-nya DI DALAM zona ($1746.17 / $1752.78 / $1749.02), bukan
+     di atasnya — plus 4 close H1 di bawah $1743 pada 19-20 Nov (terakhir 20 Nov 05:00
+     C$1741.54). Zona sedang 'diserap', bukan lagi menolak dengan bersih.
+
+LANGKAH 5 — RENCANA PAPER TRADE TERTULIS (zona terkuat: R1 $1805-$1818)
+------------------------------------------------------------------------------
+  Konteks: harga saat ini ~$1749.02, BERADA DI BAWAH zona R1. Bias: netral-bearish
+  selama harga di bawah $1818; tidak ada posisi terbuka (paper saja).
+  SKENARIO A — Retest + rejection di H1 (rencana utama, PAPER SHORT):
+    Jika harga naik ke $1805-$1818 lalu H1 menunjukkan rejection yang jelas
+    (upper wick panjang / bearish engulfing / close H1 kembali di bawah $1805),
+    MAKA paper short di close H1 konfirmasi, stop-loss paper di atas $1818
+    (misalnya $1826, di atas batas atas + buffer), target pertama S1 $1756,
+    target kedua S2 $1736. Alasan: zona terkuat, 0 close H1 di atas $1818 sejak
+    18 Nov 08:00 UTC, dan pantulan retest terakhir masih $60.2.
+  SKENARIO B — Close menembus zona (breakout):
+    Jika candle H4 CLOSE di atas $1818, MAKA rencana short BATAL — jangan short
+    ke dalam breakout. Ganti rencana: tunggu retest $1818 dari atas; bila retest
+    tertahan (close H1 di atas $1818), zona flip kembali menjadi support dan baru
+    dipertimbangkan paper long dengan stop di bawah $1805. Tanpa retest yang
+    tertahan, tetap menunggu (no-trade).
+  KAPAN RENCANA BATAL (invalidasi):
+    - H4 close di atas $1826 (di atas zona + buffer) -> short plan batal total.
+    - H1 close di atas $1818 dengan body besar + volume di atas rata-rata ->
+      breakout dianggap kuat, short plan batal.
+    - Harga close H4 di bawah $1717 (jebol S2) sebelum sempat retest R1 -> konteks
+      berubah menjadi breakdown lanjutan; rencana retest R1 ditunda, evaluasi ulang.
+    - Skenario A TIDAK dieksekusi bila rejection H1 tidak jelas (misalnya candle
+      hanya menyentuh $1805 lalu close di dalam zona): menunggu konfirmasi adalah
+      bagian dari rencana, bukan keraguan.
+
+==============================================================================
+KUIS PUTARAN 3 (reviewId 12)
+Soal: chart H4 ETH/USDT, zona resistance $3.200-$3.260 sudah 3 kali menolak
+      harga. Pada sentuhan ketiga, harga hanya turun sedikit dan candle H4 menutup
+      sangat dekat dengan batas atas zona. Interpretasi + langkah paper trading?
+CATATAN: soal ini HIPOTETIS — harga ETH/USDT saat ini ~$1749.02, bukan $3.200.
+      Prinsip yang diuji (zona melemah saat pantulan mengecil & close makin dekat
+      batas) TETAP berlaku dan terlihat juga pada zona S1 nyata di atas.
+JAWABAN: indeks 1
+  "Zona kemungkinan melemah karena pembeli makin menyerap tekanan jual; jangan
+   langsung short, tunggu konfirmasi rejection yang jelas atau breakout dengan
+   candle close di atas $3.260 sebelum mengubah rencana."
+==============================================================================

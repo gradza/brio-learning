@@ -1,0 +1,57 @@
+Data: BTC/USDT H4, 200 candle, 2026-10-18 20:00:00+00:00 s/d 2026-11-21 00:00:00+00:00 (UTC)
+Close pertama: 82116.00 | Close terakhir: 58307.00
+
+--- Posisi akhir (candle terakhir, 2026-11-21 00:00 UTC) ---
+  Harga 58307.00 DI BAWAH EMA 9 60286.55 (deviasi -3.28%)
+  Harga 58307.00 DI BAWAH EMA 21 61964.17 (deviasi -5.90%)
+  Harga 58307.00 DI BAWAH EMA 50 64849.41 (deviasi -10.09%)
+  Harga 58307.00 DI BAWAH EMA 200 72862.98 (deviasi -19.98%)
+Susunan EMA dari atas ke bawah: EMA 200 72863 > EMA 50 64849 > EMA 21 61964 > EMA 9 60287
+-> Susunan terbalik (EMA 9 paling bawah, EMA 200 paling atas) = rezim BEARISH yang selaras: tren pendek, menengah, dan panjang semua turun.
+
+--- Sepanjang 200 candle: % waktu harga di atas tiap EMA ---
+  EMA 9: 56/200 candle (28%) di atas
+  EMA 21: 32/200 candle (16%) di atas
+  EMA 50: 27/200 candle (14%) di atas
+  EMA 200: 17/200 candle (8%) di atas
+
+--- Persilangan EMA 9/21 (semua yang terdeteksi) ---
+Total persilangan EMA 9/21: 9
+  2026-10-19 20:00 UTC | DEATH (9 ke bawah 21) | close 81938.40 | EMA9 82121.69 | EMA21 82144.54 | EMA200 82122.22
+  2026-10-20 16:00 UTC | GOLDEN (9 ke atas 21) | close 82606.01 | EMA9 82163.50 | EMA21 82137.70 | EMA200 82120.68
+  2026-10-22 12:00 UTC | DEATH (9 ke bawah 21) | close 81681.69 | EMA9 82647.00 | EMA21 82663.94 | EMA200 82221.57
+  2026-10-28 04:00 UTC | GOLDEN (9 ke atas 21) | close 81082.00 | EMA9 80666.72 | EMA21 80626.56 | EMA200 81774.74
+  2026-10-29 04:00 UTC | DEATH (9 ke bawah 21) | close 79861.89 | EMA9 80592.01 | EMA21 80648.71 | EMA200 81715.01
+  2026-10-29 12:00 UTC | GOLDEN (9 ke atas 21) | close 81777.74 | EMA9 80761.64 | EMA21 80711.78 | EMA200 81700.42
+  2026-10-29 20:00 UTC | DEATH (9 ke bawah 21) | close 77991.89 | EMA9 80221.61 | EMA21 80475.83 | EMA200 81655.12
+  2026-11-04 12:00 UTC | GOLDEN (9 ke atas 21) | close 80296.01 | EMA9 78162.92 | EMA21 77939.06 | EMA200 80516.63
+  2026-11-05 20:00 UTC | DEATH (9 ke bawah 21) | close 76088.01 | EMA9 77951.39 | EMA21 78189.83 | EMA200 80380.52
+
+--- 3 momen persilangan pertama: searah EMA 200? Hasil 5 candle berikut? ---
+  2026-10-19 20:00 UTC | DEATH (9 ke bawah 21)
+    Harga 81938.40 vs EMA200 82122.22 -> di bawah EMA 200 -> SEARAH EMA 200
+    5 candle berikut: close 82606.01 (+0.81%), high 82617.68, low 81504.32 -> BERBALIK / gagal lanjut
+  2026-10-20 16:00 UTC | GOLDEN (9 ke atas 21)
+    Harga 82606.01 vs EMA200 82120.68 -> di atas EMA 200 -> SEARAH EMA 200
+    5 candle berikut: close 84540.01 (+2.34%), high 84540.01, low 82733.82 -> lanjut searah cross
+  2026-10-22 12:00 UTC | DEATH (9 ke bawah 21)
+    Harga 81681.69 vs EMA200 82221.57 -> di bawah EMA 200 -> SEARAH EMA 200
+    5 candle berikut: close 81726.10 (+0.05%), high 81889.32, low 81416.09 -> BERBALIK / gagal lanjut
+
+--- Statistik semua persilangan EMA 9/21 (hasil 5 candle berikut) ---
+  SEARAH: 7 cross, 4 lanjut searah setelah 5 candle (57%), rata-rata return 5 candle -0.83%
+  MELAWAN: 2 cross, 1 lanjut searah setelah 5 candle (50%), rata-rata return 5 candle -0.70%
+
+--- Ringkasan ---
+- Rezim akhir: harga di bawah SEMUA EMA (9/21/50/200) dengan susunan terbalik
+  EMA 200 > EMA 50 > EMA 21 > EMA 9 = bearish selaras.
+- Cross EMA 9/21 yang MELAWAN EMA 200 (harga di bawah EMA 200 tapi golden cross)
+  adalah whipsaw: materi mengingatkan EMA 9/21 buruk di sideways dan golden/death
+  cross sering muncul setelah sebagian besar pergerakan terjadi (lagging).
+- Catatan data: EMA 200 di awal periode masih pemanasan (seed = close pertama);
+  cross di 19-20 Okt jangan dibaca sebagai sinyal rezim.
+
+Kuis R1: indeks 1 — "EMA 50/200 dan posisi harga terhadap EMA 200".
+Cocok dengan quizAnswer 1 di lessons JSON dan dengan materi (EMA 50/200 +
+posisi harga terhadap EMA 200 membaca rezim jangka panjang; EMA 9/21 hanya
+tren pendek). Jawaban BENAR.

@@ -1,0 +1,2 @@
+app.acme-lab.local
+mobile.acme-lab.local

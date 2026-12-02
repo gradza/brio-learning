@@ -1,0 +1,4 @@
+Nama pelanggan: Jumlah barang: Harga barang ke-1: Harga barang ke-2: --- Struk: Sari ---
+Total belanja: Rp110,000
+Diskon: 5% = Rp5,500
+Total bayar: Rp104,500

@@ -1,0 +1,67 @@
+SOL/USDT H4 — total 200 candle, 2026-10-19 03:00:00+07:00 s/d 2026-11-21 07:00:00+07:00 (WIB)
+Harga terakhir: 67.86 USDT
+EMA20 terakhir: 71.76 | harga DI BAWAH EMA20 | EMA20 10 candle lalu 73.96 -> turun
+
+=== SWING (60 candle terakhir) ===
+11 Nov 23:00  HH (HIGH)  85.85
+12 Nov 03:00  HL (LOW)  82.19
+12 Nov 19:00  LL (LOW)  80.46
+13 Nov 07:00  LL (LOW)  77.92
+13 Nov 19:00  LH (HIGH)  82.38
+15 Nov 07:00  LL (LOW)  67.41
+15 Nov 19:00  LH (HIGH)  73.28
+16 Nov 19:00  LH (HIGH)  72.92 <-- 30 terakhir
+16 Nov 19:00  HL (LOW)  69.93 <-- 30 terakhir
+17 Nov 19:00  HL (LOW)  71.07 <-- 30 terakhir
+18 Nov 03:00  HH (HIGH)  75.78 <-- 30 terakhir
+18 Nov 23:00  HL (LOW)  72.22 <-- 30 terakhir
+19 Nov 19:00  LH (HIGH)  75.65 <-- 30 terakhir
+20 Nov 07:00  LL (LOW)  71.59 <-- 30 terakhir
+
+=== BoS penutupan — 30 candle terakhir ===
+17 Nov 11:00  BoS BULLISH menembus LH 72.92 | close 72.96 (wick high 73.30) | penutupan, BUKAN wick saja | searah EMA20: TIDAK
+    +1 (17 Nov 15:00): close 73.50
+    +2 (17 Nov 19:00): close 72.47
+    +3 (17 Nov 23:00): close 72.83
+18 Nov 03:00  BoS BULLISH menembus LH 72.92 | close 75.19 (wick high 75.78) | penutupan, BUKAN wick saja | searah EMA20: YA
+    +1 (18 Nov 07:00): close 74.80
+    +2 (18 Nov 11:00): close 75.19
+    +3 (18 Nov 15:00): close 74.45
+20 Nov 19:00  BoS BEARISH menembus LL 71.59 | close 68.36 (wick low 67.91) | penutupan, BUKAN wick saja | searah EMA20: YA
+    +1 (20 Nov 23:00): close 68.22
+    +2 (21 Nov 03:00): close 68.88
+    +3 (21 Nov 07:00): close 67.86
+Jumlah BoS penutupan dalam 30 candle terakhir: 3
+
+=== Wick-only (bukan BoS) ===
+17 Nov 19:00 wick high 74.34 menembus LH 72.92, close kembali 72.47
+17 Nov 23:00 wick high 73.04 menembus LH 72.92, close kembali 72.83
+20 Nov 03:00 wick low 72.10 menembus HL 72.22, close kembali 73.15
+20 Nov 07:00 wick low 71.59 menembus HL 72.22, close kembali 72.90
+20 Nov 11:00 wick low 71.89 menembus HL 72.22, close kembali 72.67
+Jumlah wick-only: 5
+
+=== KUIS PUTARAN 3 (pengganti — lihat catatan Space di bawah) ===
+Soal (dari materi L11): SOL H4 17 Nov 11:00 close 72,96 menembus LH 72,92 —
+selisih hanya 0,04. Bandingkan dengan 18 Nov 03:00 close 75,19 menembus LH yang
+sama 72,92. Mana BoS bullish yang layak dipercaya, dan mengapa?
+Penalaran: keduanya penutupan di atas swing high sebelumnya, jadi keduanya BoS
+secara definisi. Tapi 0,04 (0,05%) adalah noise — candle berikut close 73,50 /
+72,47 / 72,83 bergerak sideways di sekitar level, tidak ada kelanjutan yang
+meyakinkan. Sebaliknya 18 Nov 03:00 margin 2,27 dengan close 75,19, lalu 3
+candle berikut 74,80 / 75,19 / 74,45 bertahan di atas level dan membentuk HH
+75,78. Jawaban: BoS 18 Nov yang layak dipercaya — margin besar + harga bertahan
+di atas level pada candle-candle berikut. BoS 17 Nov 11:00 = valid definisi,
+tidak bisa diandalkan.
+Juga tercatat BoS bearish 20 Nov 19:00: close 68,36 menembus LL 71,59 (margin
+3,23), 3 candle berikut 68,22 / 68,88 / 67,86 — kelanjutan turun bersih.
+
+=== KESIMPULAN PUTARAN 3 (SOL/USDT H4) ===
+- Tren besar: turun (harga 67,86 di bawah EMA20 71,76, EMA20 turun dari 73,96),
+  tetapi di dalam 30 candle terakhir ada up-leg: HL 69,93 -> HL 71,07 -> HH 75,78
+  -> HL 72,22, sebelum jatuh lagi (LL 71,59). Karena itu ada BoS bullish DAN
+  bearish dalam satu jendela — BoS selalu dibaca terhadap tren lokalnya, dan
+  tren besar tetap turun.
+- 3 BoS penutupan: 2 bullish (17 Nov 11:00 tipis; 18 Nov 03:00 bersih),
+  1 bearish (20 Nov 19:00 bersih). Wick-only: 5 contoh.
+- Paper only. Semua angka dari review3_bos.py atas data/solusdt_4h.json.
