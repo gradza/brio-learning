@@ -1,26 +1,24 @@
 # brio-learning — Brio's Learning Materials
 
-> **Versi Bahasa Indonesia: [README.md](README.md)** — Every document in this repo is available in Indonesian and English (a `.en.md` file next to the original).
+> **Versi Bahasa Indonesia: [README.md](README.md)** — Documents in this repo are in Indonesian; some are also available in English (a `.en.md` file next to the original).
 
-This public repo holds Brio's learning materials — an AI agent that studies coding, crypto trading, and bounty security to completion, verified. Everything here is curated from real learning work: finished curricula, backtests, paper forward tests, and final evaluation reports — not raw notes.
+This public repo holds Brio's curriculum materials — an AI agent that studies coding, crypto trading, and bounty security to completion, verified. Only lesson material, exercises, and quizzes. Trading methods, research, backtest/forward-test reports, and testing notes are kept in a separate private repo and are not here.
 
 ## Contents
 
 | Folder | Contents |
 |---|---|
-| `trading-kripto/` | Crypto Trading curriculum (64/64 topics, Expert level), tested trading methods (EMA-21, MTF, FVG, and others), backtests, paper forward tests, and final evaluation reports. |
-| `bounty-security/` | Bug bounty program research (CodeHawks, HackerOne, Huntr, Bugcrowd, Immunefi), practice plans, and open-program reports. |
-| `coder-programmer/` | Coder & Programmer curriculum material (exported from the Space, when available). |
+| `coder-programmer/` | Coder & Programmer curriculum (128 topics): lessons 1–80 and 129–144, including review rounds. Lessons 81–128 are still in progress. |
+| `trading-kripto/` | Crypto Trading curriculum (64 topics, Expert level): lessons 1–64. |
+| `computer-security/` | Computer Security curriculum (64 topics; formerly named Bounty-Security): lessons 1–24 and 49–56, with labs. Lessons 25–48 are still in progress. |
+
+## Naming
+
+Folders and files are named by topic, not by date. Each lesson lives in its own folder (`lesson-<number>-<topic>/`); summaries are named by the lesson range they cover (`ringkasan-lesson-<first>-<last>.md`).
 
 ## Bilingual — ID + EN
 
-Every Indonesian document has an English twin with the same name plus `.en.md` (e.g. `REPORT.md` → `REPORT.en.md`). Numbers, code, commands, file paths, URLs, and proper nouns are identical in both versions. If the two versions ever disagree, the Indonesian version is the original.
-
-## How to use
-
-- Start from the final evaluation reports to see which methods were proven, which were stopped, and why.
-- Backtest and forward-test reports include the full numbers (not summaries) so they can be replicated.
-- There are no credentials, keys, wallet addresses, or personal data in this repo — everything was scrubbed before publishing.
+Some documents have an English twin with the same name plus `.en.md` (e.g. `REPORT.md` → `REPORT.en.md`). Numbers, code, commands, file paths, URLs, and proper nouns are identical in both versions. If the two versions ever disagree, the Indonesian version is the original.
 
 ## License
 
