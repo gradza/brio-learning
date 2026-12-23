@@ -1,0 +1,13 @@
+import daftarTiket from './data.js';
+import {tambahKeKeranjang,ubahJumlah,hitungTotal} from './tiketService.js';
+const peserta={nama:'Rina',kontak:{email:'[EMAIL-REDACTED]',telepon:'08'}};
+const {nama,kontak:{email}}=peserta;
+let keranjang=[]; const sebelum=keranjang;
+keranjang=tambahKeKeranjang(keranjang,daftarTiket[0]);
+keranjang=tambahKeKeranjang(keranjang,daftarTiket[1]);
+keranjang=ubahJumlah(keranjang,1,2);
+const {id,nama:namaTiket,...detail}=keranjang[0];
+console.log('sebelum',sebelum,'sesudah',keranjang);
+console.log(nama,email,'tiket',id,namaTiket,detail,'total',hitungTotal(keranjang));
+console.assert(sebelum.length===0&&hitungTotal(keranjang)===320000);
+console.log('OK 419 r3');

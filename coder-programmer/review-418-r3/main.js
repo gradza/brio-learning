@@ -1,0 +1,14 @@
+let halamanSaatIni=null; const stackKembali=[],stackMaju=[],antreanUnduhan=[];
+const tampil=()=>console.log({halamanSaatIni,stackKembali,stackMaju,antreanUnduhan});
+const kunjungi=url=>{if(halamanSaatIni)stackKembali.push(halamanSaatIni);halamanSaatIni=url;stackMaju.length=0;tampil();};
+const kembali=()=>{if(!stackKembali.length)return console.log('Tidak ada halaman kembali');
+ stackMaju.push(halamanSaatIni);halamanSaatIni=stackKembali.pop();tampil();};
+const maju=()=>{if(!stackMaju.length)return console.log('Tidak ada halaman maju');
+ stackKembali.push(halamanSaatIni);halamanSaatIni=stackMaju.pop();tampil();};
+kunjungi('beranda');kunjungi('artikel');kunjungi('video');
+kembali();kembali();maju();kunjungi('profil');maju();
+console.assert(halamanSaatIni==='profil'&&stackMaju.length===0);
+antreanUnduhan.push('laporan.pdf','foto.zip','video.mp4');
+console.log('Proses',antreanUnduhan.shift(),'berikutnya',antreanUnduhan[0],'sisa',antreanUnduhan);
+console.assert(antreanUnduhan[0]==='foto.zip');
+console.log('OK 418 r3 stack sisa 10, queue sisa 30');

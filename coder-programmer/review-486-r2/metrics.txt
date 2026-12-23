@@ -1,0 +1,5 @@
+http_requests_total{route="POST /checkout",status="200"} 32
+http_requests_total{route="POST /checkout",status="500"} 8
+http_duration_bucket{le="<100"} 27
+http_duration_bucket{le="100-500"} 13
+http_duration_bucket{le=">500"} 0

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; img-src 'self' https: data:">
+<title>436 - XSS URL + CSP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Profil aman dari XSS</h1>
+<label>Nama <input id="nama" type="text"></label>
+<label>URL situs <input id="url" type="text" placeholder="https://contoh.id"></label>
+<button id="tampil" type="button">Tampilkan</button>
+<div id="hasil"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

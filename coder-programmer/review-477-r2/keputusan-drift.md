@@ -1,0 +1,3 @@
+# Drift churn v2.1
+
+Keputusan: TAHAN rilis model baru dan jangan rollback membabi buta; v2.1 tetap jalan dengan pemantauan ketat. Bukti: jumlah_transaksi_7hari turun 38% melewati ambang 20%, sedangkan usia akun, keluhan, dan proporsi kanal stabil serta missing tidak naik, pola yang lebih cocok dengan perubahan perilaku pengguna asli daripada bug pipeline (bug biasanya menaikkan missing/nilai nol massal di banyak fitur). Shadow menunjukkan prediksi positif naik 2%->32%, tetapi akurasi belum dapat dinilai tanpa label. Latih ulang memakai data berlabel terbaru (versi data dicatat di registry), evaluasi offline melawan v2.1, lalu canary 10% pengguna; batalkan bila prediksi positif menyimpang jauh dari shadow atau keluhan pengguna naik.

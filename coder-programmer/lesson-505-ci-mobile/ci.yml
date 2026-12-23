@@ -1,0 +1,16 @@
+name: CI Mobile
+on: [pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m unittest discover -s tests -v
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "build debug (signing key dari secret CI, bukan repo)"
+        env:
+          SIGNING_KEY: ${{ secrets.MOBILE_SIGNING_KEY }}

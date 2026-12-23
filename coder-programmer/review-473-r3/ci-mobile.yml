@@ -1,0 +1,31 @@
+name: CI Mobile
+on: [pull_request]
+concurrency:
+  group: ci-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  analyze-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with: {flutter-version: "3.24.0"}
+      - uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: pub-${{ hashFiles('**/pubspec.lock') }}
+      - run: flutter analyze && flutter test
+  build-debug:
+    needs: analyze-test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with: {flutter-version: "3.24.0"}
+      - uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: pub-${{ hashFiles('**/pubspec.lock') }}
+      - run: flutter build apk --debug
+      - uses: actions/upload-artifact@v4
+        with: {name: app-debug, path: build/app-debug.apk, retention-days: 7}

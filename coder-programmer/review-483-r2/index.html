@@ -1,0 +1,16 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<title>483 r2</title>
+<link rel="preload" as="image" href="hero.webp" fetchpriority="high">
+<style>.banner{min-height:90px}.hero{aspect-ratio:16/9;width:100%}</style></head>
+<body><img class="hero" src="hero.webp" width="1200" height="675" fetchpriority="high" alt="Hero">
+<div class="banner" id="banner"></div>
+<button id="filter">Terapkan Filter</button><p id="status"></p>
+<script>
+const yieldMain = () => new Promise(r => setTimeout(r, 0));
+document.querySelector("#filter").addEventListener("click", async () => {
+  document.querySelector("#status").textContent = "Memproses..."; // umpan balik dulu
+  const data = Array.from({length:10000}, (_,i)=>10000-i);
+  for (let i=0;i<data.length;i+=1000){ data.slice(i,i+1000).sort((a,b)=>a-b); await yieldMain(); }
+  document.querySelector("#status").textContent = "Selesai";
+});
+</script></body></html>

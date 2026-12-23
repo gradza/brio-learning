@@ -1,0 +1,2 @@
+# 60 Business logic flaws & race condition
+Bug alur, bukan sintaks: harga negatif, kuantitas minus, kupon berulang, limit dilompati — scanner tak tahu aturan bisnisnya, hunter harus memetakan alur. Race = check-then-act tanpa atomicity: dua permintaan paralel lolos pemeriksaan yang sama sebelum status diperbarui. Pencegahan di server: validasi harga/kuantitas/kupon dari data tepercaya, transaksi atomik/kunci baris, idempotency key. Latihan: interleaving kupon ganda di versi rentan vs klaim atomik+idempotency+validasi kuantitas. Kuis: pemeriksaan & penggunaan tidak atomik.

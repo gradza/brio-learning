@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>435 - Filter 2000 item: sinkron vs chunking</title>
+<style>
+  /* Skeleton tinggi tetap: ruang dicadangkan seketika agar layout tidak melompat (CLS). */
+  #skeleton { height: 480px; background: #eee; display: none; }
+  #daftar { min-height: 480px; }
+</style>
+</head>
+<body>
+<h1>Filter 2000 item</h1>
+<label>Kata kunci <input id="filter" type="text" placeholder="mis. item-1"></label>
+<button id="btn-buruk" type="button">Render buruk (sinkron)</button>
+<button id="btn-baik" type="button">Render baik (chunking)</button>
+<p id="status"></p>
+<div id="skeleton" aria-hidden="true">Memuat...</div>
+<ul id="daftar"></ul>
+<script src="app.js"></script>
+</body>
+</html>

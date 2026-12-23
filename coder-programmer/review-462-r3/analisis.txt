@@ -1,0 +1,17 @@
+Model bigram hanya mengingat satu kata sebelumnya, sehingga pilihan kata
+berikutnya ditentukan oleh hitungan transisi lokal, bukan oleh makna kalimat
+secara utuh. Akibatnya, keluaran dapat terdengar masuk akal di permukaan
+karena pasangan kata yang dipilih memang pernah muncul dalam korpus, tetapi
+belum tentu benar atau koheren sebagai gagasan. Contohnya, prompt di luar
+domain dapur diabaikan begitu kata terakhir tidak dikenal, lalu model
+melanjutkan dari awal kalimat yang paling umum. Sampling menambah variasi,
+namun juga dapat berhenti mendadak atau menyimpang, sedangkan greedy
+cenderung aman tetapi mudah mengulang pola yang sama. Attention pada model
+bahasa modern menimbang hubungan banyak token sekaligus dalam konteks
+panjang, sehingga rujukan, urutan peristiwa, dan topik lebih terjaga. Meski
+begitu, attention pun tidak menjamin kebenaran faktual; ia hanya memodelkan
+probabilitas teks. Memperbesar korpus dan konteks bigram menjadi trigram
+atau lebih akan mengurangi kekosongan data dan meningkatkan koherensi lokal,
+tetapi biaya penyimpanan serta kebutuhan data tumbuh cepat. Karena itu,
+hasil yang fasih harus tetap diperiksa terhadap fakta dan tujuan
+komunikasi, bukan diterima hanya karena terdengar meyakinkan.

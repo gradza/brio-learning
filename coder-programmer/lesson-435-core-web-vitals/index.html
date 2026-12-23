@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Core Web Vitals — halaman teraudit</title>
+<style>
+  img{max-width:100%;height:auto;aspect-ratio:1200/630}
+  .banner{min-height:48px} /* ruang dicadangkan: tak ada shift saat konten datang */
+</style></head><body>
+<header class="banner"><h1>Produk unggulan</h1></header>
+<img src="hero-1200.webp"
+     srcset="hero-640.webp 640w, hero-1200.webp 1200w"
+     sizes="(max-width: 700px) 100vw, 1200px"
+     width="1200" height="630" fetchpriority="high"
+     alt="Tim sedang membangun aplikasi web">
+<img src="kecil.webp" width="400" height="300" loading="lazy" alt="Detail produk">
+</body></html>

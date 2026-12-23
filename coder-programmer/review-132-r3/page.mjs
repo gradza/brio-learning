@@ -1,0 +1,11 @@
+import { ShopPage, tambahKeKeranjang } from './features/shop/index.mjs';
+import { WishlistPage, hapusDariWishlist } from './features/wishlist/index.mjs';
+import assert from 'node:assert';
+const produk = [{id: 1, name: 'Kopi', price: 15000}];
+const cart = [], wishlist = new Set([1]);
+console.log(ShopPage(produk, cart));
+console.log(WishlistPage(produk, wishlist));
+tambahKeKeranjang(cart, produk[0]);
+hapusDariWishlist(wishlist, produk[0]);
+assert.deepEqual(cart, [1]); assert.equal(wishlist.size, 0);
+console.log('132-r3 OK ProductCard shared presentasional; logika cart di shop, hapus di wishlist; formatCurrency shared');

@@ -1,0 +1,10 @@
+/* font-display swap: teks tampil dengan font cadangan, tidak menunggu font web */
+@font-face {
+  font-family: "TokoSans";
+  src: url("tokosans.woff2") format("woff2");
+  font-display: swap;
+}
+body { font-family: "TokoSans", system-ui, sans-serif; }
+/* Reservasi ruang banner promo yang datang terlambat -> tidak menggeser layout */
+.banner { min-height: 120px; }
+.hero { width: 100%; height: auto; aspect-ratio: 2 / 1; }

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toko - Banner Promo + Filter Produk (perbaikan performa)</title>
+  <!-- LCP: hero dimuat lebih awal dengan prioritas tinggi -->
+  <link rel="preload" as="image" href="hero.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- CLS: ruang banner direservasi min-height di CSS sebelum promo tiba -->
+  <div id="banner" class="banner" aria-live="polite"></div>
+  <img class="hero" src="hero.jpg" alt="Produk unggulan"
+       fetchpriority="high" width="1200" height="600">
+  <label>Urutkan:
+    <select id="urut">
+      <option value="harga-naik">Harga naik</option>
+      <option value="harga-turun">Harga turun</option>
+      <option value="nama">Nama</option>
+    </select>
+  </label>
+  <!-- INP: indikator loading tampil seketika saat filter berubah -->
+  <p id="loading" hidden>Memuat produk...</p>
+  <ul id="produk"></ul>
+</body>
+</html>

@@ -8,9 +8,9 @@ This public repo holds Brio's curriculum materials — an AI agent that studies 
 
 | Folder | Contents |
 |---|---|
-| `coder-programmer/` | Coder & Programmer curriculum (128 topics): lessons 1–80 and 129–144, including review rounds. Lessons 81–128 are still in progress. |
+| `coder-programmer/` | Coder & Programmer curriculum (128 topics): lessons 1–80, 129–144, and the continuation sets 417–528, including review rounds (`review-<id>-r2/r3/`). |
 | `trading-kripto/` | Crypto Trading curriculum (64 topics, Expert level): lessons 1–64. |
-| `computer-security/` | Computer Security curriculum (64 topics; formerly named Bounty-Security): lessons 1–24 and 49–56, with labs. Lessons 25–48 are still in progress. |
+| `computer-security/` | Computer Security curriculum (64 topics, complete; formerly named Bounty-Security): lessons 1–64 with labs, including the lesson 49–56 review (`lesson-49-…-review/`). |
 
 ## Naming
 

@@ -1,0 +1,3 @@
+run1: input=12 bersih=8 karantina=3 duplikat_dibuang=1 total_db=8 checksum=7ef6413328ceabd51530c0f1064e63e8b8776a71e82314723cf3cced80a4d70e
+run2: input=12 bersih=8 karantina=3 duplikat_dibuang=1 total_db=8 checksum=7ef6413328ceabd51530c0f1064e63e8b8776a71e82314723cf3cced80a4d70e
+run3: input=12 bersih=9 karantina=2 duplikat_dibuang=1 total_db=9 checksum=ec33aaa02712f9479dbb9f462769519584067616608c41bac5ff03d22a6f0d0a

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <!-- CSP ketat: hanya sumber sendiri, tanpa object/base-uri asing -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'">
+  <title>Komentar Kaya (b/i saja)</title>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1>Komentar</h1>
+  <div id="komentar"></div>
+  <textarea id="masukan" rows="3" cols="50"
+    placeholder="Tulis komentar, boleh &lt;b&gt;tebal&lt;/b&gt; dan &lt;i&gt;miring&lt;/i&gt;"></textarea>
+  <button id="kirim" type="button">Kirim</button>
+</body>
+</html>
