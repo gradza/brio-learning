@@ -1,0 +1,12 @@
+const assert = require("assert");
+const fs = require("fs");
+const { nextCount, label } = require("./app.js");
+assert.strictEqual(nextCount(0, 1), 1);
+assert.strictEqual(nextCount(41, 1), 42);
+assert.strictEqual(label(1), "1 klik");
+assert.strictEqual(label(3), "3 klik");
+const html = fs.readFileSync(__dirname + "/index.html", "utf8");
+assert.ok(html.includes('id="btn"') && html.includes('id="out"') && html.includes("app.js"));
+const js = fs.readFileSync(__dirname + "/app.js", "utf8");
+assert.ok(js.includes("addEventListener") && js.includes("querySelector"));
+console.log("532 OK nextCount/label + wiring DOM terverifikasi statis");

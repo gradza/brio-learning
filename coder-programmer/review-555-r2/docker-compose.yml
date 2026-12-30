@@ -1,0 +1,30 @@
+services:
+  api:
+    image: python:3.12-alpine
+    command: python /app/app.py
+    volumes: ["./app.py:/app/app.py:ro"]
+    ports: ["8000:8000"]
+    env_file: [.env]
+    depends_on:
+      db: {condition: service_healthy}
+      cache: {condition: service_healthy}
+    networks: [frontend, backend]
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      retries: 5
+    networks: [backend]
+  cache:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 5
+    networks: [backend]
+volumes: {dbdata: {}}
+networks: {frontend: {}, backend: {}}

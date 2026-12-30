@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daftar Belanja — Versi 2</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#1a7f4b">
+</head>
+<body>
+  <h1>Daftar Belanja</h1>
+  <p id="versi">Versi 2</p>
+  <ul id="daftar"><li>Susu</li><li>Telur</li><li>Roti</li></ul>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js');
+    }
+  </script>
+</body>
+</html>

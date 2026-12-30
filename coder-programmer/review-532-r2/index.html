@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="id"><body>
+<form id="f"><input id="nama"><button>Tambah</button></form>
+<p id="hitung"></p><ul id="daftar"></ul><p id="kosong">Daftar kosong</p>
+<button data-filter="semua">Semua</button><button data-filter="belum">Belum Dibeli</button><button data-filter="sudah">Sudah Dibeli</button>
+<script>
+const ul=document.querySelector('#daftar'),hitung=document.querySelector('#hitung'),kosong=document.querySelector('#kosong');
+let filter='semua';
+function refresh(){let belum=0,terlihat=0;for(const li of ul.children){const done=li.querySelector('input').checked;
+ if(!done)belum++;const show=filter==='semua'||(filter==='sudah')===done;li.style.display=show?'':'none';if(show)terlihat++;}
+ hitung.textContent=belum+' belum dibeli';kosong.style.display=terlihat?'none':'';}
+document.querySelector('#f').addEventListener('submit',e=>{e.preventDefault();
+ const nama=document.querySelector('#nama').value.trim();if(!nama)return;
+ const li=document.createElement('li');const cb=document.createElement('input');cb.type='checkbox';
+ const span=document.createElement('span');span.textContent=nama;
+ const del=document.createElement('button');del.textContent='Hapus';del.dataset.aksi='hapus';
+ li.append(cb,span,del);ul.append(li);e.target.reset();refresh();});
+ul.addEventListener('click',e=>{const li=e.target.closest('li');if(!li)return;
+ if(e.target.dataset.aksi==='hapus')li.remove();
+ else if(e.target.type==='checkbox')li.querySelector('span').style.textDecoration=e.target.checked?'line-through':'';
+ refresh();});
+for(const b of document.querySelectorAll('[data-filter]'))b.addEventListener('click',()=>{filter=b.dataset.filter;refresh();});
+refresh();
+</script></body></html>

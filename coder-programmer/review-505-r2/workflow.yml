@@ -1,0 +1,46 @@
+name: Mobile CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+# cancel-in-progress hanya untuk PR; main/rilis tidak dibatalkan
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: ${{ runner.os }}-flutter-3.24-${{ hashFiles('pubspec.lock') }}
+      - run: flutter analyze
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: ~/.pub-cache
+          key: ${{ runner.os }}-flutter-3.24-${{ hashFiles('pubspec.lock') }}
+      - run: flutter test --reporter expanded > test-report.txt
+      - if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-report-${{ github.sha }}
+          path: test-report.txt
+          retention-days: 7
+  build-debug:
+    needs: [analyze, test]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: flutter build apk --debug
+      - if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug-${{ github.sha }}
+          path: build/app/outputs/flutter-apk/app-debug.apk
+          retention-days: 7

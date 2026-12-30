@@ -1,0 +1,14 @@
+Klasifikasikan sentimen ulasan produk sebagai POSITIF, NEGATIF, atau NETRAL.
+Jawab hanya dengan satu kata label, persis seperti contoh.
+
+Ulasan: "Barangnya bagus, pengiriman cepat, sangat puas!"
+Label: POSITIF
+
+Ulasan: "Sudah dua minggu belum sampai, kecewa berat."
+Label: NEGATIF
+
+Ulasan: "Biasa saja, sesuai harga, tidak istimewa."
+Label: NETRAL
+
+Ulasan: "{ulasan}"
+Label:

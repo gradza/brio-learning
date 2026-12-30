@@ -1,0 +1,2 @@
+# 533 r2 Routing dan middleware
+Pola Express disimulasikan stdlib (tanpa server Express nyata — substitusi dicatat): logger global, validasi POST 400, auth /admin 401, 404 terakhir. Drill: auth dipindah ke bawah route -> statistik bocor 200 tanpa key; urutan pendaftaran menentukan apakah middleware sempat jalan sebelum handler. Kuis: tanpa next() dan tanpa respons, request menggantung sampai timeout.

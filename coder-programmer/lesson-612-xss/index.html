@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><body>
+<form id="f"><input id="q"><button>Cari</button></form><p id="hasil"></p>
+<!-- Header dianjurkan: Content-Security-Policy: default-src 'self'; script-src 'self' -->
+<script>
+document.querySelector('#f').addEventListener('submit',e=>{e.preventDefault();
+ document.querySelector('#hasil').textContent='Hasil untuk: '+document.querySelector('#q').value;});
+</script></body></html>

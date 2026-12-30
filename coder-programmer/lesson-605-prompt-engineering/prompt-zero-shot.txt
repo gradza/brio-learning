@@ -1,0 +1,5 @@
+Klasifikasikan sentimen ulasan produk berikut sebagai POSITIF, NEGATIF, atau NETRAL.
+Jawab hanya dengan satu kata label.
+
+Ulasan: "{ulasan}"
+Label:

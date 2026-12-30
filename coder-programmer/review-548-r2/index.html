@@ -1,0 +1,13 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><title>Pencarian Pengguna</title>
+<input id="id" placeholder="ID pengguna"><button id="btn">Cari</button><p id="out"></p>
+<script type="module">
+import { buatPencari } from "./cari.js";
+const out = document.querySelector("#out"), btn = document.querySelector("#btn");
+const cari = buatPencari(fetch, (h) => {
+  if (h.status === "loading") { out.textContent = "Loading..."; btn.disabled = true; }
+  if (h.status === "selesai") btn.disabled = false;
+  if (h.status === "sukses") out.textContent = `${h.nama} — ${h.email} — ${h.kota}`;
+  if (h.pesan) out.textContent = h.pesan;
+});
+btn.onclick = () => cari(document.querySelector("#id").value.trim());
+</script></html>

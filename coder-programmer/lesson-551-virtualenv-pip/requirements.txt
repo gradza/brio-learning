@@ -1,0 +1,2 @@
+# Latihan ini stdlib saja; contoh pin versi:
+# requests==2.32.3

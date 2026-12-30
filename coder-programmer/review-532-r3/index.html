@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><body>
+<form id="f"><input id="t"><button>Tambah</button></form><p id="peringatan"></p>
+<p id="counter"></p><ul id="daftar"></ul>
+<button data-filter="semua">Semua</button><button data-filter="aktif">Aktif</button><button data-filter="selesai">Selesai</button>
+<script>
+const ul=document.querySelector('#daftar');let filter='semua';
+function refresh(){let aktif=0;for(const li of ul.children){const done=li.dataset.done==='1';
+ if(!done)aktif++;li.style.display=(filter==='semua'||(filter==='selesai')===done)?'':'none';}
+ document.querySelector('#counter').textContent=aktif+' tugas belum selesai';}
+document.querySelector('#f').addEventListener('submit',e=>{e.preventDefault();
+ const v=document.querySelector('#t').value.trim();
+ if(!v){document.querySelector('#peringatan').textContent='Tugas tidak boleh kosong';return;}
+ document.querySelector('#peringatan').textContent='';
+ const li=document.createElement('li');li.dataset.done='0';
+ const s=document.createElement('span');s.textContent=v;
+ const d=document.createElement('button');d.textContent='Hapus';d.dataset.aksi='hapus';
+ li.append(s,d);ul.append(li);e.target.reset();refresh();});
+ul.addEventListener('click',e=>{const li=e.target.closest('li');if(!li)return;
+ if(e.target.dataset.aksi==='hapus')li.remove();
+ else{li.dataset.done=li.dataset.done==='1'?'0':'1';
+  li.querySelector('span').style.textDecoration=li.dataset.done==='1'?'line-through':'';}
+ refresh();});
+for(const b of document.querySelectorAll('[data-filter]'))b.addEventListener('click',()=>{filter=b.dataset.filter;refresh();});
+refresh();
+</script></body></html>

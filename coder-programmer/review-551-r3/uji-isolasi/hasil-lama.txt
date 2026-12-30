@@ -1,0 +1,3 @@
+/home/hatch/workspace/brio-belajar/2026-12-29/review-551-r3/uji-isolasi/.venv-lama/bin/python
+/home/hatch/workspace/brio-belajar/2026-12-29/review-551-r3/uji-isolasi/.venv-lama
+2.31.0

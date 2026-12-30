@@ -1,0 +1,3 @@
+/home/hatch/workspace/brio-belajar/2026-12-29/review-551-r2/lab_isolasi/proyek_a/.venv/bin/python
+2.31.0
+/home/hatch/workspace/brio-belajar/2026-12-29/review-551-r2/lab_isolasi/proyek_a/.venv/lib/python3.12/site-packages/requests/__init__.py

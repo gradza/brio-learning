@@ -1,0 +1,11 @@
+import {hitungTotal, formatRupiah} from "./utils.js";
+import assert from "node:assert";
+const produk={nama:"Kopi",harga:15000,jumlah:2};
+const {nama,harga,jumlah,peran="siswa"}=produk;
+const sapa=(n)=>`Halo, ${n}!`;
+const baru={...produk,harga:17000};
+assert.equal(hitungTotal([produk,{harga:5000,jumlah:3}]),45000);
+assert.equal(formatRupiah(45000),"Rp45.000");
+assert.equal(peran,"siswa"); assert.equal(produk.harga,15000); assert.equal(baru.harga,17000);
+assert.equal(sapa(nama),"Halo, Kopi!");
+console.log("547 OK",sapa(nama),formatRupiah(hitungTotal([produk])));
